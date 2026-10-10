@@ -1,0 +1,6 @@
+.content .reading-nav { display:flex; flex-wrap:wrap; gap:.6rem 1.2rem; padding:1rem 1.25rem; margin:1.6rem 0; border:1px solid var(--main-border-color,#dce5e8); border-radius:.5rem; }
+.content .reading-nav strong { flex-basis:100%; }
+.content .math { max-width:100%; overflow-x:auto; overflow-y:hidden; padding:.5rem .75rem; margin:1.25rem 0; }
+.content .math mjx-container { min-width:0; }
+.content table { width:100%; table-layout:fixed; }
+.content table th, .content table td { white-space:normal; overflow-wrap:anywhere; min-width:140px; }
