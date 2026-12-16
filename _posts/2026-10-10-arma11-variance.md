@@ -28,9 +28,11 @@ $$
 X_t - 3 = \phi (X_{t-1} - 3) + e_t - \theta e_{t-1}
 $$
 
-### 정상 조건
+### 인과적 정상해와 가역성
 
-AR 특성방정식 $$1-\phi x = 0$$ 의 근 $$x = 1/\phi$$ 가 단위원 밖이어야 하므로 $$\lvert\phi\rvert<1$$ 이다. $$\theta$$는 정상성에 영향을 주지 않는다.
+여기서는 현재와 과거의 백색잡음으로 표현되는 해를 다룬다. 공통인수를 약분한 뒤 AR 다항식의 근이 단위원 밖에 있으면 이런 정상해가 존재한다. 아래 계산에서는 $$\lvert\phi\rvert<1$$을 가정한다. $$\phi=0$$이면 순수 MA 모형이다.
+
+MA 항을 $$-\theta e_{t-1}$$로 쓰므로 공통인수가 없을 때 가역성 조건은 $$\lvert\theta\rvert<1$$이다. 분산을 구할 때는 가역성이 필요 없다. MA 항에 더하기 부호를 쓰는 교재와 비교할 때는 $$\theta$$의 부호를 바꿔 읽으면 된다.
 
 ### 평균
 
@@ -41,7 +43,7 @@ AR 특성방정식 $$1-\phi x = 0$$ 의 근 $$x = 1/\phi$$ 가 단위원 밖이�
 
 ### 공통으로 쓰는 사실
 
-$$Y_t = e_t + \psi_1 e_{t-1} + \cdots$$ (응용은 $$X_t - 3$$ 이 같은 꼴) 이라서 $$Y_{t-1}$$은 $$e_{t-1}$$ 및 그 이전 $$e$$로만 이루어져 있다.
+$$\gamma_k=\mathrm{Cov}(Y_t,Y_{t-k})$$로 둔다. 인과적 표현 $$Y_t=e_t+(\phi-\theta)e_{t-1}+\cdots$$에서 $$Y_{t-1}$$은 과거 충격만 포함한다. 백색잡음은 서로 다른 시점에서 무상관이므로 다음 두 식을 얻는다. 평균을 뺀 $$X_t-3$$에도 똑같이 적용된다.
 
 - $$E(e_t Y_{t-1}) = 0$$
 - $$E(e_{t-1} Y_{t-1}) = \sigma_e^2$$ ($$Y_{t-1}$$ 안에 $$e_{t-1}$$이 계수 1로 들어 있음)
@@ -104,6 +106,8 @@ $$
 \gamma_1 = \frac{(\phi-\theta)(1-\phi\theta)}{1-\phi^2}\sigma_e^2, \qquad
 \rho_1 = \frac{(\phi-\theta)(1-\phi\theta)}{1-2\phi\theta+\theta^2}
 $$
+
+시차가 2 이상이면 두 오차항 모두 $$Y_{t-k}$$와 무상관이다. 따라서 $$\gamma_k=\phi\gamma_{k-1}$$이고, $$\rho_k=\phi^{k-1}\rho_1$$이다. [ACF와 PACF]({% post_url 2026-07-09-acf-pacf %})에서 본 감쇠 패턴을 식으로 확인할 수 있다.
 
 ## 1-B. 응용 버전: $$X_t - 3$$
 
@@ -239,14 +243,10 @@ $$
 
 ### 흔한 실수
 
-분산을 세 항의 분산 합으로만 쓰면 틀린다.
+두 곳에서 부호를 놓치기 쉽다.
 
-$$
-\gamma_0 \ne \phi^2\gamma_0 + \sigma_e^2 - \theta^2\sigma_e^2
-$$
-
-1. $$-\theta e_{t-1}$$의 분산 기여는 $$+\theta^2\sigma_e^2$$ 이다.
-2. $$\phi Y_{t-1}$$과 $$\theta e_{t-1}$$은 무상관이 아니다. 공분산 항 $$-2\phi\theta\sigma_e^2$$가 남는다.
+1. $$-\theta e_{t-1}$$의 분산에는 계수가 제곱되어 $$+\theta^2\sigma_e^2$$가 들어간다.
+2. $$\phi Y_{t-1}$$과 $$-\theta e_{t-1}$$에는 같은 충격이 들어간다. 따라서 분산에 더할 교차항은 $$-2\phi\theta\sigma_e^2$$이다.
 
 ### 검산
 
@@ -263,7 +263,7 @@ $$
 $$\psi_0=1$$, $$\psi_i=\phi^{i-1}(\phi-\theta)$$ ($$i\ge1$$) 이므로
 
 $$
-\mathrm{Var} = \sigma_e^2\sum_{i=0}^{\infty}\psi_i^2
+\mathrm{Var}(Y_t) = \sigma_e^2\sum_{i=0}^{\infty}\psi_i^2
 = \sigma_e^2\left[1+\frac{(\phi-\theta)^2}{1-\phi^2}\right]
 = \sigma_e^2\,\frac{1-2\phi\theta+\theta^2}{1-\phi^2}
 $$

@@ -19,7 +19,7 @@ math: true
 
 ## 2. 내생변수와 외생변수
 
-가장 간단한 예로 수요공급모형을 통해 설명해보자. 수요곡선과 공급곡선은 아래 그림처럼 존재하고,
+수요량과 공급량을 각각 가격 $p$와 다른 조건들의 함수로 나타내 보자.
 
 $$
 Q_D = D(p, M), \qquad Q_S = S(p, r)
@@ -30,9 +30,9 @@ $$
 ![그림 1 수요공급과 균형](/assets/images/econmath/fig1_supply_demand.png)
 *&lt;그림 1&gt; 수요공급과 균형*
 
-이 두 곡선이 만나는 지점이 **균형조건식**이며, 이때의 균형가격, 균형수요량, 균형공급량은 방정식에 의해 결정되는 변수로서 **내생변수(endogenous variable)**가 된다.
+두 곡선의 교점이 **균형점**이고, 그 점을 찾는 방정식이 **균형조건식** $D(p,M)=S(p,r)$이다. 균형가격과 균형거래량은 모형 안에서 결정되는 **내생변수**다.
 
-반면 소비자의 소득 $M$, 생산요소가격 $r$은 이 모형에서 외생적으로 주어진 값으로, **외생변수(exogenous variable)** 혹은 **파라미터(parameter)**라고 부른다.
+소비자 소득 $M$과 생산요소 가격 $r$은 이 모형 밖에서 주어지는 **외생변수**다. 다음 예에서 함수의 기울기 등을 정하는 계수 $a,c,d$는 **모수**다.
 
 위 그래프처럼 모형을 설정하고, 그 모형의 균형을 찾아 경제현상을 설명하는 분석방법이 바로 **정학**이다.
 
@@ -54,13 +54,19 @@ $$
 p^0 = \frac{M + dr}{a + c}
 $$
 
-**비교정학분석**은 $M$, $r$과 같은 외생변수의 변화가 균형값 $p^0$에 미치는 영향을 연구하는 것이다. 이를 위해서는 $p^0$를 $M$, $r$의 함수로 표현하고, 이 함수가 $M$ 혹은 $r$에 대해 증가함수인지 감소함수인지를 판단해야 한다. 여기에 **미분법**이 유용하게 사용된다.
+위 가격을 수요함수에 대입하면 $Q^0=(cM-adr)/(a+c)$이다. 이하에서는 $$cM>adr$$이라서 균형거래량이 양수인 경우를 보자. 다른 조건을 고정하고 소득과 생산요소 가격을 하나씩 바꿔 보면
 
 $$
-\frac{dp^0}{dM} = \frac{1}{a+c} > 0
+\frac{\partial p^0}{\partial M}=\frac{1}{a+c},\qquad \frac{\partial p^0}{\partial r}=\frac{d}{a+c}.
 $$
 
-$p^0$의 도함수가 양(+)이므로, $p^0$는 $M$의 증가함수임을 알 수 있다. 마찬가지로 $r$에 대해 미분하면 $p^0$가 $r$에 대해 증가함수인지 감소함수인지도 알 수 있다.
+두 경우 모두 가격은 오른다. 그런데 거래량은 어떻게 될까?
+
+$$
+\frac{\partial Q^0}{\partial M}=\frac{c}{a+c}>0,\qquad \frac{\partial Q^0}{\partial r}=-\frac{ad}{a+c}<0.
+$$
+
+소득이 늘면 수요가 증가해 거래량이 늘고, 생산요소 가격이 오르면 공급이 감소해 거래량이 줄어든다. 가격이 올랐다는 사실만으로 어떤 변화가 있었는지 구분하기 어려운 이유다.
 
 ## 4. 최적화모형: 이윤극대화
 
@@ -69,7 +75,7 @@ $p^0$의 도함수가 양(+)이므로, $p^0$는 $M$의 증가함수임을 알 �
 이윤 $\pi$는 총수입에서 총비용을 뺀 것으로,
 
 $$
-\pi = pQ - C(Q)
+\pi(Q)=R(Q)-C(Q)=p(Q)Q-C(Q)
 $$
 
 로 표현할 수 있다.
@@ -77,9 +83,15 @@ $$
 ![그림 2 이윤극대화](/assets/images/econmath/fig2_profit_max.png)
 *이윤극대화: 총수입·총비용곡선, 총이윤곡선, 한계수입·한계비용곡선*
 
-이 $\pi$를 극대화하기 위해서는 미분법을 이용하면 된다. **1계조건(FOC)**과 **2계조건(SOC)**을 통해 이윤이 언제 극대화되는지 구할 수 있는데, 이 과정에서 필요한 것이 바로 미분이다.
+산출량을 조금 늘릴 때 더 들어오는 수입을 한계수입 $MR$, 추가로 드는 비용을 한계비용 $MC$라 한다. 미분 가능한 내부 최적점의 **1계 필요조건**은
 
-이 책은 이러한 경제학 공부에 필요한 수학적 내용을 소개하는 것을 목적으로 한다.
+$$
+\pi'(Q)=p(Q)+Qp'(Q)-C'(Q)=MR-MC=0
+$$
+
+이다. 가격을 주어진 값으로 받아들이는 기업에서는 $$p'(Q)=0$$이므로 $p=MC$가 된다. 그림 2의 총수입은 $R(Q)=9Q-0.45Q^2$이므로 여기서는 $MR=9-0.9Q$다.
+
+부록 코드의 비용함수를 넣으면 $$\pi'(Q)=5.55-0.09Q^2$$이다. 양의 해는 $$Q^*=\sqrt{5.55/0.09}\approx7.85$$이고, $$\pi''(Q^*)=-0.18Q^*<0$$이어서 **2계 충분조건**을 만족한다. 이 예에서는 그 점 전후로 한계이윤이 양수에서 음수로 바뀌므로 그림의 범위에서 이윤이 가장 크다. 일반적으로는 생산하지 않는 경우와 생산 한도 같은 경계점도 비교해야 한다.
 
 ---
 
@@ -94,9 +106,12 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 
-# 한글 폰트 등록 (환경에 맞게 경로/이름 교체: macOS는 'AppleGothic', Windows는 'Malgun Gothic')
-fm.fontManager.addfont("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
-plt.rcParams["font.family"] = "Noto Sans CJK JP"
+# 설치된 한글 글꼴을 선택한다.
+fonts = {font.name for font in fm.fontManager.ttflist}
+for name in ("Malgun Gothic", "AppleGothic", "Noto Sans CJK KR", "Noto Sans CJK JP"):
+    if name in fonts:
+        plt.rcParams["font.family"] = name
+        break
 plt.rcParams["axes.unicode_minus"] = False
 
 fig, ax = plt.subplots(figsize=(5, 5))
@@ -105,10 +120,10 @@ q = np.linspace(0, 10, 100)
 Pd = 8 - 0.6 * q   # 수요곡선 (우하향)
 Ps = 1 + 0.6 * q   # 공급곡선 (우상향)
 
-idx = np.argmin(np.abs(Pd - Ps))
-Q0, P0 = q[idx], Pd[idx]
+Q0 = (8 - 1) / (0.6 + 0.6)
+P0 = 8 - 0.6 * Q0
 P1, P2 = P0 + 1.5, P0 - 1.5
-Qa, Qc = Q0 - 1.5, Q0 + 1.5
+Qa, Qc = (8 - P1) / 0.6, (P1 - 1) / 0.6
 
 ax.plot(q, Pd, color="black")
 ax.plot(q, Ps, color="black")
@@ -148,8 +163,11 @@ import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.font_manager as fm
 
-fm.fontManager.addfont("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc")
-plt.rcParams["font.family"] = "Noto Sans CJK JP"
+fonts = {font.name for font in fm.fontManager.ttflist}
+for name in ("Malgun Gothic", "AppleGothic", "Noto Sans CJK KR", "Noto Sans CJK JP"):
+    if name in fonts:
+        plt.rcParams["font.family"] = name
+        break
 plt.rcParams["axes.unicode_minus"] = False
 
 Q = np.linspace(0.1, 10, 400)
