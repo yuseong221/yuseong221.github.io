@@ -43,7 +43,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-mode]) {
+  html:not([data-bs-theme='light']):not([data-mode='light']) {
     --nb-paper: #23242b;
     --nb-paper-alt: #272932;
     --nb-paper-card: #22242c;
@@ -77,6 +77,7 @@
   }
 }
 
+html[data-bs-theme='dark'],
 html[data-mode='dark'] {
   --nb-paper: #23242b;
   --nb-paper-alt: #272932;
@@ -405,6 +406,7 @@ code, pre, .highlight code {
   margin: 1.5rem 0 2.1rem;
   padding: 1.25rem 1.45rem;
   background: var(--nb-paper-alt);
+  color: var(--nb-ink);
   border: 1.5px solid var(--nb-border);
   border-top: 4px solid var(--nb-blue);
   border-radius: 12px;
@@ -767,15 +769,18 @@ code, pre, .highlight code {
 }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-mode]) .content p > img,
-  html:not([data-mode]) .content a.popup > img,
-  html:not([data-mode]) .content figure:not(.sketch-figure) img {
+  html:not([data-bs-theme='light']):not([data-mode='light']) .content p > img,
+  html:not([data-bs-theme='light']):not([data-mode='light']) .content a.popup > img,
+  html:not([data-bs-theme='light']):not([data-mode='light']) .content figure:not(.sketch-figure) img {
     background: #f5f3ec;
     padding: 6px;
     filter: brightness(0.92) contrast(1.03);
   }
 }
 
+html[data-bs-theme='dark'] .content p > img,
+html[data-bs-theme='dark'] .content a.popup > img,
+html[data-bs-theme='dark'] .content figure:not(.sketch-figure) img,
 html[data-mode='dark'] .content p > img,
 html[data-mode='dark'] .content a.popup > img,
 html[data-mode='dark'] .content figure:not(.sketch-figure) img {

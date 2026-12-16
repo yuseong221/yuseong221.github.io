@@ -22,10 +22,10 @@
   <text x="226" y="150" text-anchor="middle" class="sk-small sk-t-coral">p₁₂ (변동성 점프)</text>
   <path d="M276,220 Q226,250 176,220" fill="none" class="sk-blue" stroke-width="2.4" marker-end="url(#sk-vk1-arr-b)"/>
   <text x="226" y="254" text-anchor="middle" class="sk-small sk-t-blue">p₂₁ (안정 회복)</text>
-  <path d="M90,148 C68,108 148,108 138,142" fill="none" class="sk-teal" stroke-width="2" stroke-dasharray="4,3"/>
-  <text x="108" y="122" text-anchor="middle" class="sk-small sk-t-teal">p₁₁ 유지</text>
-  <path d="M312,144 C302,108 382,108 360,148" fill="none" class="sk-coral" stroke-width="2" stroke-dasharray="4,3"/>
-  <text x="342" y="122" text-anchor="middle" class="sk-small sk-t-coral">p₂₂ 유지</text>
+  <path d="M90,148 C74,118 140,118 134,144" fill="none" class="sk-teal" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="108" y="116" text-anchor="middle" class="sk-small sk-t-teal">p₁₁ 유지</text>
+  <path d="M316,144 C310,118 376,118 360,148" fill="none" class="sk-coral" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="342" y="116" text-anchor="middle" class="sk-small sk-t-coral">p₂₂ 유지</text>
   <rect x="44" y="274" width="364" height="54" rx="10" class="sk-fill-paper sk-amber" stroke-width="1.5"/>
   <text x="226" y="297" text-anchor="middle" class="sk-small">각 국면 내부: GJR 레버리지 효과</text>
   <text x="226" y="317" text-anchor="middle" class="sk-small sk-t-amber">하락 충격(y &lt; 0)일 때 γ·y² 만큼 분산이 더 세게 튄다!</text>
