@@ -11,7 +11,21 @@ description: "금융시스템의 기능에서 출발해 수익률, 채권 가격
 
 이 글은 MIT 15.433 Investments의 2003년 봄 학기 **Class 1: Introduction**을 바탕으로 작성한 학습 노트다. 강의의 개념 설명을 현금흐름과 수식으로 연결했다. **보충**으로 표시한 계산과 모형은 이해를 위해 추가한 내용이다. 원문의 과거 시장 통계와 제도 설명은 당시 자료이며 현재 시장의 수치로 사용하지 않는다.
 
-**시리즈:** 1장 · [2장: 확률과 주가모형]({% post_url 2026-09-18-investments-02-returns-and-stochastic-processes %}) · [이 장의 부록](#chapter-appendix)
+<nav class="series-nav" aria-label="투자론 연재">
+  <strong>투자론 시리즈</strong>
+  <span class="current-ep">1장: 금융시스템과 상품</span>
+  <a href="{% post_url 2026-09-18-investments-02-returns-and-stochastic-processes %}">2장: 확률과 주가모형</a>
+  <a href="#chapter-appendix">이 장의 부록</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 투자론 1장, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>금융의 본질</strong>: 기관보다 <em>기능</em>(시공간 자원 이전·위험 분산·정보 전달)이 먼저이며, 모든 금융상품은 <strong>미래 현금흐름의 조합</strong>으로 읽을 수 있다.</li>
+    <li><strong>수익률 규칙</strong>: <em>시간</em>에 걸쳐 합칠 땐 <strong>로그수익률</strong>이 더해지고, <em>포트폴리오 종목</em>을 합칠 땐 <strong>단순수익률</strong>이 가중합된다.</li>
+    <li><strong>채권·파생·유동화</strong>: 채권 가격은 금리에 감소·볼록하며, 주식과 유동화 트랜칭은 총 현금흐름을 우선순위에 따라 잘라 나눈 구조다.</li>
+  </ul>
+</div>
 
 ## 원문 기호를 읽는 방법
 
@@ -219,6 +233,14 @@ r_p^{\mathrm{log}}=\ln\left(1+\sum_iw_ir_i\right)
 $$
 
 **로그수익률의 가산성은 시간에 대한 성질이지, 포트폴리오 비중에 대한 성질이 아니다.**
+
+<div class="hand-note warn">
+  <div class="hand-note-title">✏️ 절대 헷갈리지 않는 수익률 표어!</div>
+  <ul>
+    <li><strong>가로(시간 축)로 이어 붙일 때</strong> → <strong>로그수익률</strong>을 그냥 더하세요! ($r_T^{\log} = \sum_t r_t^{\log}$)</li>
+    <li><strong>세로(종목 축)로 섞을 때</strong> → 반드시 <strong>단순수익률</strong>로 가중평균하세요! ($r_p = \sum_i w_i r_i$)</li>
+  </ul>
+</div>
 
 ## 5. 주식수익률은 무엇에 따라 달라지는가?
 
@@ -432,6 +454,18 @@ CF_e&=\max(A_T-F_s-F_m,0).
 $$
 
 항상 $$CF_s+CF_m+CF_e=A_T$$다. 선순위의 보호는 후순위가 손실을 먼저 부담하는 데서 나온다. 현금흐름을 재배분한다고 원래 자산의 총손실이 사라지지는 않는다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/inv1-waterfall-tranching.svg %}
+<figcaption>그림. 기업의 잔여청구권 구조(왼쪽: 주식 = 콜옵션)와 유동화 트랜칭의 폭포수(Waterfall) 현금흐름 분배(오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 유동화의 빛과 그림자</div>
+  <p>트랜칭은 컵 3개를 세로로 쌓고 위에서 물을 붓는 것과 같습니다. 선순위 컵은 제일 먼저 채워져 안전해 보이지만, <strong>공통 경기침체($\rho_L > 0$)가 와서 물줄기 자체가 말라버리면</strong> 아무리 많은 대출을 섞어도 $\rho_L\sigma_L^2$ 만큼의 위험 바닥은 절대 사라지지 않습니다!</p>
+</div>
 
 ### 11.2 분산투자의 한계도 함께 보아야 한다
 

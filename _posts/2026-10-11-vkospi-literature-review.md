@@ -19,6 +19,15 @@ toc: true
 > **이 글의 범위**
 > 논문의 실증 결과와 앞으로 수행할 프로젝트의 설계를 구분한다. 아직 KOSPI200 데이터를 분석하거나 모형의 성능을 확인한 것은 아니다. 수식 전개는 [별도 부록]({{ '/research/vkospi-appendix/' | relative_url }})에서 볼 수 있다.
 
+<div class="tldr-card">
+  <div class="tldr-title">📌 네 편의 선행연구, 30초 로드맵</div>
+  <ul>
+    <li><strong>BTZ (2008/2009)</strong>: 내재 분산과 실현 분산의 차이(VRP)가 미래 주식 수익률 예측 정보를 담는다 → <em>왜 연구하는가?</em></li>
+    <li><strong>Bekaert &amp; Hoerova (2014)</strong>: VIX²를 <strong>조건부 기대 분산</strong>과 <strong>분산 프리미엄</strong>으로 정교하게 분해 → <em>어떻게 나누는가?</em></li>
+    <li><strong>Ardia et al. (2018, 2019)</strong>: 국면 전환 MS-GARCH의 대규모 검증과 R <code>MSGARCH</code> 구현 → <em>어떤 모형으로 추정하고 검증할까?</em></li>
+  </ul>
+</div>
+
 ## 먼저, 네 논문은 어떤 관계인가?
 
 | 논문 | 한 문장 요약 | 프로젝트에서 맡는 역할 |
@@ -185,6 +194,18 @@ MS-GARCH의 통계적 구조를 설명하고, 이를 R 패키지 `MSGARCH`로 �
 **필터 확률**은 해당 시점까지의 정보로 국면을 판단하고, **평활 확률**은 그 이후의 데이터까지 이용해 과거 국면을 다시 판단한다. 위기 구간을 사후적으로 설명할 때는 평활 확률이 유용하지만, 당시 알 수 있었던 지표로 제시하면 미래 정보가 들어간다.
 
 필터 확률을 선택하는 것만으로 충분하지도 않다. 모수나 수익률의 평균을 전체 표본에서 추정했다면 여전히 미래 정보를 사용한 것이다. **전처리·모수 추정·국면 확률·예측 모두 그 날짜의 정보 범위를 지켜야 한다.**
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/vkospi-ms-garch-regimes.svg %}
+<figcaption>그림 2-B. 2-국면 MS-GJR-GARCH의 국면 전환 구조(왼쪽)와 실시간 지표에서 필터 확률만 써야 하는 이유(오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note warn">
+  <div class="hand-note-title">✏️ 손글씨 주의 메모 — 변동성 20% − 15% ≠ 5%p!</div>
+  <p>VRP는 <strong>변동성(표준편차)의 차이가 아니라 분산(제곱)의 차이</strong>입니다! 예를 들어 내재변동성 20%, 기대변동성 15%라면 $0.20^2 - 0.15^2 = 0.0175$이며, 기대 분산이 더 크게 추정되면 VRP는 음수가 될 수도 있습니다.</p>
+</div>
 
 → [부록 C: 필터링 식의 유도]({{ '/research/vkospi-appendix/' | relative_url }}#filtering) · [부록 D: 다기간 분산 예측]({{ '/research/vkospi-appendix/' | relative_url }}#forecasting)
 

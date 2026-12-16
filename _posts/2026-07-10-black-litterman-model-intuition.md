@@ -3,6 +3,7 @@ title: "Black-Litterman 모델에 관하여"
 date: 2026-07-10 09:00:00 +0900
 categories: [Quant Finance]
 tags: [Black-Litterman, Bayesian Statistics, Portfolio Optimization, Asset Allocation, CAPM]
+description: "He & Litterman(1999) 논문을 바탕으로 Black-Litterman 모델의 베이지안 구조, 균형+뷰 가중합 분해 공식, 그리고 7개국 수치 예제를 직관 도식과 함께 정리합니다."
 math: true
 ---
 
@@ -10,21 +11,14 @@ math: true
 
 투자자가 독일 주식이 다른 유럽 주식보다 좋은 성과를 낼 것으로 본다고 하자. 그렇다면 독일 비중을 얼마나 늘리고, 어느 나라 비중을 얼마나 줄여야 할까? He와 Litterman(1999)은 시장균형에서 출발해 투자자의 견해가 포트폴리오를 어떻게 바꾸는지 보여준다.
 
-
-**핵심 요약**
-- 무제약 최적 포트폴리오는 $$w^{*} = \dfrac{1}{1+\tau}\left(w_{eq} + P'\Lambda\right)$$ 로, **"스케일된 시장균형 포트폴리오" + "투자자 뷰 포트폴리오들의 가중합"** 으로 정확히 분해된다.
-- 각 뷰의 가중치는 전망이 기존 포트폴리오에 내재된 값과 얼마나 다른지, 뷰 오차가 얼마나 큰지, 다른 뷰와 어떻게 연결되는지에 따라 달라진다.
-- 새 뷰가 기존 포트폴리오의 내재 기대수익률과 정확히 일치하면 그 뷰의 가중치는 0이다.
-
-## 목차
-1. [Black-Litterman 모델이 필요한 이유](#1-black-litterman-모델이-필요한-이유)
-2. [모델 설정: 베이지안 프레임워크](#2-모델-설정-베이지안-프레임워크)
-3. [핵심 결과: 무제약 최적 포트폴리오](#3-핵심-결과-무제약-최적-포트폴리오)
-4. [뷰 가중치의 성질](#4-뷰-가중치의-성질)
-5. [수치 예제로 확인하기](#5-수치-예제로-확인하기)
-6. [정리하며](#6-정리하며)
-7. [참고문헌](#7-참고문헌)
-8. [부록: 수식 유도와 증명](#부록-수식-유도와-증명)
+<div class="tldr-card">
+  <div class="tldr-title">📌 이 글, 30초 핵심 요약</div>
+  <ul>
+    <li>무제약 최적 포트폴리오는 $w^{*} = \dfrac{1}{1+\tau}\left(w_{eq} + P'\Lambda\right)$ 로, <strong>"스케일된 시장균형 포트폴리오 + 투자자 뷰 포트폴리오들의 가중합"</strong>으로 정확히 분해된다.</li>
+    <li>각 뷰의 가중치 $\Lambda$는 전망이 기존 포트폴리오에 내재된 값과 얼마나 다른지, 뷰 오차가 얼마나 큰지, 다른 뷰와 어떻게 상관되는지에 따라 결정된다.</li>
+    <li>새 뷰가 기존 포트폴리오의 내재 기대수익률과 정확히 일치하면 그 뷰의 가중치는 <strong>정확히 0</strong>이다.</li>
+  </ul>
+</div>
 
 ---
 
@@ -85,6 +79,11 @@ Black-Litterman의 베이지안 사전분포는 진짜 기대수익률 $\mu$가 
 $$ \mu = \Pi + \epsilon^{(e)}, \qquad \epsilon^{(e)} \sim N(0,\ \tau\Sigma) $$
 
 여기서 $\tau$는 "균형 추정치를 얼마나 믿는가"를 나타내는 스칼라다. $\tau$가 작을수록 사전분포가 $\Pi$ 주변에 촘촘히 몰려 있다는 뜻이고, 이는 곧 균형에 대한 확신이 크다는 의미다.
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 역최적화($\Pi = \delta\Sigma w_{eq}$) 한 줄 직관</div>
+  <p>전통 방식이 "기대수익률 → 최적 비중"을 구했다면, Black-Litterman은 거꾸로 묻습니다: <strong>"지금 전 세계 시가총액 비중 $w_{eq}$가 최적이라면, 시장은 각 자산의 기대수익률을 얼마($\Pi$)로 보고 있는 걸까?"</strong> 이 중립 출발점 덕분에 내 뷰가 없어도 모델이 무너지지 않습니다.</p>
+</div>
 
 ### 뷰: 새로운 정보
 
@@ -164,6 +163,11 @@ $\Lambda$가 포트폴리오 구성의 핵심이므로, 저자들은 이 가중�
 $$ \operatorname{sign}(\hat\lambda_{K+1}) = \operatorname{sign}\big(q - p'\tilde\mu\big), \qquad \tilde\mu \equiv \Sigma\bar\Sigma^{-1}\bar\mu = \delta\,\Sigma w^{*} $$
 
 여기서 $\tilde\mu$는 "기존 $K$개 뷰만 있었을 때의 최적 포트폴리오가 내재하고 있는 기대수익률"이다. 직관은 명확하다: **새 뷰가 기존 모델이 이미 암시하고 있던 값보다 더 강세(약세)라면 양(음)의 가중치를 받고, 정확히 일치한다면($$q=p'\tilde\mu$$) 가중치는 0이 된다** — 이미 시장에 반영된 정보를 다시 말한 것에 불과하기 때문이다. 이 경우 기존 뷰들의 가중치도 전혀 바뀌지 않는다.
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ Property 3.1 손글씨 직관 — "이미 아는 뉴스는 비중 변화 0!"</div>
+  <p>기존 모델이 이미 "캐나다가 일본보다 4.12% 더 오르겠네"라고 보고 있는데, 애널리스트가 똑같이 "캐나다 > 일본 4.12%"라고 외쳐봤자 새로운 정보는 0입니다. 그래서 가중치 $\lambda_3 = 0$이 되어 기존 비중을 한 톨도 흔들지 않습니다!</p>
+</div>
 
 ### Property 3.2 — 뷰의 강도와 확신도가 변할 때
 
@@ -252,6 +256,13 @@ $$ \operatorname{sign}(\hat\lambda_{K+1}) = \operatorname{sign}\big(q - p'\tilde
 여기서 $q=0.05$이고, 뷰의 불확실성은 $$\omega/\tau=p'\Sigma p\approx0.0213$$으로 두었다.
 
 표 4의 편차는 $p\lambda/(1+\tau)$다. 표 1과 2의 수치를 넣으면 $\lambda\approx0.317$이고, 실제 편차에 곱하는 계수는 $0.317/1.05\approx0.302$다. 독일은 약 30.2%포인트 늘고, 프랑스는 $-29.5\times0.302\approx-8.9$%포인트 줄어든다. 뷰에 들어 있지 않은 네 나라의 편차는 0이다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/bl-decomposition-bars.svg %}
+<figcaption>그림 2-B. 같은 "독일 강세(+5%)" 뷰를 넣었을 때 전통적 MVO(표 3)와 Black-Litterman(표 4)의 비중 편차 비교</figcaption>
+</figure>
+{:/nomarkdown}
 
 ### 뷰가 여러 개일 때
 

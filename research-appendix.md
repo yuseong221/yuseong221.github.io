@@ -113,6 +113,13 @@ IV_t-RV_{t,t+H}
 
 기대 분산을 실제보다 작게 추정하면 프리미엄은 실제보다 커진다. 내재 분산 자체에도 측정 오차가 있다면 그 오차도 추가된다. 따라서 ‘프리미엄이 높다’는 결과를 해석하기 전에 기대 분산 모형의 성능과 안정성을 확인해야 한다.
 
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/vkospi-vrp-errors.svg %}
+<figcaption>그림. 고정된 내재 분산 아래 기대 분산 오차가 프리미엄에 반대 부호로 전이되는 시소 구조(왼쪽)와 학습 구간 차단 규칙 s+H ≤ t (오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
+
 [본문의 VIX 분해 설명으로 돌아가기]({{ '/research/vkospi-literature/' | relative_url }}#bh)
 
 <h2 id="units">B. 예측 기간과 단위를 맞추는 방법</h2>
@@ -300,6 +307,11 @@ E[L]=\sum_{\ell=1}^{\infty}P(L\geq\ell)
 </div>
 
 이는 관측된 위기의 실제 길이가 아니라 **모형이 암시하는 평균 체류기간**이다. 예를 들어 pₖₖ=0.95이면 평균은 20개 관측 간격이다.
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 왜 1/(1 - pₖₖ)일까?</div>
+  <p>매일 5% 확률($1 - p_{kk} = 0.05$)로 위기 국면에서 탈출하는 주사위를 던진다고 생각해 보세요. 성공 확률이 $q$인 기하분포의 평균 대기 시간은 정확히 $1/q = 1/0.05 = 20$일입니다!</p>
+</div>
 
 [본문의 MS-GARCH 설명으로 돌아가기]({{ '/research/vkospi-literature/' | relative_url }}#forecast)
 

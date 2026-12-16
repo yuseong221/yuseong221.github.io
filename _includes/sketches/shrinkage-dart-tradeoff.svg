@@ -1,0 +1,48 @@
+<svg class="sketch-svg" viewBox="0 0 840 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="공분산 행렬 Shrinkage의 다트 비유와 편향-분산 트레이드오프">
+  <title>Shrinkage 편향-분산 트레이드오프와 다트 비유</title>
+  <text x="28" y="34" class="sk-title">Shrinkage 한눈에 보기: "다트 비유"로 이해하는 편향-분산 트레이드오프</text>
+  <text x="28" y="56" class="sk-sub">Σ̂ = δ·F + (1-δ)·S  —  시끄러운 표본(S)과 단순한 구조(F)를 섞어 참값 Σ에 다가갑니다</text>
+  <g transform="translate(0, 12)">
+    <rect x="24" y="64" width="248" height="202" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+    <text x="148" y="90" text-anchor="middle" class="sk-label sk-t-coral">① 표본공분산 S (불편, 고분산)</text>
+    <circle cx="148" cy="166" r="56" fill="none" class="sk-border" stroke-width="1.5"/>
+    <circle cx="148" cy="166" r="36" fill="none" class="sk-border" stroke-width="1.5"/>
+    <circle cx="148" cy="166" r="14" class="sk-fill-amber-soft sk-amber" stroke-width="1.6"/>
+    <text x="148" y="171" text-anchor="middle" class="sk-small">Σ</text>
+    <circle cx="106" cy="134" r="5" class="sk-fill-coral"/>
+    <circle cx="188" cy="130" r="5" class="sk-fill-coral"/>
+    <circle cx="114" cy="204" r="5" class="sk-fill-coral"/>
+    <circle cx="192" cy="196" r="5" class="sk-fill-coral"/>
+    <circle cx="144" cy="116" r="5" class="sk-fill-coral"/>
+    <circle cx="158" cy="212" r="5" class="sk-fill-coral"/>
+    <circle cx="98" cy="170" r="5" class="sk-fill-coral"/>
+    <text x="148" y="248" text-anchor="middle" class="sk-small">평균은 Σ지만, 매번 너무 크게 튐!</text>
+    <rect x="296" y="64" width="248" height="202" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+    <text x="420" y="90" text-anchor="middle" class="sk-label sk-t-blue">② 목표행렬 F (편향, 저분산)</text>
+    <circle cx="420" cy="166" r="56" fill="none" class="sk-border" stroke-width="1.5"/>
+    <circle cx="420" cy="166" r="36" fill="none" class="sk-border" stroke-width="1.5"/>
+    <circle cx="420" cy="166" r="14" class="sk-fill-amber-soft sk-amber" stroke-width="1.6"/>
+    <text x="420" y="171" text-anchor="middle" class="sk-small">Σ</text>
+    <circle cx="454" cy="138" r="5" class="sk-fill-blue"/>
+    <circle cx="462" cy="144" r="5" class="sk-fill-blue"/>
+    <circle cx="448" cy="147" r="5" class="sk-fill-blue"/>
+    <circle cx="458" cy="133" r="5" class="sk-fill-blue"/>
+    <circle cx="464" cy="151" r="5" class="sk-fill-blue"/>
+    <text x="420" y="248" text-anchor="middle" class="sk-small">안정적이지만 등상관 가정이라 살짝 빗나감</text>
+    <rect x="568" y="64" width="248" height="202" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+    <text x="692" y="90" text-anchor="middle" class="sk-label sk-t-teal">③ Shrinkage: δF + (1-δ)S ★</text>
+    <circle cx="692" cy="166" r="56" fill="none" class="sk-border" stroke-width="1.5"/>
+    <circle cx="692" cy="166" r="36" fill="none" class="sk-border" stroke-width="1.5"/>
+    <circle cx="692" cy="166" r="14" class="sk-fill-amber-soft sk-amber" stroke-width="1.6"/>
+    <text x="692" y="171" text-anchor="middle" class="sk-small">Σ</text>
+    <circle cx="698" cy="157" r="5" class="sk-fill-teal"/>
+    <circle cx="705" cy="165" r="5" class="sk-fill-teal"/>
+    <circle cx="688" cy="173" r="5" class="sk-fill-teal"/>
+    <circle cx="694" cy="162" r="5" class="sk-fill-teal"/>
+    <circle cx="702" cy="172" r="5" class="sk-fill-teal"/>
+    <circle cx="685" cy="160" r="5" class="sk-fill-teal"/>
+    <text x="692" y="248" text-anchor="middle" class="sk-small sk-t-teal">오차 제곱합(MSE)이 가장 작아짐!</text>
+  </g>
+  <rect x="24" y="294" width="792" height="46" rx="11" class="sk-fill-amber-soft sk-amber" stroke-width="1.6"/>
+  <text x="420" y="322" text-anchor="middle" class="sk-note">최적 축소 강도 δ* ≈ (π - ρ) / (nγ)  ⇒  표본 노이즈 π↑ : 더 많이 축소(δ↑)  |  타겟 오차 γ↑ : 덜 축소(δ↓)</text>
+</svg>

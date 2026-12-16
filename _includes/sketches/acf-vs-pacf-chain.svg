@@ -1,0 +1,81 @@
+<svg class="sketch-svg" viewBox="0 0 840 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ACF와 PACF의 직관적 차이와 AR MA 절단 패턴 비교">
+  <title>ACF vs PACF 직관 도식 및 AR/MA 패턴 비교</title>
+  <defs>
+    <marker id="sk-acf-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="sk-acf-arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-coral" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="sk-acf-arr-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-teal" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">ACF vs PACF: "중간 다리"를 두느냐, 끊느냐의 차이</text>
+  <text x="28" y="56" class="sk-sub">예시: AR(1) 모형 Y(t) = 0.8 Y(t-1) + e(t)</text>
+  <rect x="24" y="74" width="386" height="292" rx="14" class="sk-fill-alt sk-border" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <text x="44" y="102" class="sk-label sk-t-blue">① ACF(k=2): 간접 효과까지 모두 합산</text>
+  <circle cx="88" cy="166" r="28" class="sk-fill-paper sk-ink" stroke-width="2.2"/>
+  <text x="88" y="172" text-anchor="middle" class="sk-label">Y(t-2)</text>
+  <circle cx="217" cy="166" r="28" class="sk-fill-amber-soft sk-amber" stroke-width="2.2"/>
+  <text x="217" y="172" text-anchor="middle" class="sk-label">Y(t-1)</text>
+  <circle cx="346" cy="166" r="28" class="sk-fill-paper sk-ink" stroke-width="2.2"/>
+  <text x="346" y="172" text-anchor="middle" class="sk-label">Y(t)</text>
+  <path d="M118,165 Q152,160 185,165" fill="none" class="sk-blue" stroke-width="2.5" stroke-linecap="round" marker-end="url(#sk-acf-arr-b)"/>
+  <text x="152" y="153" text-anchor="middle" class="sk-note sk-t-blue">×0.8</text>
+  <path d="M247,165 Q281,160 314,165" fill="none" class="sk-blue" stroke-width="2.5" stroke-linecap="round" marker-end="url(#sk-acf-arr-b)"/>
+  <text x="281" y="153" text-anchor="middle" class="sk-note sk-t-blue">×0.8</text>
+  <path d="M92,135 Q217,96 340,134" fill="none" class="sk-blue" stroke-width="2.3" stroke-dasharray="5,4" stroke-linecap="round" marker-end="url(#sk-acf-arr-b)"/>
+  <rect x="136" y="108" width="162" height="24" rx="8" class="sk-fill-blue-soft"/>
+  <text x="217" y="125" text-anchor="middle" class="sk-note sk-t-blue">ACF(2) = 0.8² = 0.64</text>
+  <line x1="42" y1="214" x2="392" y2="214" class="sk-border" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="44" y="242" class="sk-label sk-t-coral">② PACF(k=2): 중간 시점 Y(t-1) 통제!</text>
+  <circle cx="88" cy="304" r="28" class="sk-fill-paper sk-ink" stroke-width="2.2"/>
+  <text x="88" y="310" text-anchor="middle" class="sk-label">Y(t-2)</text>
+  <circle cx="217" cy="304" r="28" class="sk-fill-paper sk-muted" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="217" y="310" text-anchor="middle" class="sk-note sk-t-muted">Y(t-1)</text>
+  <line x1="195" y1="282" x2="239" y2="326" class="sk-coral" stroke-width="3" stroke-linecap="round"/>
+  <line x1="239" y1="282" x2="195" y2="326" class="sk-coral" stroke-width="3" stroke-linecap="round"/>
+  <text x="217" y="348" text-anchor="middle" class="sk-small sk-t-coral">중간 경로 차단(회귀 통제)</text>
+  <circle cx="346" cy="304" r="28" class="sk-fill-paper sk-ink" stroke-width="2.2"/>
+  <text x="346" y="310" text-anchor="middle" class="sk-label">Y(t)</text>
+  <path d="M98,274 Q217,246 334,274" fill="none" class="sk-coral" stroke-width="2.3" stroke-linecap="round" marker-end="url(#sk-acf-arr-c)"/>
+  <rect x="148" y="247" width="138" height="24" rx="8" class="sk-fill-coral-soft"/>
+  <text x="217" y="264" text-anchor="middle" class="sk-note sk-t-coral">PACF(2) = 0 (절단!)</text>
+  <rect x="430" y="74" width="386" height="292" rx="14" class="sk-fill-alt sk-border" stroke-width="1.6"/>
+  <text x="450" y="102" class="sk-label sk-t-teal">③ 차수 판별 치트시트 (모집단 패턴)</text>
+  <text x="452" y="132" class="sk-note sk-t-blue">AR(1): ACF 서서히 감쇠 / PACF k=1 이후 절단</text>
+  <line x1="455" y1="200" x2="608" y2="200" class="sk-ink" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="466" y="146" width="16" height="54" rx="3" class="sk-fill-blue"/>
+  <rect x="492" y="157" width="16" height="43" rx="3" class="sk-fill-blue"/>
+  <rect x="518" y="166" width="16" height="34" rx="3" class="sk-fill-blue"/>
+  <rect x="544" y="174" width="16" height="26" rx="3" class="sk-fill-blue"/>
+  <rect x="570" y="180" width="16" height="20" rx="3" class="sk-fill-blue"/>
+  <path d="M474,142 Q530,156 588,176" fill="none" class="sk-coral" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="530" y="218" text-anchor="middle" class="sk-small">ACF (서서히 감쇠)</text>
+  <line x1="642" y1="200" x2="795" y2="200" class="sk-ink" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="653" y="146" width="16" height="54" rx="3" class="sk-fill-coral"/>
+  <rect x="679" y="196" width="16" height="4" rx="2" class="sk-fill-coral-soft"/>
+  <rect x="705" y="196" width="16" height="4" rx="2" class="sk-fill-coral-soft"/>
+  <rect x="731" y="196" width="16" height="4" rx="2" class="sk-fill-coral-soft"/>
+  <rect x="757" y="196" width="16" height="4" rx="2" class="sk-fill-coral-soft"/>
+  <text x="728" y="172" text-anchor="middle" class="sk-small sk-t-coral">p=1 뒤 뚝 끊김!</text>
+  <text x="718" y="218" text-anchor="middle" class="sk-small">PACF (절단)</text>
+  <line x1="448" y1="234" x2="798" y2="234" class="sk-border" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="452" y="260" class="sk-note sk-t-teal">MA(1): ACF k=1 이후 절단 / PACF 서서히 감쇠</text>
+  <line x1="455" y1="330" x2="608" y2="330" class="sk-ink" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="466" y="278" width="16" height="52" rx="3" class="sk-fill-teal"/>
+  <rect x="492" y="326" width="16" height="4" rx="2" class="sk-fill-teal-soft"/>
+  <rect x="518" y="326" width="16" height="4" rx="2" class="sk-fill-teal-soft"/>
+  <rect x="544" y="326" width="16" height="4" rx="2" class="sk-fill-teal-soft"/>
+  <rect x="570" y="326" width="16" height="4" rx="2" class="sk-fill-teal-soft"/>
+  <text x="542" y="302" text-anchor="middle" class="sk-small sk-t-teal">q=1 뒤 절단!</text>
+  <text x="530" y="348" text-anchor="middle" class="sk-small">ACF (절단)</text>
+  <line x1="642" y1="330" x2="795" y2="330" class="sk-ink" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="653" y="280" width="16" height="50" rx="3" class="sk-fill-amber"/>
+  <rect x="679" y="330" width="16" height="32" rx="3" class="sk-fill-amber"/>
+  <rect x="705" y="306" width="16" height="24" rx="3" class="sk-fill-amber"/>
+  <rect x="731" y="330" width="16" height="16" rx="3" class="sk-fill-amber"/>
+  <rect x="757" y="319" width="16" height="11" rx="3" class="sk-fill-amber"/>
+  <text x="720" y="352" text-anchor="middle" class="sk-small">PACF (교대 감쇠)</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg class="sketch-svg" viewBox="0 0 840 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="전통적 평균-분산 최적화와 Black-Litterman 비중 편차 비교">
+  <title>Black-Litterman 분해 공식 및 전통적 MVO와의 비교</title>
+  <text x="28" y="34" class="sk-title">독일 강세(+5%) 뷰 1개를 넣었을 때: 전통적 MVO vs Black-Litterman</text>
+  <text x="28" y="56" class="sk-sub">w* = [1/(1+τ)] · ( w_eq  +  P'Λ )  —  뷰에 없는 나라는 건드리지 않고 깔끔하게 분해됩니다!</text>
+  <rect x="24" y="76" width="386" height="248" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="102" class="sk-label sk-t-coral">① 전통적 MVO 비중 편차 (표 3)</text>
+  <line x1="214" y1="116" x2="214" y2="296" class="sk-ink" stroke-width="1.6"/>
+  <text x="52" y="135" class="sk-small">호주 (뷰 없음)</text>
+  <rect x="200" y="122" width="14" height="16" rx="3" class="sk-fill-coral"/>
+  <text x="194" y="135" text-anchor="end" class="sk-small sk-t-coral">-6.7%</text>
+  <text x="52" y="160" class="sk-small">캐나다 (뷰 없음)</text>
+  <rect x="204" y="147" width="10" height="16" rx="3" class="sk-fill-coral"/>
+  <text x="198" y="160" text-anchor="end" class="sk-small sk-t-coral">-4.5%</text>
+  <text x="52" y="185" class="sk-small">프랑스</text>
+  <rect x="134" y="172" width="80" height="16" rx="3" class="sk-fill-coral-soft sk-coral" stroke-width="1.6"/>
+  <text x="128" y="185" text-anchor="end" class="sk-small sk-t-coral">-55.3%</text>
+  <text x="52" y="210" class="sk-small">독일</text>
+  <rect x="214" y="197" width="112" height="16" rx="3" class="sk-fill-coral-soft sk-coral" stroke-width="1.6"/>
+  <text x="332" y="210" class="sk-small sk-t-coral">+78.1%</text>
+  <text x="52" y="235" class="sk-small">일본 (뷰 없음)</text>
+  <rect x="214" y="222" width="10" height="16" rx="3" class="sk-fill-coral"/>
+  <text x="230" y="235" class="sk-small sk-t-coral">+3.3%</text>
+  <text x="52" y="260" class="sk-small">영국</text>
+  <rect x="163" y="247" width="51" height="16" rx="3" class="sk-fill-coral-soft sk-coral" stroke-width="1.6"/>
+  <text x="157" y="260" text-anchor="end" class="sk-small sk-t-coral">-35.2%</text>
+  <text x="52" y="285" class="sk-small">미국 (뷰 없음)</text>
+  <rect x="214" y="272" width="14" height="16" rx="3" class="sk-fill-coral"/>
+  <text x="234" y="285" class="sk-small sk-t-coral">+5.1%</text>
+  <text x="217" y="314" text-anchor="middle" class="sk-small sk-t-coral">관계없는 4개국까지 요동! (오차 극대화)</text>
+  <rect x="430" y="76" width="386" height="248" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="450" y="102" class="sk-label sk-t-teal">② Black-Litterman 비중 편차 (표 4) ★</text>
+  <line x1="620" y1="116" x2="620" y2="296" class="sk-ink" stroke-width="1.6"/>
+  <text x="458" y="135" class="sk-small">호주 (뷰 없음)</text>
+  <circle cx="620" cy="130" r="4" class="sk-fill-teal"/>
+  <text x="632" y="135" class="sk-small sk-t-teal">0.0% (변화 없음!)</text>
+  <text x="458" y="160" class="sk-small">캐나다 (뷰 없음)</text>
+  <circle cx="620" cy="155" r="4" class="sk-fill-teal"/>
+  <text x="632" y="160" class="sk-small sk-t-teal">0.0% (변화 없음!)</text>
+  <text x="458" y="185" class="sk-small">프랑스 (-29.5%p)</text>
+  <rect x="598" y="172" width="22" height="16" rx="3" class="sk-fill-blue"/>
+  <text x="592" y="185" text-anchor="end" class="sk-small sk-t-blue">-8.9%</text>
+  <text x="458" y="210" class="sk-small">독일 (+100%p)</text>
+  <rect x="620" y="197" width="76" height="16" rx="3" class="sk-fill-teal"/>
+  <text x="702" y="210" class="sk-small sk-t-teal">+30.2%</text>
+  <text x="458" y="235" class="sk-small">일본 (뷰 없음)</text>
+  <circle cx="620" cy="230" r="4" class="sk-fill-teal"/>
+  <text x="632" y="235" class="sk-small sk-t-teal">0.0% (변화 없음!)</text>
+  <text x="458" y="260" class="sk-small">영국 (-70.5%p)</text>
+  <rect x="566" y="247" width="54" height="16" rx="3" class="sk-fill-blue"/>
+  <text x="560" y="260" text-anchor="end" class="sk-small sk-t-blue">-21.3%</text>
+  <text x="458" y="285" class="sk-small">미국 (뷰 없음)</text>
+  <circle cx="620" cy="280" r="4" class="sk-fill-teal"/>
+  <text x="632" y="285" class="sk-small sk-t-teal">0.0% (변화 없음!)</text>
+  <text x="623" y="314" text-anchor="middle" class="sk-small sk-t-teal">오직 뷰 포트폴리오 p 방향으로만 정확히 λ/(1+τ)배 이동!</text>
+  <rect x="24" y="334" width="792" height="30" rx="8" class="sk-fill-amber-soft"/>
+  <text x="420" y="354" text-anchor="middle" class="sk-small">핵심 직관: 새 뷰가 이미 모델이 암시하던 수익률(p'μ̃)과 똑같으면 Λ = 0 → 포트폴리오는 1mm도 안 움직입니다!</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg class="sketch-svg" viewBox="0 0 840 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="직교분해 R = R* + wR(e*) + n과 평균-분산 프론티어 상의 특수 수익률 위치">
+  <title>직교분해와 프론티어 위의 특수 수익률 위치</title>
+  <defs>
+    <marker id="sk-coh2-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-coral" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">직교분해의 기하학: 왜 R* + wR^(e*) 만이 프론티어인가?</text>
+  <text x="28" y="56" class="sk-sub">임의의 수익률 Rⁱ = R* + wⁱR^(e*) + nⁱ  —  잡음 nⁱ는 평균은 0인데 분산만 늘립니다!</text>
+  <rect x="24" y="74" width="444" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="100" class="sk-label">① (σ, E) 평면 위의 프론티어와 R*의 의외의 위치</text>
+  <line x1="78" y1="322" x2="438" y2="322" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="78" y1="322" x2="78" y2="112" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <text x="430" y="344" text-anchor="end" class="sk-small">표준편차 σ(R) →</text>
+  <text x="64" y="124" text-anchor="end" class="sk-small">E(R)</text>
+  <path d="M402,126 C220,152 146,192 146,222 C146,252 220,292 402,314" fill="none" class="sk-blue" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M78,214 L388,120" fill="none" class="sk-teal" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="78" cy="214" r="5.5" class="sk-fill-teal"/>
+  <text x="90" y="210" class="sk-small sk-t-teal">Rᶠ (무위험)</text>
+  <circle cx="146" cy="222" r="6" class="sk-fill-amber"/>
+  <text x="158" y="226" class="sk-small sk-t-amber">R^(min var)</text>
+  <circle cx="212" cy="268" r="7" class="sk-fill-coral"/>
+  <text x="226" y="274" class="sk-label sk-t-coral">R* (하단 비효율 구간!)</text>
+  <text x="226" y="294" class="sk-small">원점에 가장 가까운(최소 E[R²]) 점</text>
+  <circle cx="222" cy="170" r="6" class="sk-fill-blue"/>
+  <circle cx="336" cy="170" r="6" class="sk-fill-purple"/>
+  <line x1="230" y1="170" x2="326" y2="170" class="sk-coral" stroke-width="2.4" marker-end="url(#sk-coh2-arr)"/>
+  <text x="278" y="160" text-anchor="middle" class="sk-small sk-t-coral">+ nⁱ (분산만 추가!)</text>
+  <text x="222" y="152" text-anchor="middle" class="sk-small sk-t-blue">R^(mv)</text>
+  <text x="348" y="175" class="sk-label sk-t-purple">Rⁱ</text>
+  <rect x="486" y="74" width="330" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="506" y="100" class="sk-label">② 세 직교 성분의 역할 분담</text>
+  <rect x="506" y="118" width="290" height="62" rx="10" class="sk-fill-coral-soft sk-coral" stroke-width="1.8"/>
+  <text x="522" y="142" class="sk-label sk-t-coral">R*  (가격 = 1, x*의 수익률)</text>
+  <text x="522" y="165" class="sk-small">모든 초과수익률과 직교 · 프론티어 기준점</text>
+  <rect x="506" y="194" width="290" height="62" rx="10" class="sk-fill-blue-soft sk-blue" stroke-width="1.8"/>
+  <text x="522" y="218" class="sk-label sk-t-blue">wⁱ · R^(e*)  (가격 = 0, 평균 대표)</text>
+  <text x="522" y="241" class="sk-small">w를 조절해 프론티어 곡선 위를 이동!</text>
+  <rect x="506" y="270" width="290" height="68" rx="10" class="sk-fill-purple-soft sk-purple" stroke-width="1.8"/>
+  <text x="522" y="294" class="sk-label sk-t-purple">nⁱ  (가격 = 0, E(nⁱ) = 0)</text>
+  <text x="522" y="316" class="sk-small">평균은 0이고 분산 σ²(nⁱ)만 덧붙이는 잡음</text>
+  <text x="522" y="332" class="sk-small sk-t-teal">⇒ 프론티어 조건은 단 하나: nⁱ = 0 !</text>
+</svg>

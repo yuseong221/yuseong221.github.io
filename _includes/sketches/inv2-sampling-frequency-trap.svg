@@ -1,0 +1,40 @@
+<svg class="sketch-svg" viewBox="0 0 840 335" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="관측 기간을 늘리는 것과 같은 기간을 더 잘게 쪼개는 것의 연율 평균 표준오차 차이">
+  <title>표본 기간 늘리기 vs 관측 빈도 높이기</title>
+  <text x="28" y="34" class="sk-title">통계적 추정의 함정: "더 자주 관측하면 평균이 정확해질까?"</text>
+  <text x="28" y="56" class="sk-sub">연율 로그평균의 표준오차 SE = σ / √T  —  결국 관측 횟수 N이 아니라 총 기간 T가 결정합니다!</text>
+  <rect x="24" y="76" width="388" height="236" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="44" y="104" class="sk-label sk-t-teal">✓ A. 총 관측 기간 T를 4배 늘리기 (1년 → 4년)</text>
+  <line x1="48" y1="162" x2="386" y2="162" class="sk-ink" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="56" cy="162" r="5" class="sk-fill-teal"/>
+  <circle cx="136" cy="162" r="5" class="sk-fill-teal"/>
+  <circle cx="216" cy="162" r="5" class="sk-fill-teal"/>
+  <circle cx="296" cy="162" r="5" class="sk-fill-teal"/>
+  <circle cx="376" cy="162" r="5" class="sk-fill-teal"/>
+  <text x="96" y="148" text-anchor="middle" class="sk-small">1년</text>
+  <text x="176" y="148" text-anchor="middle" class="sk-small">2년</text>
+  <text x="256" y="148" text-anchor="middle" class="sk-small">3년</text>
+  <text x="336" y="148" text-anchor="middle" class="sk-small">4년</text>
+  <rect x="48" y="192" width="340" height="98" rx="10" class="sk-fill-paper sk-teal" stroke-width="1.5"/>
+  <text x="218" y="218" text-anchor="middle" class="sk-math">SE = σ / √(4T) = (1/2) · σ / √T</text>
+  <text x="218" y="246" text-anchor="middle" class="sk-note sk-t-teal">오차가 진짜 절반으로 줄어든다!</text>
+  <text x="218" y="272" text-anchor="middle" class="sk-small">새로운 시간의 정보가 실제로 쌓이기 때문</text>
+  <rect x="430" y="76" width="386" height="236" rx="14" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="450" y="104" class="sk-label sk-t-coral">✗ B. 같은 1년을 1분 단위로 잘게 쪼개기 (T 고정)</text>
+  <line x1="454" y1="162" x2="788" y2="162" class="sk-ink" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="464" cy="162" r="6" class="sk-fill-coral"/>
+  <circle cx="504" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="544" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="584" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="624" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="664" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="704" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="744" cy="162" r="3.5" class="sk-fill-muted"/>
+  <circle cx="778" cy="162" r="6" class="sk-fill-coral"/>
+  <text x="464" y="144" text-anchor="middle" class="sk-small sk-t-coral">S₀</text>
+  <text x="621" y="144" text-anchor="middle" class="sk-small sk-t-muted">중간 항은 전부 상쇄!(망원합)</text>
+  <text x="778" y="144" text-anchor="middle" class="sk-small sk-t-coral">S_T</text>
+  <rect x="454" y="192" width="338" height="98" rx="10" class="sk-fill-paper sk-coral" stroke-width="1.5"/>
+  <text x="623" y="218" text-anchor="middle" class="sk-math">μ̂_log = (1/T) Σ rᵢ = ln(S_T / S₀) / T</text>
+  <text x="623" y="246" text-anchor="middle" class="sk-note sk-t-coral">SE = σ / √T  (N을 아무리 키워도 불변!)</text>
+  <text x="623" y="272" text-anchor="middle" class="sk-small">고빈도 데이터는 변동성(σ) 추정엔 좋지만 평균엔 무력!</text>
+</svg>

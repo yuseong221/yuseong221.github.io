@@ -4,12 +4,29 @@ title: "[스펙트럴 그래프 이론 #1] 그래프를 행렬로, 행렬을 다
 date: 2026-07-21
 categories: [math, graph-theory]
 tags: [spectral-graph-theory, linear-algebra, laplacian]
+description: "인접행렬, 확산행렬, 라플라시안 행렬의 차이와 스펙트럴 정리, Fiedler 값 λ₂의 직관을 그림과 함께 정리합니다."
 math: true
 ---
 
 > 이 시리즈는 Daniel Spielman(Yale University)의 강의노트 [Spectral and Algebraic Graph Theory](https://www.cs.yale.edu/homes/spielman/sagt/sagt.pdf)를 공부하면서 제 나름대로 정리한 글입니다. 원저작물을 그대로 옮긴 것이 아니라 제가 이해한 내용을 재구성한 것이므로, 정확한 정의·증명은 반드시 원문을 함께 참고하시길 권합니다.
 
-**1. 그래프와 행렬** · [2. 레일리 몫]({% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}) · [3. 그래프 그리기]({% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}) · [4. 인접행렬]({% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}) · [5. 기본 그래프]({% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %})
+<nav class="series-nav" aria-label="스펙트럴 그래프 이론 연재">
+  <strong>스펙트럴 시리즈</strong>
+  <span class="current-ep">1. 그래프와 행렬</span>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}">2. 레일리 몫</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}">3. 그래프 그리기</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}">4. 인접행렬</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %}">5. 기본 그래프</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 1편 핵심 요약</div>
+  <ul>
+    <li>그래프를 행렬로 바꾸는 세 가지 렌즈: <strong>인접행렬</strong>($M_G$), <strong>확산행렬</strong>($M_G D_G^{-1}$), <strong>라플라시안</strong>($D_G - M_G$).</li>
+    <li>라플라시안 이차형식 $x^T L_G x = \sum w_{a,b}(x(a)-x(b))^2 \ge 0$은 그래프 위 함수의 "매끄러움"을 잰다.</li>
+    <li>두 번째 고유값 $\lambda_2$(Fiedler 값)가 양수이면 그래프는 연결이고, 고유벡터 $\psi_2$는 그래프를 둘로 가르는 지도가 된다.</li>
+  </ul>
+</div>
 
 ## 왜 그래프를 행렬로 보는가
 
@@ -40,6 +57,18 @@ $$L_G \stackrel{\text{def}}{=} D_G - M_G$$
 $$x^T L_G x = \sum_{(a,b)\in E} w_{a,b}\,(x(a)-x(b))^2 \tag{1.1}$$
 
 이 식은 함수 $x: V \to \mathbb{R}$가 간선을 따라 얼마나 "매끄러운지"를 재는 값입니다. 인접한 두 정점에서 $x$의 값이 비슷하면 이 합은 작아지고, 값이 크게 요동치면 합도 커집니다. 이 하나의 식이 이후 이 시리즈 전체를 관통하는 핵심 아이디어입니다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-three-views.svg %}
+<figcaption>그림. 라플라시안 L = D − M 의 세 가지 직관: 차수·인접 행렬, 스프링 탄성 에너지, 연결성과 λ₂</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 저주파 vs 고주파 고유벡터</div>
+  <p>기타 줄을 떠올려 보세요! <strong>저주파($\lambda_2$)</strong>는 줄 전체가 천천히 한 번만 출렁이는 기본음(이웃끼리 값이 비슷 → 클러스터링에 딱!), <strong>고주파($\lambda_n$)</strong>는 이웃마다 부호가 마구 뒤바뀌는 높은 음(그래프 색칠에 딱!)입니다.</p>
+</div>
 
 ## 대칭행렬과 스펙트럴 정리
 

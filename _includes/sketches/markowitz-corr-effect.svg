@@ -1,0 +1,58 @@
+<svg class="sketch-svg" viewBox="0 0 840 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="상관계수에 따른 2자산 프론티어 모양과 공분산 행렬의 비대각항 지배">
+  <title>상관계수 ρ와 분산투자의 기하학</title>
+  <text x="28" y="34" class="sk-title">분산투자의 진짜 엔진: "종목 개수"가 아니라 "상관계수(ρ)"</text>
+  <text x="28" y="56" class="sk-sub">두 자산 A, B를 섞을 때 ρ에 따라 위험-수익 곡선이 왼쪽으로 휘어지는 정도가 완전히 달라집니다</text>
+  <rect x="24" y="74" width="414" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="100" class="sk-label">① 상관계수 ρ별 (σ, E) 도달가능 곡선</text>
+  <line x1="78" y1="312" x2="404" y2="312" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="78" y1="312" x2="78" y2="118" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <text x="396" y="334" text-anchor="end" class="sk-small">위험 (표준편차 σ) →</text>
+  <text x="64" y="130" text-anchor="end" class="sk-small">E</text>
+  <line x1="348" y1="142" x2="218" y2="274" class="sk-coral" stroke-width="2.5" stroke-dasharray="6,4" stroke-linecap="round"/>
+  <text x="304" y="232" class="sk-small sk-t-coral">ρ = +1 (직선: 효과 없음)</text>
+  <path d="M348,142 Q128,220 218,274" fill="none" class="sk-blue" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="192" y="176" class="sk-note sk-t-blue">ρ = 0 (왼쪽으로 볼록!)</text>
+  <path d="M348,142 L78,226 L218,274" fill="none" class="sk-teal" stroke-width="2.6" stroke-dasharray="4,3" stroke-linecap="round"/>
+  <circle cx="78" cy="226" r="6" class="sk-fill-teal"/>
+  <text x="90" y="220" class="sk-small sk-t-teal">ρ = -1 (위험 0 가능!)</text>
+  <circle cx="348" cy="142" r="6.5" class="sk-fill-coral"/>
+  <text x="360" y="146" class="sk-label">자산 A</text>
+  <circle cx="218" cy="274" r="6.5" class="sk-fill-amber"/>
+  <text x="230" y="280" class="sk-label">자산 B</text>
+  <circle cx="195" cy="240" r="6" class="sk-fill-blue"/>
+  <text x="114" y="262" class="sk-small sk-t-blue">B 혼자보다 낮은 σ!</text>
+  <rect x="456" y="74" width="360" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="476" y="100" class="sk-label">② N개 공분산 행렬: 비대각항이 압도한다</text>
+  <g transform="translate(502, 118)">
+    <rect x="0" y="0" width="34" height="34" rx="4" class="sk-fill-blue-soft sk-blue" stroke-width="1.6"/>
+    <rect x="38" y="0" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="76" y="0" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="114" y="0" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="0" y="38" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="38" y="38" width="34" height="34" rx="4" class="sk-fill-blue-soft sk-blue" stroke-width="1.6"/>
+    <rect x="76" y="38" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="114" y="38" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="0" y="76" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="38" y="76" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="76" y="76" width="34" height="34" rx="4" class="sk-fill-blue-soft sk-blue" stroke-width="1.6"/>
+    <rect x="114" y="76" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="0" y="114" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="38" y="114" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="76" y="114" width="34" height="34" rx="4" class="sk-fill-coral-soft sk-coral" stroke-width="1.4"/>
+    <rect x="114" y="114" width="34" height="34" rx="4" class="sk-fill-blue-soft sk-blue" stroke-width="1.6"/>
+    <text x="17" y="22" text-anchor="middle" class="sk-small sk-t-blue">σ₁₁</text>
+    <text x="55" y="60" text-anchor="middle" class="sk-small sk-t-blue">σ₂₂</text>
+    <text x="93" y="98" text-anchor="middle" class="sk-small sk-t-blue">σ₃₃</text>
+    <text x="131" y="136" text-anchor="middle" class="sk-small sk-t-blue">σ₄₄</text>
+    <text x="93" y="22" text-anchor="middle" class="sk-small sk-t-coral">공분산</text>
+    <text x="55" y="136" text-anchor="middle" class="sk-small sk-t-coral">공분산</text>
+    <text x="174" y="42" class="sk-small sk-t-blue">파란 대각항: N개</text>
+    <text x="174" y="62" class="sk-small">→ N 커지면 1/N → 0</text>
+    <text x="174" y="102" class="sk-small sk-t-coral">빨간 비대각항: N(N-1)개</text>
+    <text x="174" y="122" class="sk-small">→ 끝까지 살아남는</text>
+    <text x="174" y="142" class="sk-small sk-t-coral">평균 공분산 바닥!</text>
+  </g>
+  <rect x="476" y="282" width="320" height="54" rx="10" class="sk-fill-amber-soft sk-amber" stroke-width="1.5"/>
+  <text x="636" y="305" text-anchor="middle" class="sk-note">등가중 분산 ≈ (1/N)·평균분산 + (1 - 1/N)·평균공분산</text>
+  <text x="636" y="326" text-anchor="middle" class="sk-small">은행주 60개보다, 서로 다른 업종 10개가 훨씬 안전하다!</text>
+</svg>

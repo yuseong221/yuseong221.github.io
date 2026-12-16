@@ -3,11 +3,21 @@ title: "해로드(Harrod)의 경제성장모형"
 date: 2026-09-09
 categories: [economics]
 tags: [경제성장론, 해로드모형, 케인지언경제학, macroeconomics]
+description: "해로드(1939) 경제성장모형의 세 성장률(실제·적정·자연), 황금시대 균형, 그리고 두 가지 나이프 엣지 불안정성을 그래프와 직관 노트로 정리합니다."
 math: true
 toc: true
 ---
 
 > 이 글은 Ian St. John, *Harrod's Model of Economic Growth* (Haberdashers' School Occasional Paper No. 95, 2026. 2)의 내용을 바탕으로, 해로드(Roy Harrod)의 1939년 논문 "An Essay in Dynamic Theory"에서 제시된 경제성장모형의 핵심 개념과 수식 전개를 정리한 학습노트다.
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 해로드 성장모형, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>3대 성장률</strong>: 실제성장률($G_A=s/v_A$), 적정성장률($G_W=s/v_R$), 자연성장률($G_N\approx n+t$).</li>
+    <li><strong>첫 번째 나이프 엣지</strong>: $G_A$가 $G_W$에서 아주 살짝만 벗어나도 재고 부족·누적 → 투자 폭발/위축으로 균형에서 더 멀어집니다.</li>
+    <li><strong>두 번째 나이프 엣지</strong>: 저축·자본계수가 정하는 $G_W$와 인구·기술이 정하는 $G_N$이 우연히 같아질 자동 장치가 없습니다.</li>
+  </ul>
+</div>
 
 ## 1. 개요
 
@@ -17,7 +27,14 @@ toc: true
 
 이 노트에서는 해로드가 구분한 세 가지 성장 개념—**실제성장률(actual growth)**, **적정성장률(warranted/equilibrium growth)**, **자연성장률(natural rate of growth)**—을 그의 기본성장방정식(fundamental growth equation)을 중심으로 정리하고, 균형성장이 왜 구조적으로 불안정한지("나이프 엣지" 문제)를 살펴본 뒤 모형에 대한 주요 비판을 소개한다.
 
-케인즈와 마찬가지로 해로드도 경제가 **계획된 저축 = 계획된 투자**일 때 균형 상태에 있다고 보았다. 다만 케인즈에게 균형은 국민소득의 특정 *수준*이었던 반면, 해로드에게 균형은 국민소득의 특정 *성장률*이다. 계획된 저축과 계획된 투자가 일치하는 이 균형성장률을 **적정성장률(G_W)**라 부르며, 이는 실제성장률(G_A), 장기적으로 지속 가능한 **자연성장률(G_N)**과 구분된다.
+케인즈와 마찬가지로 해로드도 경제가 **계획된 저축 = 계획된 투자**일 때 균형 상태에 있다고 보았다. 다만 케인즈에게 균형은 국민소득의 특정 *수준*이었던 반면, 해로드에게 균형은 국민소득의 특정 *성장률*이다. 계획된 저축과 계획된 투자가 일치하는 이 균형성장률을 **적정성장률($G_W$)**라 부르며, 이는 **실제성장률($G_A$)**, 장기적으로 지속 가능한 **자연성장률($G_N$)**과 구분된다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/harrod-three-rates.svg %}
+<figcaption>그림 1. 해로드 모형의 세 가지 성장률(G_A, G_W, G_N)과 황금시대·나이프 엣지 관계 지도</figcaption>
+</figure>
+{:/nomarkdown}
 
 ---
 
@@ -160,6 +177,18 @@ $G_t^E=G_W$를 대입하면 $G_t=G_W$이다. 이 식의 기울기는 $G_W/(G_t^E
 | 9% | 약 −1.11% |
 
 위 표는 한 기간 안에서 차이가 증폭되는 모습을 보여준다. 다음 기간에도 그 차이가 커지려면 기업의 기대 수정 규칙이 필요하다. 예컨대 실제성장이 기대를 웃돌아 재고가 부족해진 기업이 다음 기의 성장 기대와 투자를 더 높인다고 하자. 반대로 재고가 쌓이면 기대와 투자를 낮춘다. 이런 반응을 가정할 때 균형에서 멀어지는 누적 과정이 생긴다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/harrod-knife-edge.svg %}
+<figcaption>그림 2. 첫 번째 나이프 엣지(s=0.2, v_R=2 → G_W=10%): 기대가 10%에서 1%p만 벗어나도 실제성장률이 19.1% 또는 -1.1%로 크게 튄다.</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note warn">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 왜 "칼날(Knife-Edge)"이라 부를까?</div>
+  <p>균형점 $G_W = 10\%$에서 곡선의 기울기가 무려 $1/0.1 = 10$배입니다! 칼날 위에 세워 둔 구슬처럼, 오른쪽으로 1mm(기대 11%)만 밀어도 과열로 굴러떨어지고, 왼쪽으로 1mm(기대 9%)만 밀어도 마이너스 성장(-1.1%)으로 추락해 버립니다.</p>
+</div>
 
 ### 7.2 두 번째 나이프 엣지 — 적정성장 vs. 자연성장
 

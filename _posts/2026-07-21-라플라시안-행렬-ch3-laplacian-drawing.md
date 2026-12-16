@@ -4,12 +4,29 @@ title: "[스펙트럴 그래프 이론 #3] 라플라시안의 구조와, 고유�
 date: 2026-07-21
 categories: [math, graph-theory]
 tags: [spectral-graph-theory, laplacian, graph-drawing]
+description: "간선 하나짜리 라플라시안의 합으로 L = D − M을 재구성하고, 제약조건을 통해 Hall의 스펙트럴 그래프 그리기 알고리즘이 최적인 이유를 도식으로 설명합니다."
 math: true
 ---
 
 > Daniel Spielman의 [Spectral and Algebraic Graph Theory](https://www.cs.yale.edu/homes/spielman/sagt/sagt.pdf) 강의노트를 공부하며 제 나름대로 재구성한 글입니다.
 
-[1. 그래프와 행렬]({% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}) · [2. 레일리 몫]({% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}) · **3. 그래프 그리기** · [4. 인접행렬]({% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}) · [5. 기본 그래프]({% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %})
+<nav class="series-nav" aria-label="스펙트럴 그래프 이론 연재">
+  <strong>스펙트럴 시리즈</strong>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}">1. 그래프와 행렬</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}">2. 레일리 몫</a>
+  <span class="current-ep">3. 그래프 그리기</span>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}">4. 인접행렬</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %}">5. 기본 그래프</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 3편 핵심 요약</div>
+  <ul>
+    <li>라플라시안은 "간선 하나짜리 랭크-1 행렬" $(\delta_a-\delta_b)(\delta_a-\delta_b)^T$ 들을 모두 더한 구조입니다.</li>
+    <li>간선 길이 제곱합을 최소화할 때 <strong>크기 고정($\lVert x\rVert^2=1$)·중심 고정($\mathbf{1}^Tx=0$)·축 직교($x\perp y$)</strong>를 걸면 퇴화해가 사라집니다.</li>
+    <li>그때 얻는 최적 좌표가 정확히 라플라시안의 저주파 고유벡터 $(\psi_2, \psi_3)$이며, 이를 <strong>Hall의 그래프 그리기</strong>라 합니다.</li>
+  </ul>
+</div>
 
 지난 글까지 라플라시안이 무엇이고 왜 그 고유값이 최적화 문제의 답인지 살펴봤습니다. 이번 글에서는 라플라시안이라는 행렬 자체의 구조를 좀 더 파헤치고, 이를 이용해서 실제로 그래프를 "예쁘게 그리는" 방법(Hall의 알고리즘)을 알아봅니다.
 
@@ -72,6 +89,18 @@ $\mathbf{1}$이 라플라시안의 가장 작은 고유값(=0)의 고유벡터�
 $$\sum_{(a,b)\in E}\left\|\binom{x(a)}{y(a)}-\binom{x(b)}{y(b)}\right\|^2 = x^TLx + y^TLy$$
 
 로 쓸 수 있습니다. 두 좌표를 따로 고르면 둘 다 $\psi_2$를 골라 모든 점이 한 직선에 놓일 수 있습니다. 그래서 $x,y$에 각각 크기와 중심 제약을 걸고 $x\perp y$도 요구합니다. 두 좌표를 함께 고르는 이 문제의 최적해 하나가 $x=\psi_2,\ y=\psi_3$입니다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-spring-energy.svg %}
+<figcaption>그림. 제약 없이 최소화할 때의 퇴화해(왼쪽) vs 정규직교 제약 하에서 (ψ₂, ψ₃)가 그래프를 펼쳐 주는 과정(오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note warn">
+  <div class="hand-note-title">⚠️ 손글씨 주의 메모 — Hall 드로잉의 맹점</div>
+  <p>목적함수에는 <strong>"연결된 정점을 가까이 당기는 힘"만 있고 "연결 안 된 정점을 밀어내는 힘"은 없습니다!</strong> 그래서 별그래프처럼 대칭이 강한 그래프에서는 서로 연결되지 않은 잎들이 같은 좌표에 포개질 수도 있습니다.</p>
+</div>
 
 간단한 예제로 확인해봅시다. 아래는 두 개의 삼각형이 다리(bridge) 하나로 연결된 그래프를, 임의의 레이아웃과 라플라시안 고유벡터 좌표로 각각 그린 것입니다.
 

@@ -4,12 +4,29 @@ title: "[스펙트럴 그래프 이론 #4] 인접행렬의 고유값, 코시 인
 date: 2026-07-21
 categories: [math, graph-theory]
 tags: [spectral-graph-theory, adjacency-matrix, perron-frobenius, interlacing]
+description: "인접행렬의 최대 고유값 샌드위치 부등식, 코시 인터레이싱 정리, Wilf 색칠수 상한, Perron-Frobenius 정리와 이분그래프 대칭성을 도식으로 정리합니다."
 math: true
 ---
 
 > Daniel Spielman의 [Spectral and Algebraic Graph Theory](https://www.cs.yale.edu/homes/spielman/sagt/sagt.pdf) 강의노트를 공부하며 제 나름대로 재구성한 글입니다.
 
-[1. 그래프와 행렬]({% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}) · [2. 레일리 몫]({% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}) · [3. 그래프 그리기]({% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}) · **4. 인접행렬** · [5. 기본 그래프]({% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %})
+<nav class="series-nav" aria-label="스펙트럴 그래프 이론 연재">
+  <strong>스펙트럴 시리즈</strong>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}">1. 그래프와 행렬</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}">2. 레일리 몫</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}">3. 그래프 그리기</a>
+  <span class="current-ep">4. 인접행렬</span>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %}">5. 기본 그래프</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 4편 핵심 요약</div>
+  <ul>
+    <li>인접행렬의 최대 고유값 $\mu_1$은 항상 <strong>평균차수 $d_{\text{avg}}$와 최대차수 $d_{\max}$ 사이</strong>에 놓입니다.</li>
+    <li><strong>코시 인터레이싱</strong>: 정점 하나를 지우면 남은 고유값들이 원래 고유값들 사이사이에 끼어듭니다 → 부분그래프의 $\mu_1$은 절대 커지지 않음!</li>
+    <li><strong>Perron-Frobenius</strong>: 연결그래프의 최대 고유벡터(Perron 벡터)는 모든 성분이 양수이며, $\mu_n = -\mu_1 \iff$ <strong>이분그래프</strong>입니다.</li>
+  </ul>
+</div>
 
 연결그래프에서 라플라시안의 최소 고유값에 대응하는 벡터는 상수벡터입니다. **인접행렬**에서는 어떨까요? 이번 글에서는 가장 큰 고유값에 대응하는 양의 고유벡터인 **Perron 벡터**와 그래프의 구조 사이의 관계를 살펴봅니다.
 
@@ -90,6 +107,18 @@ c. $$\mu_1 > \mu_2$$ (최대 고유값의 중복도는 1).
 $$M = \begin{pmatrix}0 & B\\ B^T & 0\end{pmatrix}$$
 
 이때 $B$는 두 정점 집합 사이의 연결을 기록하는 직사각형 블록입니다. 양쪽 크기가 같으면 정사각행렬일 수도 있습니다. $B$의 양의 특이값을 중복도까지 세어 $\sigma_1,\dots,\sigma_r$라 하면 $M$의 고유값은 각 $\pm\sigma_i$와 $n-2r$개의 0입니다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-perron-bipartite.svg %}
+<figcaption>그림. 최대 고유값의 위치와 코시 인터레이싱 교대 배치(왼쪽), 이분그래프에서 한쪽 그룹 부호 반전으로 스펙트럼 대칭이 생기는 원리(오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 절댓값 트릭 한 줄 기억법</div>
+  <p>인접행렬의 원소가 모두 0 이상($M_{ab}\ge 0$)이기 때문에, 벡터의 부호를 떼어내고 절댓값 $|x|$만 취하면 합이 줄어들 리가 없습니다($x^TMx \le |x|^T M |x|$)! 이 한 줄 부등식이 Perron-Frobenius 정리 전체를 여는 만능 열쇠입니다.</p>
+</div>
 
 ---
 

@@ -13,7 +13,21 @@ description: "정규분포, 위너 과정, 기하 브라운 운동, 두꺼운 �
 
 원문의 수학적 오기는 수정했으며 글 끝에 정오표를 첨부했다. **이토 보조정리, GBM의 정확한 해, 자기상관을 반영한 표준오차 등은 보충 내용**이다. 긴 유도는 이 글 끝의 부록에 정리했다.
 
-**시리즈:** [1장]({% post_url 2026-09-18-investments-01-financial-system %}) · 2장 · [이 장의 부록](#chapter-appendix)
+<nav class="series-nav" aria-label="투자론 연재">
+  <strong>투자론 시리즈</strong>
+  <a href="{% post_url 2026-09-18-investments-01-financial-system %}">1장: 금융시스템과 상품</a>
+  <span class="current-ep">2장: 확률과 주가모형</span>
+  <a href="#chapter-appendix">이 장의 부록</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 투자론 2장, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>위너 과정 → GBM</strong>: 독립 증분 덕분에 분산은 $T$에, 표준편차는 $\sqrt{T}$에 비례하며, 이토 보조정리로 <strong>로그수익률 평균은 $\mu - \sigma^2/2$</strong>가 된다.</li>
+    <li><strong>두꺼운 꼬리 경고</strong>: 고정 변동성 정규모형은 $-23\%$ 급락 확률을 $10^{-131}$로 과소평가하지만, 변동성이 시간에 따라 변하기만 해도 무조건부 꼬리는 두꺼워진다.</li>
+    <li><strong>추정의 불확실성</strong>: 평균의 표준오차는 $\sigma/\sqrt{T}$이므로, 관측 빈도를 1분 단위로 쪼개도 <em>총 관측 기간 $T$</em>를 늘리지 않으면 연율 평균은 더 정확해지지 않는다!</li>
+  </ul>
+</div>
 
 ## 원문 기호와 이 글의 약속
 
@@ -346,6 +360,13 @@ $$
 
 **주가가 정규분포라는 말과 로그수익률이 정규분포라는 말은 다르다.**
 
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/inv2-ito-drift-bridge.svg %}
+<figcaption>그림. 위너 과정 (dz)² = dt 에서 출발해 GBM의 이토 보정(-σ²/2)과 변동성 끌림(Volatility Drag)까지 한눈에 보기</figcaption>
+</figure>
+{:/nomarkdown}
+
 ![일반화 위너 과정과 기하 브라운 운동]({{ '/assets/img/investments/processes.png' | relative_url }})
 _같은 정규 충격으로 생성한 모의 경로다. 왼쪽은 가산적 과정, 오른쪽은 승산적 GBM이다. GBM은 정확한 전이식을 사용했다. 두 패널의 세로축 단위는 서로 다르다._
 
@@ -663,6 +684,18 @@ $$
 
 고정된 $$T$$ 안에서 관측 빈도만 높여도 연율 드리프트의 표준오차가 줄어드는 것은 아니다. **같은 간격의 관측을 더 오래 모으는 것**과 **같은 기간을 더 잘게 나누는 것**을 구별해야 한다. [부록 E](#appendix-e)에 전개했다.
 
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/inv2-sampling-frequency-trap.svg %}
+<figcaption>그림. 총 관측 기간 T를 늘릴 때(왼쪽) vs 같은 1년을 잘게 쪼갤 때(오른쪽) 연율 평균 표준오차의 결정적 차이</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 표준편차(SD) vs 표준오차(SE) 한 줄 구별</div>
+  <p><strong>표준편차($\sigma$)</strong>는 "내일 주가가 얼마나 들쭉날쭉할까?"(데이터 자체의 흩어짐)이고, <strong>표준오차($\sigma/\sqrt{N}$)</strong>는 "내가 계산한 평균값이 진짜 평균에서 얼마나 빗나갔을까?"(추정치의 불확실성)입니다. 표본을 4배 늘리면 오차는 절반이 되지만, 주식 자체의 출렁임이 절반이 되지는 않아요!</p>
+</div>
+
 ## 14. 조건부 분포: 평균과 변동성이 시간에 따라 바뀐다
 
 전체 기간에 하나의 평균과 분산을 적용하는 분석은 무조건부 분포를 요약한다. 과거 정보 $$\mathcal F_{t-1}$$를 이용해
@@ -717,6 +750,11 @@ $$
 $$
 
 분산이 실제로 변하면 부등호가 엄격하다. 이는 시변 변동성이 정규분포보다 큰 첨도를 만들어낼 수 있음을 보여준다. 모든 두꺼운 꼬리 현상을 이 한 가지 모형으로 설명한다는 뜻은 아니다.
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 왜 평온기 정규 + 위기기 정규를 섞으면 "두꺼운 꼬리"가 될까?</div>
+  <p>뾰족한 종 모양(평온기, 작은 $\sigma$)과 옆으로 넓게 퍼진 종 모양(위기기, 큰 $\sigma$)을 한 그릇에 섞어 보세요! 가운데는 뾰족한 놈이, 양옆 끝은 넓은 놈이 채우면서 <strong>단일 정규분포보다 꼬리가 훨씬 두꺼운 분포(첨도 &gt; 3)</strong>가 자연스럽게 탄생합니다.</p>
+</div>
 
 ## 15. 자기상관이 있으면 표준오차도 달라진다 — 보충
 

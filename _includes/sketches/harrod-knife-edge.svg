@@ -1,0 +1,49 @@
+<svg class="sketch-svg" viewBox="0 0 840 375" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="해로드 첫 번째 나이프 엣지 불안정성 그래프: 기대성장률 1%p 차이가 실제성장률 10%p 괴리로 증폭">
+  <title>해로드 나이프 엣지 불안정성 그래프</title>
+  <defs>
+    <marker id="sk-har2-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-coral" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="sk-har2-arr-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">첫 번째 "나이프 엣지": 균형에서 1%p만 빗나가도 왜 폭발할까?</text>
+  <text x="28" y="56" class="sk-sub">수치 예: s=0.2, v_R=2 → G_W = 10%  |  균형점 기울기 = 1/G_W = 10 (45°선보다 10배 가파름!)</text>
+  <line x1="88" y1="308" x2="532" y2="308" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="88" y1="308" x2="88" y2="82" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="88" y1="274" x2="520" y2="274" class="sk-border" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="76" y="279" text-anchor="end" class="sk-small">0%</text>
+  <line x1="88" y1="194" x2="520" y2="194" class="sk-border" stroke-width="1" stroke-dasharray="3,4"/>
+  <text x="76" y="199" text-anchor="end" class="sk-small">10%</text>
+  <line x1="88" y1="114" x2="520" y2="114" class="sk-border" stroke-width="1" stroke-dasharray="3,4"/>
+  <text x="76" y="119" text-anchor="end" class="sk-small">20%</text>
+  <text x="210" y="330" text-anchor="middle" class="sk-small">9%</text>
+  <text x="310" y="330" text-anchor="middle" class="sk-label sk-t-amber">10% (G_W)</text>
+  <text x="410" y="330" text-anchor="middle" class="sk-small">11%</text>
+  <text x="310" y="354" text-anchor="middle" class="sk-label">기업의 기대성장률 G_t^E (%)</text>
+  <text x="32" y="195" text-anchor="middle" transform="rotate(-90 32 195)" class="sk-label">실제성장률 G_t (%)</text>
+  <line x1="130" y1="210" x2="490" y2="178" class="sk-muted" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="492" y="176" class="sk-small sk-t-muted">G_t = G_t^E</text>
+  <path d="M188,304 Q250,248 310,194 Q360,152 436,102" fill="none" class="sk-coral" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="310" cy="194" r="7.5" class="sk-fill-amber"/>
+  <text x="256" y="178" text-anchor="end" class="sk-note sk-t-amber">칼날 균형 (10%, 10%)</text>
+  <circle cx="410" cy="121" r="6.5" class="sk-fill-coral"/>
+  <line x1="410" y1="184" x2="410" y2="132" class="sk-coral" stroke-width="2.4" marker-end="url(#sk-har2-arr)"/>
+  <text x="422" y="124" class="sk-small sk-t-coral">(11%, 19.1%)</text>
+  <text x="422" y="142" class="sk-small sk-t-coral">재고 부족 → 과열!</text>
+  <circle cx="210" cy="283" r="6.5" class="sk-fill-blue"/>
+  <line x1="210" y1="204" x2="210" y2="272" class="sk-blue" stroke-width="2.4" marker-end="url(#sk-har2-arr-b)"/>
+  <text x="102" y="294" class="sk-small sk-t-blue">(9%, -1.1%)</text>
+  <text x="102" y="256" class="sk-small sk-t-blue">재고 누적 → 침체!</text>
+  <rect x="556" y="84" width="260" height="248" rx="14" class="sk-fill-alt sk-border" stroke-width="1.6"/>
+  <text x="576" y="114" class="sk-label">왜 되돌아오지 못할까?</text>
+  <rect x="574" y="132" width="224" height="84" rx="10" class="sk-fill-coral-soft sk-coral" stroke-width="1.6"/>
+  <text x="588" y="156" class="sk-label sk-t-coral">▲ G^E = 11% (+1%p 낙관)</text>
+  <text x="588" y="178" class="sk-small">투자 급증 → 실제 G = 19.1%</text>
+  <text x="588" y="198" class="sk-small">기업: "더 찍자!" → 끝없는 과열</text>
+  <rect x="574" y="230" width="224" height="84" rx="10" class="sk-fill-blue-soft sk-blue" stroke-width="1.6"/>
+  <text x="588" y="254" class="sk-label sk-t-blue">▼ G^E = 9% (-1%p 비관)</text>
+  <text x="588" y="276" class="sk-small">투자 위축 → 실제 G = -1.1%</text>
+  <text x="588" y="296" class="sk-small">기업: "더 줄이자!" → 끝없는 불황</text>
+</svg>

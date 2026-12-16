@@ -4,8 +4,18 @@ title: "[경제수학] Chapter 1. 경제수학이란"
 date: 2026-08-05
 categories: [경제수학]
 tags: [경제수학, 김완진, 정학, 비교정학, 동학, 이윤극대화]
+description: "경제모형의 세 분석 방법(정학·비교정학·동학), 내생·외생변수 구분, 선형 수요공급 비교정학, 이윤극대화(MR=MC)를 그래프와 손글씨 노트로 정리합니다."
 math: true
 ---
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 경제수학 Ch.1, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>3대 분석 틀</strong>: 균형 찾기(<strong>정학</strong>) → 조건 변화 전후 비교(<strong>비교정학</strong>) → 시간 경로 추적(<strong>동학</strong>).</li>
+    <li><strong>변수 구분</strong>: 모형 안에서 풀리는 답은 <em>내생변수</em>($p^0, Q^0$), 밖에서 주어지는 조건은 <em>외생변수</em>($M, r$), 기울기 계수는 <em>모수</em>($a, c, d$).</li>
+    <li><strong>이윤극대화</strong>: 한계수입 = 한계비용($MR = MC$, 1계 조건)과 위로 볼록($\pi''(Q^*) < 0$, 2계 조건)으로 최적 산출량을 찾는다.</li>
+  </ul>
+</div>
 
 ## 1. 경제학 연구에서 최적화와 균형
 
@@ -68,6 +78,18 @@ $$
 
 소득이 늘면 수요가 증가해 거래량이 늘고, 생산요소 가격이 오르면 공급이 감소해 거래량이 줄어든다. 가격이 올랐다는 사실만으로 어떤 변화가 있었는지 구분하기 어려운 이유다.
 
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/econmath-comparative-statics.svg %}
+<figcaption>그림 1-B. 비교정학의 힘: 소득 증가(수요 이동)와 원가 상승(공급 이동)은 모두 가격을 올리지만 거래량을 정반대로 움직인다.</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 내생변수 · 외생변수 · 모수 한 줄 구별법</div>
+  <p>수요·공급 모형을 <strong>자판기</strong>에 비유해 보세요! 밖에서 눌러 주는 버튼(소득 $M$, 원가 $r$)이 <strong>외생변수</strong>, 자판기 내부의 톱니바퀴 설정($a, c, d$)이 <strong>모수</strong>, 마지막에 툭 튀어나오는 결과물(균형가격 $p^0$, 거래량 $Q^0$)이 <strong>내생변수</strong>입니다.</p>
+</div>
+
 ## 4. 최적화모형: 이윤극대화
 
 최적화모형의 대표적인 예로 **이윤극대화** 문제가 있다.
@@ -93,11 +115,19 @@ $$
 
 부록 코드의 비용함수를 넣으면 $$\pi'(Q)=5.55-0.09Q^2$$이다. 양의 해는 $$Q^*=\sqrt{5.55/0.09}\approx7.85$$이고, $$\pi''(Q^*)=-0.18Q^*<0$$이어서 **2계 충분조건**을 만족한다. 이 예에서는 그 점 전후로 한계이윤이 양수에서 음수로 바뀌므로 그림의 범위에서 이윤이 가장 크다. 일반적으로는 생산하지 않는 경우와 생산 한도 같은 경계점도 비교해야 한다.
 
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 왜 MR = MC 에서 이윤이 최대일까?</div>
+  <p>한 개 더 만들 때 벌리는 돈($MR$)이 드는 돈($MC$)보다 크면 당연히 더 만들어야 이득이고, 반대로 드는 돈이 더 크면 줄여야 이득입니다. 그래서 <strong>더 만들지도 줄이지도 않을 딱 멈춤 지점</strong>이 $MR = MC$입니다!</p>
+</div>
+
 ---
 
 ## 부록: 그림 재현 Python 코드
 
 위 두 그림은 아래 코드로 그린 것이다 (원본 교재 그림의 개형을 참고하여 재구성한 것으로, 정확한 수치가 아닌 개형 위주의 근사임).
+
+<details class="proof-fold">
+<summary>🐍 그림 1·2 재현 Python (Matplotlib) 코드 펼쳐보기</summary>
 
 ### 그림 1. 수요공급과 균형
 
@@ -211,3 +241,5 @@ axes[0].set_xlim(0, 10.8)
 plt.tight_layout()
 plt.savefig("fig2_profit_max.png", dpi=150)
 ```
+
+</details>

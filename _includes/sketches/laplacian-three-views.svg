@@ -1,0 +1,54 @@
+<svg class="sketch-svg" viewBox="0 0 840 365" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="라플라시안 행렬의 세 가지 관점: D-M 행렬, 스프링 에너지 이차형식, 연결성과 람다2">
+  <title>라플라시안 행렬의 세 가지 얼굴</title>
+  <text x="28" y="34" class="sk-title">라플라시안 행렬 L = D − M 의 세 가지 얼굴</text>
+  <text x="28" y="56" class="sk-sub">행렬 대수, 물리적 스프링 에너지, 그리고 그래프 연결성이 정확히 하나의 식에서 만납니다</text>
+  <rect x="24" y="76" width="252" height="266" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="150" y="102" text-anchor="middle" class="sk-label sk-t-blue">① 행렬 관점: L = D − M</text>
+  <line x1="88" y1="154" x2="156" y2="128" class="sk-ink" stroke-width="2.4"/>
+  <line x1="156" y1="128" x2="156" y2="196" class="sk-ink" stroke-width="2.4"/>
+  <line x1="88" y1="154" x2="156" y2="196" class="sk-ink" stroke-width="2.4"/>
+  <line x1="156" y1="162" x2="222" y2="162" class="sk-ink" stroke-width="2.4"/>
+  <circle cx="88" cy="154" r="14" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="88" y="159" text-anchor="middle" class="sk-small sk-t-blue">1</text>
+  <circle cx="156" cy="128" r="14" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="156" y="133" text-anchor="middle" class="sk-small sk-t-blue">2</text>
+  <circle cx="156" cy="196" r="14" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="156" y="201" text-anchor="middle" class="sk-small sk-t-blue">3</text>
+  <circle cx="222" cy="162" r="14" class="sk-fill-amber-soft sk-amber" stroke-width="2"/>
+  <text x="222" y="167" text-anchor="middle" class="sk-small sk-t-amber">4</text>
+  <rect x="44" y="226" width="212" height="96" rx="10" class="sk-fill-paper sk-border" stroke-width="1.4"/>
+  <text x="150" y="250" text-anchor="middle" class="sk-small">대각원소 = 정점 차수 d(a)</text>
+  <text x="150" y="274" text-anchor="middle" class="sk-small">비대각 = 간선 있으면 -w_ab</text>
+  <text x="150" y="302" text-anchor="middle" class="sk-note sk-t-blue">(Lx)(a) = ∑ (x(a) - x(b))</text>
+  <rect x="294" y="76" width="252" height="266" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="420" y="102" text-anchor="middle" class="sk-label sk-t-teal">② 에너지 관점: 스프링 장력</text>
+  <circle cx="348" cy="166" r="18" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="348" y="172" text-anchor="middle" class="sk-small sk-t-teal">x(a)</text>
+  <circle cx="492" cy="166" r="18" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="492" y="172" text-anchor="middle" class="sk-small sk-t-teal">x(b)</text>
+  <path d="M368,166 L378,154 L390,178 L402,154 L414,178 L426,154 L438,178 L450,154 L462,178 L472,166" fill="none" class="sk-coral" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="420" y="142" text-anchor="middle" class="sk-small sk-t-coral">탄성 에너지 ∝ (x(a)-x(b))²</text>
+  <rect x="314" y="226" width="212" height="96" rx="10" class="sk-fill-paper sk-teal" stroke-width="1.6"/>
+  <text x="420" y="252" text-anchor="middle" class="sk-math">xᵀ L x = ∑ w(x(a)-x(b))² ≥ 0</text>
+  <text x="420" y="278" text-anchor="middle" class="sk-small">이웃 값이 비슷할수록 에너지↓</text>
+  <text x="420" y="302" text-anchor="middle" class="sk-small sk-t-teal">→ 항상 양의 준정부호(PSD)!</text>
+  <rect x="564" y="76" width="252" height="266" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="690" y="102" text-anchor="middle" class="sk-label sk-t-purple">③ 연결성: 고유값 0의 개수</text>
+  <rect x="584" y="118" width="212" height="94" rx="10" class="sk-fill-teal-soft sk-teal" stroke-width="1.6"/>
+  <text x="690" y="140" text-anchor="middle" class="sk-small sk-t-teal">연결 그래프 (1덩어리)</text>
+  <line x1="636" y1="176" x2="690" y2="162" class="sk-ink" stroke-width="2"/>
+  <line x1="690" y1="162" x2="744" y2="176" class="sk-ink" stroke-width="2"/>
+  <circle cx="636" cy="176" r="8" class="sk-fill-teal"/>
+  <circle cx="690" cy="162" r="8" class="sk-fill-teal"/>
+  <circle cx="744" cy="176" r="8" class="sk-fill-teal"/>
+  <text x="690" y="202" text-anchor="middle" class="sk-small sk-t-teal">λ₁=0 &lt; λ₂ (Fiedler 값 &gt; 0!)</text>
+  <rect x="584" y="226" width="212" height="96" rx="10" class="sk-fill-coral-soft sk-coral" stroke-width="1.6"/>
+  <text x="690" y="248" text-anchor="middle" class="sk-small sk-t-coral">비연결 그래프 (2덩어리)</text>
+  <line x1="612" y1="278" x2="656" y2="278" class="sk-ink" stroke-width="2"/>
+  <circle cx="612" cy="278" r="8" class="sk-fill-coral"/>
+  <circle cx="656" cy="278" r="8" class="sk-fill-coral"/>
+  <line x1="724" y1="278" x2="768" y2="278" class="sk-ink" stroke-width="2"/>
+  <circle cx="724" cy="278" r="8" class="sk-fill-blue"/>
+  <circle cx="768" cy="278" r="8" class="sk-fill-blue"/>
+  <text x="690" y="310" text-anchor="middle" class="sk-small sk-t-coral">λ₁ = λ₂ = 0 (각 섬마다 0 하나!)</text>
+</svg>

@@ -4,12 +4,29 @@ title: "[스펙트럴 그래프 이론 #5] 기본 그래프들의 고유값을 �
 date: 2026-07-21
 categories: [math, graph-theory]
 tags: [spectral-graph-theory, laplacian, eigenvalues]
+description: "완전그래프, 별그래프, 하이퍼큐브, 링그래프, 경로그래프의 라플라시안 고유값과 등주비율, 그리고 링을 접어 경로를 구하는 몫 트릭을 손그림과 함께 정리합니다."
 math: true
 ---
 
 > Daniel Spielman의 [Spectral and Algebraic Graph Theory](https://www.cs.yale.edu/homes/spielman/sagt/sagt.pdf) 강의노트를 공부하며 제 나름대로 재구성한 글입니다.
 
-[1. 그래프와 행렬]({% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}) · [2. 레일리 몫]({% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}) · [3. 그래프 그리기]({% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}) · [4. 인접행렬]({% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}) · **5. 기본 그래프**
+<nav class="series-nav" aria-label="스펙트럴 그래프 이론 연재">
+  <strong>스펙트럴 시리즈</strong>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}">1. 그래프와 행렬</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch2-courant-fischer %}">2. 레일리 몫</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}">3. 그래프 그리기</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}">4. 인접행렬</a>
+  <span class="current-ep">5. 기본 그래프</span>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 5편 핵심 요약 — 5대 기본 그래프 스펙트럼 지도</div>
+  <ul>
+    <li><strong>완전그래프 $K_n$</strong>: $0$, $n$(중복 $n-1$) / <strong>별그래프 $S_n$</strong>: $0$, $1$(중복 $n-2$), $n$.</li>
+    <li><strong>곱 그래프 &amp; 하이퍼큐브 $H_d$</strong>: 고유값은 각 성분의 <em>쌍별 합</em> → $2i$ (중복 $\binom{d}{i}$).</li>
+    <li><strong>링 $R_n$ → 경로 $P_n$</strong>: $R_{2n}$을 반으로 포개는 <em>종이접기(quotient) 트릭</em>으로 $2(1-\cos(\pi k/n))$을 깔끔하게 유도!</li>
+  </ul>
+</div>
 
 이론을 아무리 익혀도, 실제로 손에 잡히는 예제 몇 개를 직접 계산해보지 않으면 감이 잘 안 잡힙니다. 이번 글에서는 완전그래프, 별그래프, 그래프의 곱(격자·하이퍼큐브), 링그래프, 경로그래프의 라플라시안 고유값을 하나씩 구해봅니다. 이 그래프들은 모두 연결그래프이므로 고유값 0은 항상 중복도 1입니다.
 
@@ -111,6 +128,18 @@ $$x_k(a)=\cos(2\pi ka/n),\ 0\le k\le n/2, \qquad y_k(a)=\sin(2\pi ka/n),\ 1\le k
 $$v_k(a) = \cos\!\left(\frac{\pi ka}{n}-\frac{\pi k}{2n}\right)$$
 
 여기서 $a=1,\ldots,n$입니다. 코사인의 위상을 반 칸 옮긴 이유는 바로 이 반사 대칭을 맞추기 위해서입니다. 부록 C에서 끝점까지 확인해 봅시다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-ring-fold-path.svg %}
+<figcaption>그림. 링그래프 R₆을 대칭축으로 반 접어 경로그래프 P₃의 라플라시안 고유값·고유벡터를 얻는 몫(quotient) 트릭</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 왜 코사인을 반 칸($a - \tfrac{1}{2}$) 옮겼을까?</div>
+  <p>링을 접을 때 꼭짓점이 아니라 <strong>간선의 한가운데</strong>를 지나도록 접기 때문입니다! 그래야 $(1,6)$과 $(3,4)$가 정확히 거울 대칭을 이루어 끝점의 여분 간선이 차이 $0$으로 깔끔하게 증발합니다.</p>
+</div>
 
 ---
 

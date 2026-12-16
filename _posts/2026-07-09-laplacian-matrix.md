@@ -3,6 +3,7 @@ title: "그래프 라플라시안 행렬(Laplacian Matrix) 정리"
 date: 2026-07-11 22:00:00 +0900
 categories: [Mathematics, GraphTheory]
 tags: [laplacian-matrix, spectral-graph-theory, linear-algebra, eigenvalues, graph-theory]
+description: "Spielman의 Spectral and Algebraic Graph Theory를 바탕으로 그래프 라플라시안의 이차형식, 연결성, Courant-Fischer 정리, Hall의 그래프 그리기를 직관 도식과 함께 정리합니다."
 math: true
 ---
 
@@ -14,22 +15,14 @@ math: true
 - Spielman, *Spectral and Algebraic Graph Theory* (2025 draft), Chapter 1 → 3 → 2 → 5 → (선택) 4
 - Ron & Math, ["Spectral Graph Theory For Dummies"](https://www.youtube.com/watch?v=uTUVhsxdGS8) (YouTube)
 
-**목차**
-1. 서론: 그래프를 행렬로 표현하기
-2. 스펙트럴 이론 기초 복습
-3. 라플라시안 행렬의 정의
-4. 라플라시안의 첫 성질: 양의 준정부호성과 연결성
-5. Courant-Fischer 정리: 고유값과 최적화의 연결
-6. 라플라시안 고유벡터로 그래프 그리기: Hall의 방법
-7. 대표적인 그래프들의 라플라시안 고유값
-8. Test Vector 기법으로 $\lambda_2$의 상한 구하기
-9. (참고) 인접행렬과 Perron-Frobenius 정리
-10. 마무리
-- 부록 A. 라플라시안의 양의 준정부호성과 연결성 정리 증명
-- 부록 B. Courant-Fischer 정리의 증명
-- 부록 C. 스펙트럴 정리의 증명
-- 부록 D. Hall의 그래프 그리기 최적성 정리 증명
-- 부록 E. 대표적인 그래프들의 고유값 유도
+<div class="tldr-card">
+  <div class="tldr-title">📌 라플라시안 행렬, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>에너지 관점</strong>: $x^T L_G x = \sum_{(a,b)\in E} w_{a,b}(x(a)-x(b))^2 \ge 0$ — 간선을 용수철로 본 "매끄러움(탄성 에너지)" 측정기!</li>
+    <li><strong>연결성 판별</strong>: 고유값 $0$의 중복도 = 연결요소 개수. 즉 $\lambda_2 > 0 \iff$ 그래프가 한 덩어리로 연결!</li>
+    <li><strong>최적화 &amp; 드로잉</strong>: Courant-Fischer 정리로 $\lambda_2$의 상한(Test Vector)을 잡고, 고유벡터 $(\psi_2, \psi_3)$를 좌표로 쓰면 그래프가 가장 매끄럽게 그려집니다(Hall).</li>
+  </ul>
+</div>
 
 ## 1. 서론: 그래프를 행렬로 표현하기
 
@@ -92,6 +85,13 @@ $$
 
 즉 라플라시안은 각 정점에서 "이웃들과의 차이의 합"을 계산해주는 연산자입니다. 연속적인 공간에서의 라플라스 연산자(2계 미분, 발산-기울기)를 그래프 위에서 이산화한 것과 정확히 대응되기 때문에 "라플라시안"이라는 이름이 붙었습니다 — 경로그래프(path graph)는 실수직선의 이산화이고, 그 라플라시안은 2계 미분의 이산 버전(2차 차분)과 일치합니다.
 
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-three-views.svg %}
+<figcaption>그림 1. 라플라시안 행렬 L = D − M 을 이해하는 세 가지 시선: 행렬 연산자, 스프링 탄성 에너지, 그리고 연결성(λ₂)</figcaption>
+</figure>
+{:/nomarkdown}
+
 ## 4. 라플라시안의 첫 성질: 양의 준정부호성과 연결성
 
 이차형식 정의에서 바로 $x^TL_Gx\geq 0$ (모든 항이 제곱이므로)임을 알 수 있고, 이는 곧 $L_G$가 **양의 준정부호**임을 뜻합니다. 따라서 라플라시안의 모든 고유값은 0 이상이며, 관례적으로 작은 것부터 나열합니다.
@@ -134,6 +134,18 @@ $$
 $$
 
 즉 **$\mathbb{1}$에 직교하는 어떤 벡터를 넣어도 $x^TLx/x^Tx$는 항상 $\lambda_2$ 이상**이라는 뜻입니다. 이는 뒤에서 $\lambda_2$의 상한을 구하는 강력한 도구("test vector" 기법, 8절)로 쓰입니다. 정리의 완전한 증명은 **부록 B**에서 다룹니다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-courant-fischer.svg %}
+<figcaption>그림 2. Courant-Fischer 정리의 핵심(두 부분공간의 필연적 교차)과 Test Vector로 λ₂의 상한을 얻는 직관</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 왜 L의 고유벡터로 그래프를 그릴까?</div>
+  <p>모든 간선을 고무줄(용수철)로 묶고 정점을 평면에 던져 놓았다고 상상해 보세요. 고무줄이 가장 덜 늘어나도록(에너지 $x^TLx + y^TLy$ 최소) 놔두되, 한 점으로 찌그러지지 않게만 잡아주면(정규직교 제약) 정확히 <strong>$(\psi_2, \psi_3)$ 좌표에 아름다운 모양으로 펼쳐집니다</strong>!</p>
+</div>
 
 ## 6. 라플라시안 고유벡터로 그래프 그리기: Hall의 방법
 

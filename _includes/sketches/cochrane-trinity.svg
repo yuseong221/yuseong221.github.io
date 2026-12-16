@@ -1,0 +1,33 @@
+<svg class="sketch-svg" viewBox="0 0 840 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cochrane 5~9장 자산가격결정 3대 언어의 동치 삼각형과 팩터모형 지도">
+  <title>Cochrane 자산가격결정 3대 언어의 동치 삼각형</title>
+  <defs>
+    <marker id="sk-coh1-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">Cochrane Ch.5~9 전체 지도: 서로 다른 3개 언어는 사실 "하나"다!</text>
+  <text x="28" y="56" class="sk-sub">할인인자(SDF), 평균-분산 프론티어, 베타표현은 완벽히 동치이며 CAPM·ICAPM·APT는 그 특수사례입니다</text>
+  <rect x="276" y="76" width="288" height="84" rx="16" class="sk-fill-blue-soft sk-blue" stroke-width="2.5"/>
+  <text x="420" y="106" text-anchor="middle" class="sk-label sk-t-blue">① 확률적 할인인자 (SDF)</text>
+  <text x="420" y="130" text-anchor="middle" class="sk-math">p = E(m · x),   m = a + b'f</text>
+  <text x="420" y="150" text-anchor="middle" class="sk-small">모든 자산(주식·채권·옵션)을 꿰뚫는 기본 언어</text>
+  <rect x="34" y="232" width="290" height="84" rx="16" class="sk-fill-teal-soft sk-teal" stroke-width="2.5"/>
+  <text x="179" y="262" text-anchor="middle" class="sk-label sk-t-teal">② 평균-분산 프론티어</text>
+  <text x="179" y="286" text-anchor="middle" class="sk-math">R^(mv) = R* + w · R^(e*)</text>
+  <text x="179" y="306" text-anchor="middle" class="sk-small">Ch.5 직교분해: 잡음 nⁱ = 0 인 경계선</text>
+  <rect x="516" y="232" width="290" height="84" rx="16" class="sk-fill-purple-soft sk-purple" stroke-width="2.5"/>
+  <text x="661" y="262" text-anchor="middle" class="sk-label sk-t-purple">③ 기대수익률-베타 표현</text>
+  <text x="661" y="286" text-anchor="middle" class="sk-math">E(Rⁱ) = γ + βᵢ' λ</text>
+  <text x="661" y="306" text-anchor="middle" class="sk-small">실증 분석에서 가장 익숙한 선형 팩터 회귀</text>
+  <path d="M294,162 Q232,190 198,226" fill="none" class="sk-ink" stroke-width="2.3" marker-start="url(#sk-coh1-arr)" marker-end="url(#sk-coh1-arr)"/>
+  <text x="184" y="188" text-anchor="middle" class="sk-small sk-t-teal">x* = proj(m|X)</text>
+  <text x="184" y="206" text-anchor="middle" class="sk-small">m = a + b R^(mv)</text>
+  <path d="M546,162 Q608,190 642,226" fill="none" class="sk-ink" stroke-width="2.3" marker-start="url(#sk-coh1-arr)" marker-end="url(#sk-coh1-arr)"/>
+  <text x="660" y="188" text-anchor="middle" class="sk-small sk-t-purple">Ch.6 핵심 정리</text>
+  <text x="660" y="206" text-anchor="middle" class="sk-small">m = a+b'f ⇔ E(R)=γ+β'λ</text>
+  <path d="M330,274 L510,274" fill="none" class="sk-ink" stroke-width="2.3" marker-start="url(#sk-coh1-arr)" marker-end="url(#sk-coh1-arr)"/>
+  <text x="420" y="264" text-anchor="middle" class="sk-small">Roll(1977) · Hansen-Richard</text>
+  <text x="420" y="294" text-anchor="middle" class="sk-small">프론티어 수익률 R^(mv) = 단일 베타 참조자산</text>
+  <rect x="34" y="334" width="772" height="38" rx="10" class="sk-fill-amber-soft sk-amber" stroke-width="1.6"/>
+  <text x="420" y="358" text-anchor="middle" class="sk-note">Ch.9 구체 모형 = ①번 꼭짓점에 가정 얹기:  CAPM(m=a+bRʷ) · ICAPM(상태변수 z 추가) · APT(통계적 잔차 축소)</text>
+</svg>

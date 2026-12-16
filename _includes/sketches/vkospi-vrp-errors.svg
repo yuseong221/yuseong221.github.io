@@ -1,0 +1,31 @@
+<svg class="sketch-svg" viewBox="0 0 840 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="기대 분산 추정 오차의 반대 부호 전이와 학습 목표 구간 s+H≤t 규칙">
+  <title>VRP 오차 전이 시소와 미래 정보 차단 조건 s+H≤t</title>
+  <text x="28" y="34" class="sk-title">부록 핵심 직관: VRP 오차 시소와 학습 차단선(s + H ≤ t)</text>
+  <text x="28" y="56" class="sk-sub">프리미엄(VP)은 관측값이 아니라 잔차(IV − CV̂)이므로, 기대 분산 오차가 반대 부호로 그대로 찍힙니다</text>
+  <rect x="24" y="74" width="388" height="244" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="100" class="sk-label sk-t-blue">① 고정된 IV 아래 시소 효과 (부록 A-3)</text>
+  <text x="46" y="132" class="sk-small">참 분해 (IV = 0.040)</text>
+  <rect x="46" y="142" width="220" height="32" rx="6" class="sk-fill-teal-soft sk-teal" stroke-width="1.8"/>
+  <text x="156" y="163" text-anchor="middle" class="sk-small sk-t-teal">진짜 CV = 0.030</text>
+  <rect x="270" y="142" width="118" height="32" rx="6" class="sk-fill-amber-soft sk-amber" stroke-width="1.8"/>
+  <text x="329" y="163" text-anchor="middle" class="sk-small sk-t-amber">진짜 VP = 0.010</text>
+  <text x="46" y="204" class="sk-small">모형이 CV를 과소추정하면 (CV̂ = 0.020)</text>
+  <rect x="46" y="214" width="150" height="32" rx="6" class="sk-fill-teal-soft sk-teal" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="121" y="235" text-anchor="middle" class="sk-small sk-t-teal">CV̂ = 0.020 (-0.01)</text>
+  <rect x="200" y="214" width="188" height="32" rx="6" class="sk-fill-coral-soft sk-coral" stroke-width="2.2"/>
+  <text x="294" y="235" text-anchor="middle" class="sk-small sk-t-coral">VP̂ = 0.020 (+0.01 부풀림!)</text>
+  <rect x="46" y="264" width="342" height="38" rx="8" class="sk-fill-paper sk-border" stroke-width="1.4"/>
+  <text x="217" y="288" text-anchor="middle" class="sk-math">VP̂_t − VP_t = −(CV̂_t − CV_t)</text>
+  <rect x="430" y="74" width="386" height="244" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="450" y="100" class="sk-label sk-t-coral">② 학습 표본의 마지막 날짜 규칙 (부록 E-4)</text>
+  <line x1="454" y1="208" x2="794" y2="208" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="686" y1="122" x2="686" y2="254" class="sk-coral" stroke-width="2.6" stroke-dasharray="5,4"/>
+  <text x="686" y="116" text-anchor="middle" class="sk-label sk-t-coral">오늘 시점 t</text>
+  <rect x="468" y="138" width="136" height="28" rx="6" class="sk-fill-teal-soft sk-teal" stroke-width="1.8"/>
+  <text x="536" y="157" text-anchor="middle" class="sk-small sk-t-teal">s → s+H (학습 OK ✓)</text>
+  <rect x="614" y="172" width="136" height="28" rx="6" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="682" y="191" text-anchor="middle" class="sk-small sk-t-coral">s' → s'+H (누수! ✗)</text>
+  <text x="623" y="242" text-anchor="middle" class="sk-small">설명변수 날짜 s &lt; t 만으로는 부족!</text>
+  <rect x="454" y="264" width="342" height="38" rx="8" class="sk-fill-coral-soft sk-coral" stroke-width="1.6"/>
+  <text x="625" y="288" text-anchor="middle" class="sk-note sk-t-coral">목표 구간 종료일 s + H ≤ t 인 행만 학습!</text>
+</svg>

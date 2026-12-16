@@ -1,0 +1,48 @@
+<svg class="sketch-svg" viewBox="0 0 840 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="파라미터 φ와 θ에 따른 ARMA(1,1) 분산 배수 곡선">
+  <title>ARMA(1,1) 분산 배수 그래프</title>
+  <text x="28" y="34" class="sk-title">분산 공식 검산 그래프: Var(Y) / σ² = (1 - 2φθ + θ²) / (1 - φ²)</text>
+  <text x="28" y="56" class="sk-sub">가로축 θ를 움직여 보면 AR(1), MA(1), 그리고 φ = θ 완전 상쇄 지점이 한눈에 드러납니다</text>
+  <line x1="86" y1="306" x2="570" y2="306" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="86" y1="306" x2="86" y2="80" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="86" y1="266" x2="560" y2="266" class="sk-border" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <text x="74" y="271" text-anchor="end" class="sk-small">1.0</text>
+  <line x1="86" y1="226" x2="560" y2="226" class="sk-border" stroke-width="1" stroke-dasharray="3,5"/>
+  <text x="74" y="231" text-anchor="end" class="sk-small">2.0</text>
+  <line x1="86" y1="186" x2="560" y2="186" class="sk-border" stroke-width="1" stroke-dasharray="3,5"/>
+  <text x="74" y="191" text-anchor="end" class="sk-small">3.0</text>
+  <line x1="86" y1="146" x2="560" y2="146" class="sk-border" stroke-width="1" stroke-dasharray="3,5"/>
+  <text x="74" y="151" text-anchor="end" class="sk-small">4.0</text>
+  <line x1="86" y1="106" x2="560" y2="106" class="sk-border" stroke-width="1" stroke-dasharray="3,5"/>
+  <text x="74" y="111" text-anchor="end" class="sk-small">5.0</text>
+  <line x1="326" y1="84" x2="326" y2="306" class="sk-border" stroke-width="1.2" stroke-dasharray="5,4"/>
+  <text x="116" y="328" text-anchor="middle" class="sk-small">-0.9</text>
+  <text x="206" y="328" text-anchor="middle" class="sk-small">-0.5</text>
+  <text x="326" y="328" text-anchor="middle" class="sk-label">0</text>
+  <text x="446" y="328" text-anchor="middle" class="sk-small">+0.5</text>
+  <text x="542" y="328" text-anchor="middle" class="sk-small">+0.9</text>
+  <text x="326" y="352" text-anchor="middle" class="sk-label">MA 계수 θ</text>
+  <text x="34" y="195" text-anchor="middle" transform="rotate(-90 34 195)" class="sk-label">분산 배수 Var(Y)/σ²</text>
+  <path d="M110,234 Q218,256 326,266 Q434,256 542,234" fill="none" class="sk-teal" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M110,162 Q218,220 326,253 Q400,268 446,266 Q494,264 542,258" fill="none" class="sk-blue" stroke-width="3" stroke-linecap="round"/>
+  <path d="M180,82 Q248,144 326,195 Q422,252 480,266 Q518,266 542,265" fill="none" class="sk-coral" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="326" cy="266" r="5.5" class="sk-fill-teal"/>
+  <circle cx="326" cy="253" r="5.5" class="sk-fill-blue"/>
+  <circle cx="326" cy="195" r="5.5" class="sk-fill-coral"/>
+  <circle cx="446" cy="266" r="6.5" class="sk-fill-paper sk-blue" stroke-width="2.8"/>
+  <circle cx="518" cy="266" r="6.5" class="sk-fill-paper sk-coral" stroke-width="2.8"/>
+  <text x="446" y="294" text-anchor="middle" class="sk-small sk-t-blue">θ=φ=0.5 (배수=1)</text>
+  <text x="526" y="246" text-anchor="middle" class="sk-small sk-t-coral">θ=φ=0.8 (배수=1)</text>
+  <rect x="594" y="88" width="222" height="224" rx="14" class="sk-fill-alt sk-border" stroke-width="1.6"/>
+  <text x="612" y="116" class="sk-label">곡선 읽는 법</text>
+  <line x1="612" y1="138" x2="644" y2="138" class="sk-coral" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="654" y="143" class="sk-note sk-t-coral">φ = 0.8 (강한 AR)</text>
+  <line x1="612" y1="166" x2="644" y2="166" class="sk-blue" stroke-width="3" stroke-linecap="round"/>
+  <text x="654" y="171" class="sk-note sk-t-blue">φ = 0.5 (중간 AR)</text>
+  <line x1="612" y1="194" x2="644" y2="194" class="sk-teal" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="654" y="199" class="sk-note sk-t-teal">φ = 0 (순수 MA(1))</text>
+  <line x1="610" y1="216" x2="800" y2="216" class="sk-border" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="612" y="240" class="sk-small">• θ=0 선 위: 순수 AR(1) 분산</text>
+  <text x="612" y="262" class="sk-small">• φ=θ 지점: AR과 MA가 상쇄!</text>
+  <text x="612" y="282" class="sk-small">  → 백색잡음처럼 배수 = 1</text>
+  <text x="612" y="302" class="sk-small">• φ·θ &lt; 0: 교차항이 더해져 폭발</text>
+</svg>

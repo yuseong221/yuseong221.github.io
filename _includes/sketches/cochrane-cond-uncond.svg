@@ -1,0 +1,30 @@
+<svg class="sketch-svg" viewBox="0 0 840 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="조건부 대 무조건부 프론티어 포함관계와 Scaled Payoff 원리">
+  <title>조건부 vs 무조건부 프론티어 및 Scaled Payoff 직관</title>
+  <defs>
+    <marker id="sk-coh4-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">Ch.8 핵심 반전: 왜 "무조건부 효율적 ⇒ 조건부 효율적"일까?</text>
+  <text x="28" y="56" class="sk-sub">도구변수 z_t를 곱해 관리된 포트폴리오를 만들면, 조건부 정보도 무조건부 모멘트로 검정할 수 있습니다</text>
+  <rect x="24" y="76" width="388" height="248" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="102" class="sk-label sk-t-purple">① 집합 포함관계 (반직관 주의!)</text>
+  <ellipse cx="218" cy="204" rx="166" ry="86" class="sk-fill-purple-soft sk-purple" stroke-width="2.2" stroke-dasharray="6,4"/>
+  <text x="218" y="144" text-anchor="middle" class="sk-label sk-t-purple">조건부 프론티어</text>
+  <text x="218" y="164" text-anchor="middle" class="sk-small">R* + w_t R^(e*)  (가중치 w_t가 시변 허용)</text>
+  <ellipse cx="218" cy="230" rx="112" ry="44" class="sk-fill-teal-soft sk-teal" stroke-width="2.6"/>
+  <text x="218" y="224" text-anchor="middle" class="sk-label sk-t-teal">무조건부 프론티어</text>
+  <text x="218" y="246" text-anchor="middle" class="sk-small">R* + w R^(e*)  (w = 상수! 더 엄격)</text>
+  <text x="218" y="312" text-anchor="middle" class="sk-small">상수 w는 시변 w_t의 특수사례 ⇒ 무조건부 ⊂ 조건부!</text>
+  <rect x="430" y="76" width="386" height="248" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="450" y="102" class="sk-label sk-t-blue">② Scaled Payoff 마법 (도구변수 z_t 곱하기)</text>
+  <rect x="454" y="122" width="338" height="46" rx="10" class="sk-fill-paper sk-ink" stroke-width="1.6"/>
+  <text x="623" y="150" text-anchor="middle" class="sk-math">원래 조건부 식:  p_t = E_t(m_{t+1} x_{t+1})</text>
+  <path d="M623,172 L623,198" fill="none" class="sk-blue" stroke-width="2.4" marker-end="url(#sk-coh4-arr)"/>
+  <text x="635" y="190" class="sk-small sk-t-blue">양변에 z_t 곱하고 E[·]</text>
+  <rect x="454" y="204" width="338" height="50" rx="10" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="623" y="234" text-anchor="middle" class="sk-math">E(p_t z_t) = E(m_{t+1} · [x_{t+1} z_t])</text>
+  <text x="458" y="278" class="sk-note sk-t-teal">⇒ 해석: 시점 t 신호 z_t만큼 베팅하는</text>
+  <text x="478" y="300" class="sk-note sk-t-teal">"관리된 포트폴리오(Managed Portfolio)"!</text>
+  <text x="458" y="318" class="sk-small">(예: 배당수익률·밸류·사이즈로 매년 비중 조절)</text>
+</svg>

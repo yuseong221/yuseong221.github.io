@@ -1,0 +1,56 @@
+<svg class="sketch-svg" viewBox="0 0 840 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hall의 스펙트럴 그래프 그리기 제약조건과 고유벡터 좌표 배치 원리">
+  <title>Hall의 그래프 그리기 제약조건과 원리</title>
+  <defs>
+    <marker id="sk-lap2-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">Hall의 그래프 그리기: "왜 제약 2개를 꼭 걸어야 할까?"</text>
+  <text x="28" y="56" class="sk-sub">간선 길이 제곱합 ∑(x(a)-x(b))² = xᵀLx 를 최소화할 때, 퇴화해를 막으면 정확히 ψ₂, ψ₃가 튀어나옵니다</text>
+  <rect x="24" y="76" width="246" height="250" rx="14" class="sk-fill-coral-soft sk-coral" stroke-width="1.8"/>
+  <text x="147" y="102" text-anchor="middle" class="sk-label sk-t-coral">✗ 제약 없이 최소화</text>
+  <circle cx="147" cy="182" r="14" class="sk-fill-coral"/>
+  <circle cx="151" cy="178" r="14" class="sk-fill-coral" opacity="0.65"/>
+  <circle cx="143" cy="186" r="14" class="sk-fill-coral" opacity="0.5"/>
+  <text x="147" y="230" text-anchor="middle" class="sk-note sk-t-coral">모든 정점이 한 점(0)에 뭉침!</text>
+  <text x="147" y="256" text-anchor="middle" class="sk-small">간선 길이 = 0이지만</text>
+  <text x="147" y="276" text-anchor="middle" class="sk-small">그림이 완전히 찌그러짐(퇴화해)</text>
+  <text x="147" y="306" text-anchor="middle" class="sk-small sk-t-coral">→ ||x||²=1, 1ᵀx=0 필수!</text>
+  <path d="M276,200 L306,200" fill="none" class="sk-blue" stroke-width="2.8" marker-end="url(#sk-lap2-arr)"/>
+  <rect x="312" y="76" width="246" height="250" rx="14" class="sk-fill-alt sk-border" stroke-width="1.6"/>
+  <text x="435" y="102" text-anchor="middle" class="sk-label sk-t-blue">① 1차원 최적해: x = ψ₂</text>
+  <line x1="336" y1="186" x2="534" y2="186" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="435" y1="168" x2="435" y2="204" class="sk-border" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <text x="435" y="220" text-anchor="middle" class="sk-small">0 (중심 1ᵀx=0)</text>
+  <circle cx="362" cy="186" r="9" class="sk-fill-teal"/>
+  <circle cx="386" cy="186" r="9" class="sk-fill-teal"/>
+  <circle cx="408" cy="186" r="9" class="sk-fill-teal"/>
+  <circle cx="462" cy="186" r="9" class="sk-fill-purple"/>
+  <circle cx="486" cy="186" r="9" class="sk-fill-purple"/>
+  <circle cx="510" cy="186" r="9" class="sk-fill-purple"/>
+  <path d="M408,176 Q435,152 462,176" fill="none" class="sk-coral" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="435" y="148" text-anchor="middle" class="sk-small sk-t-coral">약한 다리</text>
+  <text x="435" y="256" text-anchor="middle" class="sk-note sk-t-blue">Fiedler 벡터 ψ₂의 부호(+/-)</text>
+  <text x="435" y="280" text-anchor="middle" class="sk-small">만으로 두 클러스터가</text>
+  <text x="435" y="300" text-anchor="middle" class="sk-small">좌우로 자연스럽게 분리!</text>
+  <path d="M564,200 L594,200" fill="none" class="sk-blue" stroke-width="2.8" marker-end="url(#sk-lap2-arr)"/>
+  <rect x="600" y="76" width="216" height="250" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="708" y="102" text-anchor="middle" class="sk-label sk-t-teal">② 2차원: (ψ₂, ψ₃) ★</text>
+  <line x1="636" y1="158" x2="668" y2="128" class="sk-ink" stroke-width="2"/>
+  <line x1="668" y1="128" x2="676" y2="188" class="sk-ink" stroke-width="2"/>
+  <line x1="636" y1="158" x2="676" y2="188" class="sk-ink" stroke-width="2"/>
+  <line x1="676" y1="160" x2="736" y2="160" class="sk-coral" stroke-width="2.4" stroke-dasharray="5,3"/>
+  <line x1="736" y1="160" x2="778" y2="132" class="sk-ink" stroke-width="2"/>
+  <line x1="778" y1="132" x2="774" y2="192" class="sk-ink" stroke-width="2"/>
+  <line x1="736" y1="160" x2="774" y2="192" class="sk-ink" stroke-width="2"/>
+  <circle cx="636" cy="158" r="8" class="sk-fill-teal"/>
+  <circle cx="668" cy="128" r="8" class="sk-fill-teal"/>
+  <circle cx="676" cy="188" r="8" class="sk-fill-teal"/>
+  <circle cx="736" cy="160" r="8" class="sk-fill-purple"/>
+  <circle cx="778" cy="132" r="8" class="sk-fill-purple"/>
+  <circle cx="774" cy="192" r="8" class="sk-fill-purple"/>
+  <text x="708" y="232" text-anchor="middle" class="sk-small">조건 추가: x ⊥ y (직교!)</text>
+  <text x="708" y="256" text-anchor="middle" class="sk-note sk-t-teal">최소 에너지 = λ₂ + λ₃</text>
+  <text x="708" y="284" text-anchor="middle" class="sk-small">좌표를 전혀 안 줘도</text>
+  <text x="708" y="304" text-anchor="middle" class="sk-small">연결 구조만으로 모양 복원!</text>
+</svg>

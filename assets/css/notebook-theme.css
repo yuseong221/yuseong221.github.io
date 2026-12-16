@@ -1,0 +1,821 @@
+/* ==========================================================================
+   YuSeOnG Study Notebook Theme
+   Editorial Korean Readability + Hand-Annotated Sketch Notes & Graphs
+   Works seamlessly in both Light & Dark modes on jekyll-theme-chirpy 7.6
+   ========================================================================== */
+
+:root {
+  --font-body-kr: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  --font-hand: 'Gaegu', 'Kalam', 'Nanum Pen Script', cursive;
+  --font-mono-kr: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Light mode — Warm ivory study notebook */
+  --nb-paper: #fffdf7;
+  --nb-paper-alt: #f6f4ec;
+  --nb-paper-card: #ffffff;
+  --nb-grid: rgba(148, 163, 184, 0.28);
+  --nb-rule: rgba(148, 163, 184, 0.16);
+  --nb-ink: #1e293b;
+  --nb-ink-strong: #0f172a;
+  --nb-muted: #526071;
+  --nb-border: #d5dce6;
+  --nb-border-strong: #94a3b8;
+
+  --nb-blue: #2563eb;
+  --nb-blue-soft: rgba(37, 99, 235, 0.09);
+  --nb-coral: #dc2626;
+  --nb-coral-soft: rgba(220, 38, 38, 0.08);
+  --nb-teal: #0d9488;
+  --nb-teal-soft: rgba(13, 148, 136, 0.09);
+  --nb-amber: #b45309;
+  --nb-amber-stroke: #d97706;
+  --nb-amber-soft: rgba(245, 158, 11, 0.14);
+  --nb-purple: #7c3aed;
+  --nb-purple-soft: rgba(124, 58, 237, 0.09);
+
+  --nb-hl-yellow: rgba(253, 224, 71, 0.44);
+  --nb-hl-blue: rgba(147, 197, 253, 0.42);
+  --nb-hl-teal: rgba(153, 246, 228, 0.48);
+  --nb-hl-coral: rgba(254, 202, 202, 0.55);
+
+  --nb-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+  --nb-sketch-shadow: 3px 4px 0 rgba(30, 41, 59, 0.08);
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-mode]) {
+    --nb-paper: #23242b;
+    --nb-paper-alt: #272932;
+    --nb-paper-card: #22242c;
+    --nb-grid: rgba(148, 163, 184, 0.14);
+    --nb-rule: rgba(148, 163, 184, 0.09);
+    --nb-ink: #e8edf5;
+    --nb-ink-strong: #f8fafc;
+    --nb-muted: #a3b1c4;
+    --nb-border: #3a3f4d;
+    --nb-border-strong: #565e73;
+
+    --nb-blue: #60a5fa;
+    --nb-blue-soft: rgba(96, 165, 250, 0.13);
+    --nb-coral: #fb7185;
+    --nb-coral-soft: rgba(251, 113, 133, 0.13);
+    --nb-teal: #2dd4bf;
+    --nb-teal-soft: rgba(45, 212, 191, 0.13);
+    --nb-amber: #fbbf24;
+    --nb-amber-stroke: #f59e0b;
+    --nb-amber-soft: rgba(251, 191, 36, 0.13);
+    --nb-purple: #c084fc;
+    --nb-purple-soft: rgba(192, 132, 252, 0.14);
+
+    --nb-hl-yellow: rgba(251, 191, 36, 0.25);
+    --nb-hl-blue: rgba(96, 165, 250, 0.25);
+    --nb-hl-teal: rgba(45, 212, 191, 0.22);
+    --nb-hl-coral: rgba(251, 113, 133, 0.25);
+
+    --nb-shadow: 0 6px 22px rgba(0, 0, 0, 0.34);
+    --nb-sketch-shadow: 3px 4px 0 rgba(0, 0, 0, 0.28);
+  }
+}
+
+html[data-mode='dark'] {
+  --nb-paper: #23242b;
+  --nb-paper-alt: #272932;
+  --nb-paper-card: #22242c;
+  --nb-grid: rgba(148, 163, 184, 0.14);
+  --nb-rule: rgba(148, 163, 184, 0.09);
+  --nb-ink: #e8edf5;
+  --nb-ink-strong: #f8fafc;
+  --nb-muted: #a3b1c4;
+  --nb-border: #3a3f4d;
+  --nb-border-strong: #565e73;
+
+  --nb-blue: #60a5fa;
+  --nb-blue-soft: rgba(96, 165, 250, 0.13);
+  --nb-coral: #fb7185;
+  --nb-coral-soft: rgba(251, 113, 133, 0.13);
+  --nb-teal: #2dd4bf;
+  --nb-teal-soft: rgba(45, 212, 191, 0.13);
+  --nb-amber: #fbbf24;
+  --nb-amber-stroke: #f59e0b;
+  --nb-amber-soft: rgba(251, 191, 36, 0.13);
+  --nb-purple: #c084fc;
+  --nb-purple-soft: rgba(192, 132, 252, 0.14);
+
+  --nb-hl-yellow: rgba(251, 191, 36, 0.25);
+  --nb-hl-blue: rgba(96, 165, 250, 0.25);
+  --nb-hl-teal: rgba(45, 212, 191, 0.22);
+  --nb-hl-coral: rgba(251, 113, 133, 0.25);
+
+  --nb-shadow: 0 6px 22px rgba(0, 0, 0, 0.34);
+  --nb-sketch-shadow: 3px 4px 0 rgba(0, 0, 0, 0.28);
+}
+
+/* --------------------------------------------------------------------------
+   1. Global Korean Typography & Reading Rhythm
+   -------------------------------------------------------------------------- */
+body {
+  font-family: var(--font-body-kr);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5,
+.site-title,
+.post-title,
+.card-title,
+#toc-wrapper .panel-heading,
+#access-lastmod .panel-heading,
+#access-tags .panel-heading {
+  font-family: var(--font-body-kr);
+  word-break: keep-all;
+}
+
+.site-subtitle {
+  font-family: var(--font-hand);
+  font-size: 1.15rem !important;
+  font-style: normal !important;
+  letter-spacing: 0.01em;
+}
+
+/* Post title & header */
+article header h1 {
+  font-weight: 800;
+  line-height: 1.38;
+  letter-spacing: -0.022em;
+  word-break: keep-all;
+}
+
+article header .post-desc {
+  line-height: 1.72;
+  word-break: keep-all;
+  margin-top: 0.8rem;
+}
+
+/* Main article reading flow */
+.content {
+  font-size: 1.03rem;
+  line-height: 1.88;
+  letter-spacing: -0.012em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.content p {
+  margin-bottom: 1.25rem;
+}
+
+.content ul,
+.content ol {
+  margin-bottom: 1.3rem;
+  padding-left: 1.5rem;
+}
+
+.content li {
+  margin-bottom: 0.45rem;
+  line-height: 1.82;
+}
+
+.content li > p {
+  margin-bottom: 0.55rem;
+}
+
+.content h2 {
+  font-size: 1.48rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.42;
+  margin-top: 3rem;
+  margin-bottom: 1.15rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid var(--nb-border);
+}
+
+.content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.48;
+  margin-top: 2.15rem;
+  margin-bottom: 0.85rem;
+  padding-left: 0.72rem;
+  border-left: 3.5px solid var(--nb-blue);
+}
+
+.content h4 {
+  font-size: 1.06rem;
+  font-weight: 700;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.content strong {
+  font-weight: 700;
+  color: var(--nb-ink-strong);
+}
+
+.content hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--nb-border-strong), transparent);
+  margin: 2.4rem 0;
+  opacity: 0.65;
+}
+
+/* Code & inline code */
+code, pre, .highlight code {
+  font-family: var(--font-mono-kr);
+}
+
+.content code.highlighter-rouge {
+  font-size: 0.88em;
+  padding: 0.14em 0.42em;
+  border-radius: 5px;
+}
+
+/* Blockquotes */
+.content blockquote {
+  background: var(--nb-paper-alt);
+  border-left: 4px solid var(--nb-blue);
+  border-radius: 0 10px 10px 0;
+  padding: 0.95rem 1.25rem;
+  margin: 1.5rem 0;
+  color: var(--nb-ink);
+}
+
+.content blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* Highlighter marks */
+.content mark,
+.hl {
+  background: linear-gradient(180deg, transparent 52%, var(--nb-hl-yellow) 52%);
+  color: inherit;
+  padding: 0 0.18em;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.hl-blue {
+  background: linear-gradient(180deg, transparent 52%, var(--nb-hl-blue) 52%);
+  padding: 0 0.18em;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.hl-teal {
+  background: linear-gradient(180deg, transparent 52%, var(--nb-hl-teal) 52%);
+  padding: 0 0.18em;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+.hl-coral {
+  background: linear-gradient(180deg, transparent 52%, var(--nb-hl-coral) 52%);
+  padding: 0 0.18em;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+/* Homepage & list cards */
+#post-list .card-body .card-text,
+#post-list .card-body .card-title {
+  word-break: keep-all;
+  line-height: 1.65;
+}
+
+#post-list .card-body .card-title {
+  font-weight: 700;
+}
+
+/* Right TOC readability */
+#toc-wrapper ul .toc-link {
+  white-space: normal;
+  line-height: 1.48;
+  padding-top: 0.22rem;
+  padding-bottom: 0.22rem;
+  word-break: keep-all;
+}
+
+/* --------------------------------------------------------------------------
+   2. Fix ALL Table Overflow & Overlap Bugs Site-Wide
+   -------------------------------------------------------------------------- */
+.content .table-wrapper {
+  overflow-x: auto;
+  margin: 1.6rem 0;
+  border: 1px solid var(--nb-border);
+  border-radius: 10px;
+  background: var(--nb-paper-card);
+  box-shadow: var(--nb-shadow);
+}
+
+.content .table-wrapper > table,
+.content table {
+  width: 100%;
+  min-width: 100%;
+  table-layout: auto !important;
+  border-collapse: collapse;
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+.content .table-wrapper > table thead th,
+.content .table-wrapper > table tbody tr td,
+.content table thead th,
+.content table tbody tr td {
+  white-space: normal !important;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  vertical-align: top;
+  line-height: 1.68;
+  padding: 0.72rem 0.95rem;
+  min-width: 96px;
+}
+
+.content .table-wrapper > table thead th,
+.content table thead th {
+  background: var(--nb-paper-alt);
+  font-weight: 700;
+  color: var(--nb-ink-strong);
+  border-bottom: 2px solid var(--nb-border);
+}
+
+.content .table-wrapper > table tbody tr {
+  border-bottom: 1px solid var(--nb-border);
+  transition: background-color 0.15s ease;
+}
+
+.content .table-wrapper > table tbody tr:last-child {
+  border-bottom: 0;
+}
+
+.content .table-wrapper > table tbody tr:hover {
+  background-color: var(--nb-blue-soft);
+}
+
+/* --------------------------------------------------------------------------
+   3. MathJax Display & Equation Cards
+   -------------------------------------------------------------------------- */
+.content mjx-container[jax='CHTML'][display='true'],
+.content mjx-container[display='true'] {
+  display: block !important;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.9rem 1.15rem;
+  margin: 1.35rem 0 !important;
+  background: var(--nb-paper-alt);
+  border: 1px solid var(--nb-border);
+  border-left: 3.5px solid var(--nb-blue);
+  border-radius: 8px;
+}
+
+.content .math {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+  margin: 1.25rem 0;
+}
+
+.content .math mjx-container[display='true'] {
+  margin: 0.4rem 0 !important;
+}
+
+/* Inside handwritten notes, keep math clean without nested boxes */
+.hand-note mjx-container[display='true'],
+.tldr-card mjx-container[display='true'] {
+  background: transparent;
+  border: 0;
+  border-left: 0;
+  padding: 0.35rem 0.2rem;
+  margin: 0.65rem 0 !important;
+}
+
+.hand-note mjx-container {
+  font-size: 86% !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. TL;DR Summary Card (한눈에 보는 핵심 요약)
+   -------------------------------------------------------------------------- */
+.tldr-card {
+  position: relative;
+  margin: 1.5rem 0 2.1rem;
+  padding: 1.25rem 1.45rem;
+  background: var(--nb-paper-alt);
+  border: 1.5px solid var(--nb-border);
+  border-top: 4px solid var(--nb-blue);
+  border-radius: 12px;
+  box-shadow: var(--nb-shadow);
+}
+
+.tldr-card .tldr-title {
+  font-family: var(--font-hand);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--nb-blue);
+  margin-bottom: 0.65rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.tldr-card ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.tldr-card li {
+  margin-bottom: 0.42rem;
+  line-height: 1.74;
+  font-size: 0.97rem;
+}
+
+.tldr-card li:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------------------------------
+   5. Handwritten Study-Note Boxes (.hand-note)
+   -------------------------------------------------------------------------- */
+.hand-note {
+  position: relative;
+  margin: 1.85rem 0;
+  padding: 1.2rem 1.45rem 1.15rem;
+  background-color: var(--nb-paper);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    var(--nb-rule) 31px,
+    var(--nb-rule) 32px
+  );
+  border: 2px solid var(--nb-amber-stroke);
+  border-radius: 220px 14px 205px 14px / 14px 205px 14px 220px;
+  box-shadow: var(--nb-sketch-shadow);
+  color: var(--nb-ink);
+}
+
+.hand-note::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 24px;
+  width: 68px;
+  height: 18px;
+  background: var(--nb-amber-soft);
+  border: 1px dashed var(--nb-amber-stroke);
+  border-radius: 3px;
+  transform: rotate(-1.5deg);
+}
+
+.hand-note .hand-note-title {
+  font-family: var(--font-hand);
+  font-size: 1.34rem;
+  font-weight: 700;
+  color: var(--nb-amber);
+  margin-bottom: 0.48rem;
+  line-height: 1.35;
+}
+
+.hand-note p,
+.hand-note li {
+  font-family: var(--font-hand);
+  font-size: 1.22rem;
+  line-height: 1.66;
+  letter-spacing: 0.01em;
+  color: var(--nb-ink);
+  word-break: keep-all;
+}
+
+.hand-note p:last-child,
+.hand-note ul:last-child,
+.hand-note ol:last-child {
+  margin-bottom: 0;
+}
+
+.hand-note ul,
+.hand-note ol {
+  margin-top: 0.45rem;
+  padding-left: 1.3rem;
+}
+
+.hand-note li {
+  margin-bottom: 0.3rem;
+}
+
+/* Color variants for .hand-note */
+.hand-note.tip {
+  border-color: var(--nb-teal);
+}
+.hand-note.tip::before {
+  background: var(--nb-teal-soft);
+  border-color: var(--nb-teal);
+}
+.hand-note.tip .hand-note-title {
+  color: var(--nb-teal);
+}
+
+.hand-note.warn {
+  border-color: var(--nb-coral);
+}
+.hand-note.warn::before {
+  background: var(--nb-coral-soft);
+  border-color: var(--nb-coral);
+}
+.hand-note.warn .hand-note-title {
+  color: var(--nb-coral);
+}
+
+.hand-note.formula {
+  border-color: var(--nb-blue);
+}
+.hand-note.formula::before {
+  background: var(--nb-blue-soft);
+  border-color: var(--nb-blue);
+}
+.hand-note.formula .hand-note-title {
+  color: var(--nb-blue);
+}
+
+.hand-note.purple {
+  border-color: var(--nb-purple);
+}
+.hand-note.purple::before {
+  background: var(--nb-purple-soft);
+  border-color: var(--nb-purple);
+}
+.hand-note.purple .hand-note-title {
+  color: var(--nb-purple);
+}
+
+/* --------------------------------------------------------------------------
+   6. Hand-Drawn SVG Sketch Figures (.sketch-figure)
+   -------------------------------------------------------------------------- */
+.sketch-figure {
+  margin: 2rem 0;
+  padding: 1.15rem 1.2rem 1rem;
+  background-color: var(--nb-paper);
+  background-image: radial-gradient(var(--nb-grid) 1.15px, transparent 1.15px);
+  background-size: 18px 18px;
+  border: 1.8px solid var(--nb-border-strong);
+  border-radius: 18px 14px 20px 14px / 14px 20px 14px 18px;
+  box-shadow: var(--nb-sketch-shadow);
+  overflow: hidden;
+}
+
+.sketch-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.sketch-figure figcaption {
+  margin-top: 0.78rem;
+  padding-top: 0.62rem;
+  border-top: 1px dashed var(--nb-border);
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  line-height: 1.55;
+  color: var(--nb-muted);
+  text-align: center;
+  word-break: keep-all;
+}
+
+/* Unified SVG Sketch Typography & Color System */
+.sketch-svg text {
+  font-family: var(--font-hand);
+  fill: var(--nb-ink);
+}
+
+.sketch-svg .sk-title {
+  font-family: var(--font-hand);
+  font-size: 23px;
+  font-weight: 700;
+  fill: var(--nb-ink-strong);
+}
+
+.sketch-svg .sk-sub {
+  font-family: var(--font-hand);
+  font-size: 16px;
+  fill: var(--nb-muted);
+}
+
+.sketch-svg .sk-label {
+  font-family: var(--font-hand);
+  font-size: 17px;
+  font-weight: 700;
+  fill: var(--nb-ink);
+}
+
+.sketch-svg .sk-note {
+  font-family: var(--font-hand);
+  font-size: 15.5px;
+  fill: var(--nb-ink);
+}
+
+.sketch-svg .sk-small {
+  font-family: var(--font-hand);
+  font-size: 14px;
+  fill: var(--nb-muted);
+}
+
+.sketch-svg .sk-math {
+  font-family: var(--font-mono-kr);
+  font-size: 13.5px;
+  fill: var(--nb-ink);
+}
+
+.sketch-svg .sk-ink { stroke: var(--nb-ink); }
+.sketch-svg .sk-muted { stroke: var(--nb-muted); }
+.sketch-svg .sk-border { stroke: var(--nb-border-strong); }
+.sketch-svg .sk-blue { stroke: var(--nb-blue); }
+.sketch-svg .sk-coral { stroke: var(--nb-coral); }
+.sketch-svg .sk-teal { stroke: var(--nb-teal); }
+.sketch-svg .sk-amber { stroke: var(--nb-amber-stroke); }
+.sketch-svg .sk-purple { stroke: var(--nb-purple); }
+
+.sketch-svg .sk-fill-paper { fill: var(--nb-paper); }
+.sketch-svg .sk-fill-alt { fill: var(--nb-paper-alt); }
+.sketch-svg .sk-fill-ink { fill: var(--nb-ink); }
+.sketch-svg .sk-fill-muted { fill: var(--nb-muted); }
+.sketch-svg .sk-fill-blue { fill: var(--nb-blue); }
+.sketch-svg .sk-fill-blue-soft { fill: var(--nb-blue-soft); }
+.sketch-svg .sk-fill-coral { fill: var(--nb-coral); }
+.sketch-svg .sk-fill-coral-soft { fill: var(--nb-coral-soft); }
+.sketch-svg .sk-fill-teal { fill: var(--nb-teal); }
+.sketch-svg .sk-fill-teal-soft { fill: var(--nb-teal-soft); }
+.sketch-svg .sk-fill-amber { fill: var(--nb-amber-stroke); }
+.sketch-svg .sk-fill-amber-soft { fill: var(--nb-amber-soft); }
+.sketch-svg .sk-fill-purple { fill: var(--nb-purple); }
+.sketch-svg .sk-fill-purple-soft { fill: var(--nb-purple-soft); }
+.sketch-svg .sk-fill-hl { fill: var(--nb-hl-yellow); }
+
+.sketch-svg .sk-t-blue { fill: var(--nb-blue); }
+.sketch-svg .sk-t-coral { fill: var(--nb-coral); }
+.sketch-svg .sk-t-teal { fill: var(--nb-teal); }
+.sketch-svg .sk-t-amber { fill: var(--nb-amber); }
+.sketch-svg .sk-t-purple { fill: var(--nb-purple); }
+.sketch-svg .sk-t-muted { fill: var(--nb-muted); }
+
+/* --------------------------------------------------------------------------
+   7. Collapsible Proof / Appendix Boxes (details.proof-fold)
+   -------------------------------------------------------------------------- */
+.content details.proof-fold {
+  margin: 1.5rem 0;
+  padding: 0.85rem 1.2rem;
+  background: var(--nb-paper-alt);
+  border: 1.5px dashed var(--nb-border-strong);
+  border-radius: 10px;
+}
+
+.content details.proof-fold > summary {
+  cursor: pointer;
+  font-family: var(--font-hand);
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--nb-blue);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.content details.proof-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.content details.proof-fold > summary::before {
+  content: '▸';
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.content details.proof-fold[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.content details.proof-fold[open] > summary {
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px dashed var(--nb-border);
+}
+
+/* --------------------------------------------------------------------------
+   8. Series Navigation & Reading Nav Pill Bars
+   -------------------------------------------------------------------------- */
+.content .reading-nav,
+.content .series-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  padding: 0.9rem 1.15rem;
+  margin: 1.45rem 0 1.85rem;
+  background: var(--nb-paper-alt);
+  border: 1px solid var(--nb-border);
+  border-radius: 10px;
+  font-size: 0.92rem;
+}
+
+.content .reading-nav strong,
+.content .series-nav strong {
+  font-family: var(--font-hand);
+  font-size: 1.18rem;
+  color: var(--nb-blue);
+  margin-right: 0.35rem;
+}
+
+.content .reading-nav a,
+.content .series-nav a {
+  display: inline-block;
+  padding: 0.18rem 0.62rem;
+  border-radius: 999px;
+  background: var(--nb-paper-card);
+  border: 1px solid var(--nb-border);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.content .reading-nav a:hover,
+.content .series-nav a:hover {
+  border-color: var(--nb-blue);
+  transform: translateY(-1px);
+}
+
+.content .series-nav .current-ep {
+  display: inline-block;
+  padding: 0.18rem 0.68rem;
+  border-radius: 999px;
+  background: var(--nb-blue);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   9. Existing Plot Images — Harmonious Paper Frame in Dark & Light Mode
+   -------------------------------------------------------------------------- */
+.content p > img,
+.content a.popup > img,
+.content figure:not(.sketch-figure) img {
+  border-radius: 10px;
+  border: 1px solid var(--nb-border);
+  box-shadow: var(--nb-shadow);
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-mode]) .content p > img,
+  html:not([data-mode]) .content a.popup > img,
+  html:not([data-mode]) .content figure:not(.sketch-figure) img {
+    background: #f5f3ec;
+    padding: 6px;
+    filter: brightness(0.92) contrast(1.03);
+  }
+}
+
+html[data-mode='dark'] .content p > img,
+html[data-mode='dark'] .content a.popup > img,
+html[data-mode='dark'] .content figure:not(.sketch-figure) img {
+  background: #f5f3ec;
+  padding: 6px;
+  filter: brightness(0.92) contrast(1.03);
+}
+
+/* Caption emphasis directly below images */
+.content p > img + em,
+.content .img-caption {
+  display: block;
+  margin-top: 0.45rem;
+  font-family: var(--font-hand);
+  font-style: normal;
+  font-size: 1.08rem;
+  color: var(--nb-muted);
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .content {
+    font-size: 0.98rem;
+    line-height: 1.82;
+  }
+
+  .hand-note {
+    padding: 1rem 1.05rem;
+  }
+
+  .hand-note p,
+  .hand-note li {
+    font-size: 1.12rem;
+  }
+
+  .sketch-figure {
+    padding: 0.75rem 0.7rem 0.7rem;
+  }
+
+  .tldr-card {
+    padding: 1rem 1.1rem;
+  }
+}

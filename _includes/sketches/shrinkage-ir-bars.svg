@@ -1,0 +1,48 @@
+<svg class="sketch-svg" viewBox="0 0 840 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ledoit &amp; Wolf 2003 포트폴리오 정보비율 비교 막대그래프">
+  <title>Ledoit &amp; Wolf (2003) 종목 수별 정보비율(IR) 비교</title>
+  <text x="28" y="34" class="sk-title">실전 성적표: 표본공분산(S) vs 등상관 Shrinkage 정보비율(IR)</text>
+  <text x="28" y="56" class="sk-sub">미국 주식 월간 데이터(n=60개월 추정창, 목표 초과수익 300bp, Ledoit &amp; Wolf 2003)</text>
+  <line x1="78" y1="264" x2="796" y2="264" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="78" y1="264" x2="78" y2="86" class="sk-ink" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="78" y1="204" x2="796" y2="204" class="sk-border" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="68" y="209" text-anchor="end" class="sk-small">0.5</text>
+  <line x1="78" y1="144" x2="796" y2="144" class="sk-border" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="68" y="149" text-anchor="end" class="sk-small">1.0</text>
+  <line x1="78" y1="96" x2="796" y2="96" class="sk-border" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="68" y="101" text-anchor="end" class="sk-small">1.4</text>
+  <rect x="116" y="148" width="42" height="116" rx="5" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="137" y="141" text-anchor="middle" class="sk-small sk-t-coral">0.97</text>
+  <rect x="164" y="115" width="42" height="149" rx="5" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="185" y="108" text-anchor="middle" class="sk-label sk-t-teal">1.24</text>
+  <text x="161" y="286" text-anchor="middle" class="sk-label">p = 30</text>
+  <text x="161" y="305" text-anchor="middle" class="sk-small sk-t-teal">+0.27</text>
+  <rect x="256" y="169" width="42" height="95" rx="5" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="277" y="162" text-anchor="middle" class="sk-small sk-t-coral">0.79</text>
+  <rect x="304" y="127" width="42" height="137" rx="5" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="325" y="120" text-anchor="middle" class="sk-label sk-t-teal">1.14</text>
+  <text x="301" y="286" text-anchor="middle" class="sk-label">p = 50</text>
+  <text x="301" y="305" text-anchor="middle" class="sk-small sk-t-teal">+0.35 ★</text>
+  <rect x="396" y="193" width="42" height="71" rx="5" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="417" y="186" text-anchor="middle" class="sk-small sk-t-coral">0.59</text>
+  <rect x="444" y="155" width="42" height="109" rx="5" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="465" y="148" text-anchor="middle" class="sk-label sk-t-teal">0.91</text>
+  <text x="441" y="286" text-anchor="middle" class="sk-label">p = 100</text>
+  <text x="441" y="305" text-anchor="middle" class="sk-small sk-t-teal">+0.32</text>
+  <rect x="536" y="220" width="42" height="44" rx="5" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="557" y="213" text-anchor="middle" class="sk-small sk-t-coral">0.37</text>
+  <rect x="584" y="199" width="42" height="65" rx="5" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="605" y="192" text-anchor="middle" class="sk-label sk-t-teal">0.54</text>
+  <text x="581" y="286" text-anchor="middle" class="sk-label">p = 225</text>
+  <text x="581" y="305" text-anchor="middle" class="sk-small sk-t-teal">+0.17</text>
+  <rect x="676" y="240" width="42" height="24" rx="5" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="697" y="233" text-anchor="middle" class="sk-small sk-t-coral">0.20</text>
+  <rect x="724" y="228" width="42" height="36" rx="5" class="sk-fill-teal-soft sk-teal" stroke-width="2.2"/>
+  <text x="745" y="221" text-anchor="middle" class="sk-label sk-t-teal">0.30</text>
+  <text x="721" y="286" text-anchor="middle" class="sk-label">p = 500</text>
+  <text x="721" y="305" text-anchor="middle" class="sk-small sk-t-teal">+0.10</text>
+  <rect x="534" y="84" width="256" height="64" rx="10" class="sk-fill-alt sk-border" stroke-width="1.4"/>
+  <rect x="550" y="99" width="16" height="12" rx="3" class="sk-fill-coral-soft sk-coral" stroke-width="1.8"/>
+  <text x="574" y="110" class="sk-small">표본공분산행렬 (S)</text>
+  <rect x="550" y="123" width="16" height="12" rx="3" class="sk-fill-teal-soft sk-teal" stroke-width="1.8"/>
+  <text x="574" y="134" class="sk-small sk-t-teal">Shrinkage (등상관 타겟) — 전 구간 우세!</text>
+</svg>

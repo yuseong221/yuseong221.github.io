@@ -1,0 +1,36 @@
+<svg class="sketch-svg" viewBox="0 0 840 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="위너 과정에서 기하 브라운 운동과 이토 보정 -sigma^2/2 로 이어지는 직관 도식">
+  <title>위너 과정 → GBM → 이토 보정(-σ²/2) 직관 지도</title>
+  <defs>
+    <marker id="sk-inv2a-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-blue" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">왜 로그수익률 평균에서 -σ²/2 가 빠질까? (이토 보정의 직관)</text>
+  <text x="28" y="56" class="sk-sub">확률과정에서는 (dz)² = dt 가 살아남아, 변동성이 클수록 복리(로그) 성장률이 깎입니다</text>
+  <rect x="24" y="76" width="238" height="170" rx="14" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="143" y="102" text-anchor="middle" class="sk-label sk-t-blue">① 위너 과정 (dz)</text>
+  <text x="143" y="132" text-anchor="middle" class="sk-math">Δz = ε · √Δt</text>
+  <text x="143" y="162" text-anchor="middle" class="sk-small">분산 ∝ Δt,  표준편차 ∝ √Δt</text>
+  <rect x="46" y="182" width="194" height="46" rx="8" class="sk-fill-paper sk-coral" stroke-width="1.6"/>
+  <text x="143" y="202" text-anchor="middle" class="sk-note sk-t-coral">(Δz)² ~ Δt (안 사라짐!)</text>
+  <text x="143" y="220" text-anchor="middle" class="sk-small">일반 미적분과 결정적 차이</text>
+  <path d="M268,160 L294,160" fill="none" class="sk-blue" stroke-width="2.6" marker-end="url(#sk-inv2a-arr)"/>
+  <rect x="300" y="76" width="240" height="170" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="420" y="102" text-anchor="middle" class="sk-label sk-t-teal">② GBM &amp; 이토 보조정리</text>
+  <text x="420" y="132" text-anchor="middle" class="sk-math">dS / S = μ dt + σ dz</text>
+  <text x="420" y="158" text-anchor="middle" class="sk-small">f(S) = ln S 의 2계 미분:</text>
+  <text x="420" y="178" text-anchor="middle" class="sk-small">f''(S) = -1/S² (오목함수!)</text>
+  <rect x="318" y="190" width="204" height="40" rx="8" class="sk-fill-paper sk-teal" stroke-width="1.6"/>
+  <text x="420" y="215" text-anchor="middle" class="sk-math">d ln S = (μ - σ²/2)dt + σ dz</text>
+  <path d="M546,160 L572,160" fill="none" class="sk-blue" stroke-width="2.6" marker-end="url(#sk-inv2a-arr)"/>
+  <rect x="578" y="76" width="238" height="170" rx="14" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="697" y="102" text-anchor="middle" class="sk-label sk-t-coral">③ 손으로 느끼는 -σ²/2</text>
+  <text x="697" y="132" text-anchor="middle" class="sk-note">100원 → +50% → -50%</text>
+  <text x="697" y="158" text-anchor="middle" class="sk-small">산술평균 수익률 = 0%</text>
+  <text x="697" y="182" text-anchor="middle" class="sk-label sk-t-coral">실제 잔고 = 75원 (-25%!)</text>
+  <text x="697" y="212" text-anchor="middle" class="sk-small">흔들림(σ)이 클수록 복리 수익은</text>
+  <text x="697" y="232" text-anchor="middle" class="sk-small sk-t-coral">평균보다 σ²/2 만큼 깎인다!</text>
+  <rect x="24" y="266" width="792" height="66" rx="12" class="sk-fill-amber-soft sk-amber" stroke-width="1.6"/>
+  <text x="420" y="293" text-anchor="middle" class="sk-note">기억할 짝꿍:  로그수익률 ln(S_T/S_0) 은 정규분포 N((μ-σ²/2)T, σ√T)  |  주가 S_T 는 로그정규분포 (항상 양수!)</text>
+  <text x="420" y="318" text-anchor="middle" class="sk-small">따라서 E[S_T] = S_0 e^(μT) 이지만, E[ln(S_T/S_0)] = (μ - σ²/2)T 로 정확히 σ²T/2 차이가 납니다!</text>
+</svg>

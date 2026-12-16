@@ -1,0 +1,54 @@
+<svg class="sketch-svg" viewBox="0 0 840 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="인접행렬 최대 고유값의 위치, 코시 인터레이싱, 이분그래프 부호 대칭">
+  <title>인접행렬 고유값 인터레이싱과 이분그래프 스펙트럼 대칭</title>
+  <text x="28" y="34" class="sk-title">인접행렬(M) 스펙트럼 직관: 끼어들기(Interlacing)와 이분그래프 대칭</text>
+  <text x="28" y="56" class="sk-sub">정점을 하나 지우면 고유값이 사이사이에 끼어들고, 이분그래프는 부호를 뒤집어 0 기준 완벽 대칭을 만듭니다</text>
+  <rect x="24" y="76" width="396" height="256" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="102" class="sk-label sk-t-blue">① 최대 고유값 샌드위치 &amp; 코시 인터레이싱</text>
+  <line x1="56" y1="156" x2="390" y2="156" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="118" cy="156" r="7" class="sk-fill-teal"/>
+  <text x="118" y="140" text-anchor="middle" class="sk-small sk-t-teal">d_avg</text>
+  <circle cx="242" cy="156" r="8" class="sk-fill-coral"/>
+  <text x="242" y="138" text-anchor="middle" class="sk-label sk-t-coral">μ₁ (Perron)</text>
+  <circle cx="348" cy="156" r="7" class="sk-fill-blue"/>
+  <text x="348" y="140" text-anchor="middle" class="sk-small sk-t-blue">d_max</text>
+  <text x="222" y="182" text-anchor="middle" class="sk-small">연결그래프에서 μ₁ = d_max ⇔ 정규그래프!</text>
+  <line x1="46" y1="202" x2="398" y2="202" class="sk-border" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <text x="46" y="226" class="sk-small">정점 1개 제거 (n×n → (n-1)×(n-1)):</text>
+  <line x1="56" y1="264" x2="390" y2="264" class="sk-ink" stroke-width="1.8"/>
+  <circle cx="364" cy="264" r="7" class="sk-fill-blue"/>
+  <text x="364" y="248" text-anchor="middle" class="sk-small sk-t-blue">α₁</text>
+  <circle cx="322" cy="264" r="6" class="sk-fill-coral"/>
+  <text x="322" y="288" text-anchor="middle" class="sk-small sk-t-coral">β₁</text>
+  <circle cx="276" cy="264" r="7" class="sk-fill-blue"/>
+  <text x="276" y="248" text-anchor="middle" class="sk-small sk-t-blue">α₂</text>
+  <circle cx="230" cy="264" r="6" class="sk-fill-coral"/>
+  <text x="230" y="288" text-anchor="middle" class="sk-small sk-t-coral">β₂</text>
+  <circle cx="182" cy="264" r="7" class="sk-fill-blue"/>
+  <text x="182" y="248" text-anchor="middle" class="sk-small sk-t-blue">α₃</text>
+  <circle cx="134" cy="264" r="6" class="sk-fill-coral"/>
+  <text x="134" y="288" text-anchor="middle" class="sk-small sk-t-coral">β₃</text>
+  <circle cx="88" cy="264" r="7" class="sk-fill-blue"/>
+  <text x="88" y="248" text-anchor="middle" class="sk-small sk-t-blue">α₄</text>
+  <text x="222" y="316" text-anchor="middle" class="sk-small sk-t-blue">α₁ ≥ β₁ ≥ α₂ ≥ β₂ ··· ⇒ 부분그래프의 μ₁은 절대 커지지 않음!</text>
+  <rect x="438" y="76" width="378" height="256" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="458" y="102" class="sk-label sk-t-purple">② 이분그래프: 부호 반전 트릭 (+μ ↔ -μ)</text>
+  <rect x="470" y="122" width="110" height="128" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="1.8"/>
+  <text x="525" y="144" text-anchor="middle" class="sk-label sk-t-teal">그룹 S (+유지)</text>
+  <rect x="674" y="122" width="110" height="128" rx="14" class="sk-fill-coral-soft sk-coral" stroke-width="1.8"/>
+  <text x="729" y="144" text-anchor="middle" class="sk-label sk-t-coral">그룹 T (-반전)</text>
+  <line x1="538" y1="168" x2="716" y2="168" class="sk-ink" stroke-width="2"/>
+  <line x1="538" y1="168" x2="716" y2="218" class="sk-ink" stroke-width="2"/>
+  <line x1="538" y1="218" x2="716" y2="168" class="sk-ink" stroke-width="2"/>
+  <line x1="538" y1="218" x2="716" y2="218" class="sk-ink" stroke-width="2"/>
+  <circle cx="525" cy="168" r="14" class="sk-fill-paper sk-teal" stroke-width="2"/>
+  <text x="525" y="173" text-anchor="middle" class="sk-small sk-t-teal">+φ</text>
+  <circle cx="525" cy="218" r="14" class="sk-fill-paper sk-teal" stroke-width="2"/>
+  <text x="525" y="223" text-anchor="middle" class="sk-small sk-t-teal">+φ</text>
+  <circle cx="729" cy="168" r="14" class="sk-fill-paper sk-coral" stroke-width="2"/>
+  <text x="729" y="173" text-anchor="middle" class="sk-small sk-t-coral">-φ</text>
+  <circle cx="729" cy="218" r="14" class="sk-fill-paper sk-coral" stroke-width="2"/>
+  <text x="729" y="223" text-anchor="middle" class="sk-small sk-t-coral">-φ</text>
+  <rect x="462" y="264" width="330" height="52" rx="10" class="sk-fill-purple-soft sk-purple" stroke-width="1.6"/>
+  <text x="627" y="286" text-anchor="middle" class="sk-note sk-t-purple">모든 이웃이 반대 그룹 → 이웃 합 부호가 통째로 반전!</text>
+  <text x="627" y="306" text-anchor="middle" class="sk-small">따라서 M x = -μ x  ⇔  이분그래프면 μₙ = -μ₁!</text>
+</svg>

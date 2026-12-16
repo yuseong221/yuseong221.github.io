@@ -1,0 +1,37 @@
+<svg class="sketch-svg" viewBox="0 0 840 385" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="표본 고유값 분산 현상과 Linear 대 Nonlinear Shrinkage 비교">
+  <title>표본 고유값 퍼짐과 Linear vs Nonlinear Shrinkage</title>
+  <defs>
+    <marker id="sk-shr2-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-teal" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">왜 Nonlinear Shrinkage가 더 강할까? (고유값 스펙트럼의 눈으로 보기)</text>
+  <text x="28" y="56" class="sk-sub">고차원(c = p/n)에서는 표본 고유값이 좌우로 과하게 퍼집니다 — 이걸 어떻게 되돌릴 것인가!</text>
+  <rect x="24" y="74" width="386" height="288" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="100" class="sk-label">① 표본 고유값의 "과대 분산" (Marchenko-Pastur)</text>
+  <line x1="56" y1="290" x2="386" y2="290" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="56" y1="290" x2="56" y2="120" class="sk-ink" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="126" y1="290" x2="126" y2="162" class="sk-blue" stroke-width="4" stroke-linecap="round"/>
+  <line x1="210" y1="290" x2="210" y2="132" class="sk-blue" stroke-width="4" stroke-linecap="round"/>
+  <line x1="316" y1="290" x2="316" y2="145" class="sk-blue" stroke-width="4" stroke-linecap="round"/>
+  <text x="126" y="310" text-anchor="middle" class="sk-small sk-t-blue">λ=1</text>
+  <text x="210" y="310" text-anchor="middle" class="sk-small sk-t-blue">λ=3</text>
+  <text x="316" y="310" text-anchor="middle" class="sk-small sk-t-blue">λ=10</text>
+  <path d="M72,290 C84,220 112,212 146,238 C176,262 186,184 220,186 C252,188 264,274 282,272 C298,270 310,192 340,198 C362,202 374,254 382,290 Z" class="sk-fill-coral-soft sk-coral" stroke-width="2.4"/>
+  <text x="90" y="206" class="sk-small sk-t-coral">너무 작게 추정!</text>
+  <text x="304" y="176" class="sk-small sk-t-coral">너무 크게!</text>
+  <text x="220" y="340" text-anchor="middle" class="sk-small">파란 막대: 진짜 모집단 고유값  |  빨간 언덕: 표본 고유값 분포</text>
+  <rect x="430" y="74" width="386" height="288" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="450" y="100" class="sk-label">② 고유값 보정 함수: Linear vs Nonlinear</text>
+  <line x1="472" y1="290" x2="792" y2="290" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="472" y1="290" x2="472" y2="120" class="sk-ink" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="472" y1="290" x2="778" y2="126" class="sk-muted" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text x="748" y="124" class="sk-small sk-t-muted">보정 없음 (y=x)</text>
+  <line x1="472" y1="244" x2="778" y2="160" class="sk-amber" stroke-width="2.6" stroke-dasharray="8,4" stroke-linecap="round"/>
+  <text x="698" y="162" class="sk-small sk-t-amber">Linear (일괄 직선)</text>
+  <path d="M482,274 C512,272 544,270 572,262 C598,254 606,232 632,228 C662,224 684,218 706,192 C728,166 752,150 778,146" fill="none" class="sk-teal" stroke-width="3.4" stroke-linecap="round"/>
+  <text x="652" y="256" class="sk-note sk-t-teal">Nonlinear (군집별 맞춤 계단!)</text>
+  <text x="632" y="314" text-anchor="middle" class="sk-small">표본 고유값 λᵢ →</text>
+  <text x="454" y="205" text-anchor="middle" transform="rotate(-90 454 205)" class="sk-small">보정 고유값 dᵢ</text>
+  <text x="624" y="342" text-anchor="middle" class="sk-small sk-t-teal">Linear는 전체 평균으로만 당기지만, Nonlinear는 각 군집 중심으로!</text>
+</svg>

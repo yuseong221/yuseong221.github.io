@@ -4,12 +4,29 @@ title: "[스펙트럴 그래프 이론 #2] 고유값은 어떻게 최적화 문�
 date: 2026-07-21
 categories: [math, graph-theory]
 tags: [spectral-graph-theory, linear-algebra, courant-fischer]
+description: "레일리 몫과 Courant-Fischer 정리를 통해 대칭행렬의 고유값이 최적화 문제의 해가 되는 원리와 Test Vector 기법을 도식으로 정리합니다."
 math: true
 ---
 
 > Daniel Spielman의 [Spectral and Algebraic Graph Theory](https://www.cs.yale.edu/homes/spielman/sagt/sagt.pdf) 강의노트를 공부하고 제 방식대로 재구성한 글입니다. 정확한 원문은 저자의 공개 강의노트를 참고해주세요.
 
-[1. 그래프와 행렬]({% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}) · **2. 레일리 몫** · [3. 그래프 그리기]({% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}) · [4. 인접행렬]({% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}) · [5. 기본 그래프]({% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %})
+<nav class="series-nav" aria-label="스펙트럴 그래프 이론 연재">
+  <strong>스펙트럴 시리즈</strong>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch1-introduction %}">1. 그래프와 행렬</a>
+  <span class="current-ep">2. 레일리 몫</span>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch3-laplacian-drawing %}">3. 그래프 그리기</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch4-adjacency-perron-frobenius %}">4. 인접행렬</a>
+  <a href="{% post_url 2026-07-21-라플라시안-행렬-ch5-fundamental-graphs %}">5. 기본 그래프</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 2편 핵심 요약</div>
+  <ul>
+    <li><strong>레일리 몫</strong> $\frac{x^T M x}{x^T x}$ 의 최댓값·최솟값이 곧 대칭행렬의 최대·최소 고유값($\mu_1, \mu_n$)입니다.</li>
+    <li><strong>Courant-Fischer 정리</strong>는 중간 고유값 $\mu_k$까지 모두 <em>부분공간 최적화(max-min / min-max)</em>의 답으로 바꿔 줍니다.</li>
+    <li>덕분에 상수벡터에 직교하는 아무 <strong>Test Vector</strong>나 대입해도 $\lambda_2$의 상한을 공짜로 얻을 수 있습니다!</li>
+  </ul>
+</div>
 
 지난 글에서 라플라시안의 고유값이 왜 의미를 갖는지 감을 잡았다면, 이번 글에서는 그 "의미"를 엄밀하게 만들어주는 정리를 다룹니다. 바로 **Courant-Fischer 정리**입니다. 한 줄로 요약하면: *대칭행렬의 고유값들은 특정한 최적화 문제의 답으로 정확히 표현된다.*
 
@@ -44,6 +61,18 @@ $$\mu_k = \max_{\substack{S\subseteq\mathbb{R}^n \\ \dim(S)=k}} \ \min_{\substac
 말로 풀면 이렇습니다. 가장 큰 고유값은 "전체 공간에서 레일리 몫을 최대화한 값"이고, 가장 작은 고유값은 "전체 공간에서 최소화한 값"입니다. 중간 고유값 $\mu_k$는 좀 더 미묘한데, "$k$차원 부분공간을 잘 고르면 그 안에서의 최솟값을 최대한 크게 만들 수 있고, 그 최댓값이 바로 $\mu_k$"라는 뜻입니다 (혹은 대칭적으로, $(n-k+1)$차원 부분공간에서 최댓값을 최소화).
 
 이 정리가 왜 유용할까요? 대표적으로, 라플라시안의 $\lambda_2$(Fiedler 값)에 상한을 걸고 싶을 때 굳이 최적의 부분공간을 찾을 필요 없이, **상수벡터에 직교하는 0이 아닌 벡터**를 하나 골라 그 레일리 몫을 계산하기만 하면 $\lambda_2$의 상한을 즉시 얻습니다. 이런 벡터를 **테스트 벡터(test vector)**라 부르며, 5장에서 본격적으로 활용됩니다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-courant-fischer.svg %}
+<figcaption>그림. Courant-Fischer 증명의 차원 교차 트릭(왼쪽)과 Test Vector로 λ₂ 상한을 구하는 기하학적 직관(오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note formula">
+  <div class="hand-note-title">✏️ max-min 공식, 게임으로 이해하기!</div>
+  <p>내가 $k$차원 무대 $S$를 고르면, 상대방이 그 무대 안에서 점수가 가장 낮은 벡터 $x$를 집어 냅니다. 나는 내 최악의 점수를 최대한 높이고 싶어요. 결국 내가 선택할 최선의 무대는 상위 $k$개 고유벡터의 공간이고, 그때 상대방이 찌를 수 있는 최악의 점수가 정확히 <strong>$\mu_k$</strong>입니다!</p>
+</div>
 
 ## 증명의 핵심 아이디어
 

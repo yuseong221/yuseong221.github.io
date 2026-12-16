@@ -1,0 +1,29 @@
+<svg class="sketch-svg" viewBox="0 0 840 345" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="해로드 경제성장모형의 실제성장률, 적정성장률, 자연성장률과 황금시대 비교">
+  <title>해로드의 3대 성장률 비교 지도</title>
+  <text x="28" y="34" class="sk-title">해로드 모형의 3가지 성장률: G_A · G_W · G_N 한눈에 정리</text>
+  <text x="28" y="56" class="sk-sub">케인즈의 균형은 "소득 수준"이었지만, 해로드의 균형은 "소득 성장률"입니다</text>
+  <rect x="24" y="76" width="250" height="176" rx="14" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="149" y="104" text-anchor="middle" class="sk-label sk-t-blue">① 실제성장률 (G_A)</text>
+  <rect x="64" y="118" width="170" height="36" rx="8" class="sk-fill-paper sk-blue" stroke-width="1.4"/>
+  <text x="149" y="141" text-anchor="middle" class="sk-math">G_A = ΔY / Y = s / v_A</text>
+  <text x="149" y="178" text-anchor="middle" class="sk-small">사후적으로 실현된 성장률</text>
+  <text x="149" y="198" text-anchor="middle" class="sk-small">(의도치 않은 재고 변화 포함)</text>
+  <text x="149" y="226" text-anchor="middle" class="sk-small sk-t-blue">→ 회계적 항등식 (항상 성립)</text>
+  <rect x="295" y="76" width="250" height="176" rx="14" class="sk-fill-amber-soft sk-amber" stroke-width="2.2"/>
+  <text x="420" y="104" text-anchor="middle" class="sk-label sk-t-amber">② 적정성장률 (G_W) ★</text>
+  <rect x="335" y="118" width="170" height="36" rx="8" class="sk-fill-paper sk-amber" stroke-width="1.4"/>
+  <text x="420" y="141" text-anchor="middle" class="sk-math">G_W = s / v_R</text>
+  <text x="420" y="178" text-anchor="middle" class="sk-small">계획저축 = 계획투자 균형</text>
+  <text x="420" y="198" text-anchor="middle" class="sk-small">기업가가 만족해 같은 속도로</text>
+  <text x="420" y="226" text-anchor="middle" class="sk-small sk-t-amber">계속 투자하고 싶은 "이동균형"</text>
+  <rect x="566" y="76" width="250" height="176" rx="14" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="691" y="104" text-anchor="middle" class="sk-label sk-t-teal">③ 자연성장률 (G_N)</text>
+  <rect x="606" y="118" width="170" height="36" rx="8" class="sk-fill-paper sk-teal" stroke-width="1.4"/>
+  <text x="691" y="141" text-anchor="middle" class="sk-math">G_N ≈ n + t</text>
+  <text x="691" y="178" text-anchor="middle" class="sk-small">인구증가(n) + 기술진보(t)</text>
+  <text x="691" y="198" text-anchor="middle" class="sk-small">완전고용을 유지할 수 있는</text>
+  <text x="691" y="226" text-anchor="middle" class="sk-small sk-t-teal">장기 성장의 물리적 천장!</text>
+  <rect x="24" y="270" width="792" height="58" rx="12" class="sk-fill-alt sk-border" stroke-width="1.6"/>
+  <text x="420" y="294" text-anchor="middle" class="sk-label">황금시대 (Golden Age):  G_A = G_W = G_N  —  하지만 자동 조절 장치가 없다!</text>
+  <text x="420" y="317" text-anchor="middle" class="sk-small">G_A ≠ G_W : 첫 번째 나이프 엣지 (과열/침체 폭발)   |   G_W ≠ G_N : 두 번째 나이프 엣지 (천장 충돌 또는 만성 실업)</text>
+</svg>
