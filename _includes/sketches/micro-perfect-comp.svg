@@ -1,0 +1,82 @@
+<svg class="sketch-svg" viewBox="0 0 820 416" role="img" aria-label="완전경쟁시장 단기공급곡선 조업중단점과 장기균형 수렴" xmlns="http://www.w3.org/2000/svg">
+  <title>완전경쟁시장: 단기공급곡선과 장기균형</title>
+  <defs>
+    <marker id="sk-micro5-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-micro5-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-teal"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">완전경쟁시장: 단기공급곡선(조업중단점)과 장기균형</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">단기는 min SAVC 이상 SMC가 공급곡선, 장기는 자유 진입·탈퇴로 p* = LMC = min LAC에 수렴한다</text>
+  <rect x="22" y="70" width="372" height="330" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="208" y="92" text-anchor="middle" class="sk-label">① 단기 이윤극대화 &amp; 기업의 단기공급곡선</text>
+  <line x1="68" y1="340" x2="368" y2="340" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-micro5-arr)"/>
+  <line x1="68" y1="340" x2="68" y2="108" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-micro5-arr)"/>
+  <text x="374" y="344" class="sk-math">q</text>
+  <text x="61" y="110" text-anchor="end" class="sk-small">p</text>
+  <rect x="68" y="154" width="206" height="58" class="sk-fill-teal-soft" opacity="0.55"/>
+  <text x="128" y="177" text-anchor="middle" class="sk-small sk-t-teal">(+) 이윤</text>
+  <path d="M 120 212 Q 212 304 304 212" fill="none" class="sk-muted" stroke-width="2"/>
+  <text x="310" y="216" class="sk-small sk-t-muted">SAVC</text>
+  <path d="M 148 144 Q 246 276 344 144" fill="none" class="sk-blue" stroke-width="2.1"/>
+  <text x="346" y="140" class="sk-small sk-t-blue">SAC</text>
+  <path d="M 116 254 Q 168 316 212 258" fill="none" class="sk-coral" stroke-width="1.7" stroke-dasharray="4,3"/>
+  <path d="M 212 258 Q 230 234 246 210 Q 272 164 294 116" fill="none" class="sk-coral" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="68" y1="258" x2="68" y2="340" class="sk-coral" stroke-width="4"/>
+  <text x="300" y="122" class="sk-label sk-t-coral">SMC (공급)</text>
+  <line x1="68" y1="154" x2="342" y2="154" class="sk-teal" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="68" y1="210" x2="342" y2="210" class="sk-blue" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="68" y1="234" x2="342" y2="234" class="sk-amber" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="68" y1="258" x2="212" y2="258" class="sk-coral" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <line x1="274" y1="154" x2="274" y2="340" class="sk-muted" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="61" y="158" text-anchor="end" class="sk-math sk-t-teal">p'</text>
+  <text x="61" y="214" text-anchor="end" class="sk-math sk-t-blue">p''</text>
+  <text x="61" y="238" text-anchor="end" class="sk-math sk-t-amber">p'''</text>
+  <circle cx="274" cy="154" r="4.5" class="sk-fill-teal"/>
+  <circle cx="246" cy="210" r="4.5" class="sk-fill-blue"/>
+  <circle cx="212" cy="258" r="5.5" class="sk-fill-paper sk-coral" stroke-width="2.5"/>
+  <rect x="220" y="256" width="154" height="44" rx="8" class="sk-fill-paper"/>
+  <rect x="220" y="256" width="154" height="44" rx="8" class="sk-fill-coral-soft sk-coral" stroke-width="1.1"/>
+  <text x="297" y="274" text-anchor="middle" class="sk-small sk-t-coral">조업중단점 (min SAVC)</text>
+  <text x="297" y="292" text-anchor="middle" class="sk-small">p &lt; min SAVC → q = 0</text>
+  <text x="208" y="366" text-anchor="middle" class="sk-small sk-t-amber">p''': 손실이지만 R &gt; VC → 계속 생산!</text>
+  <text x="208" y="386" text-anchor="middle" class="sk-small sk-t-muted">1계조건 p = SMC · 2계조건 dSMC/dq &gt; 0</text>
+  <rect x="408" y="70" width="390" height="330" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="603" y="92" text-anchor="middle" class="sk-label">② 자유 진입·탈퇴와 완전경쟁 장기균형</text>
+  <text x="506" y="114" text-anchor="middle" class="sk-small sk-t-muted">개별기업</text>
+  <line x1="436" y1="334" x2="584" y2="334" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-micro5-arr)"/>
+  <line x1="436" y1="334" x2="436" y2="122" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-micro5-arr)"/>
+  <text x="588" y="338" class="sk-math">q</text>
+  <path d="M 454 176 Q 510 316 566 176" fill="none" class="sk-blue" stroke-width="2.2"/>
+  <text x="566" y="170" text-anchor="middle" class="sk-small sk-t-blue">LAC</text>
+  <path d="M 452 278 Q 486 306 510 246 Q 532 192 554 128" fill="none" class="sk-coral" stroke-width="2.3"/>
+  <text x="556" y="128" class="sk-small sk-t-coral">LMC</text>
+  <rect x="436" y="186" width="98" height="36" class="sk-fill-amber-soft" opacity="0.55"/>
+  <text x="478" y="209" text-anchor="middle" class="sk-small sk-t-amber">(+)이윤</text>
+  <line x1="436" y1="186" x2="678" y2="186" class="sk-amber" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="429" y="190" text-anchor="end" class="sk-math sk-t-amber">p⁺</text>
+  <line x1="436" y1="246" x2="716" y2="246" class="sk-teal" stroke-width="1.9"/>
+  <text x="429" y="250" text-anchor="end" class="sk-math sk-t-teal">p*</text>
+  <line x1="510" y1="246" x2="510" y2="334" class="sk-teal" stroke-width="1.3" stroke-dasharray="3,3"/>
+  <text x="510" y="350" text-anchor="middle" class="sk-math sk-t-teal">q*</text>
+  <circle cx="510" cy="246" r="5" class="sk-fill-teal"/>
+  <text x="706" y="114" text-anchor="middle" class="sk-small sk-t-muted">시장 전체</text>
+  <line x1="628" y1="334" x2="782" y2="334" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-micro5-arr)"/>
+  <line x1="628" y1="334" x2="628" y2="122" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-micro5-arr)"/>
+  <text x="786" y="338" class="sk-math">Q</text>
+  <line x1="646" y1="136" x2="764" y2="320" class="sk-blue" stroke-width="2.2"/>
+  <text x="768" y="324" class="sk-label sk-t-blue">D</text>
+  <line x1="636" y1="244" x2="716" y2="136" class="sk-muted" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text x="720" y="138" class="sk-small sk-t-muted">S₀</text>
+  <line x1="654" y1="324" x2="766" y2="180" class="sk-teal" stroke-width="2.5"/>
+  <text x="770" y="180" class="sk-label sk-t-teal">S*</text>
+  <line x1="684" y1="214" x2="722" y2="214" class="sk-teal" stroke-width="2" marker-end="url(#sk-micro5-arr-teal)"/>
+  <text x="748" y="218" class="sk-small sk-t-teal">진입</text>
+  <circle cx="678" cy="186" r="4" class="sk-fill-amber"/>
+  <circle cx="716" cy="246" r="5" class="sk-fill-teal"/>
+  <rect x="424" y="362" width="358" height="28" rx="8" class="sk-fill-paper"/>
+  <rect x="424" y="362" width="358" height="28" rx="8" class="sk-fill-teal-soft sk-teal" stroke-width="1.2"/>
+  <text x="603" y="381" text-anchor="middle" class="sk-note sk-t-teal">장기균형: p* = LMC(q*) = min LAC(q*)  (초과이윤 = 0)</text>
+</svg>

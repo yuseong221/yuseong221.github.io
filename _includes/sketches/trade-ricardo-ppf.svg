@@ -1,0 +1,58 @@
+<svg class="sketch-svg" viewBox="0 0 820 404" role="img" aria-label="리카르도 비교우위 모형에서 포르투갈과 영국의 생산가능선과 무역 후 소비점 확장" xmlns="http://www.w3.org/2000/svg">
+  <title>리카르도 모형: 특화와 1:1 무역으로 생산가능선 밖 소비 달성</title>
+  <defs>
+    <marker id="sk-trade1-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-trade1-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-coral"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">리카르도 비교우위: 완전특화와 1:1 교역의 이득</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">포르투갈이 두 재화 모두 절대우위지만, 비교우위 특화 후 1:1 교환하면 양국 모두 PPF 밖에서 소비한다</text>
+  <rect x="22" y="70" width="380" height="278" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="212" y="92" text-anchor="middle" class="sk-label">포르투갈 (L = 17 · 포도주 8, 모직물 9)</text>
+  <line x1="74" y1="304" x2="380" y2="304" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-trade1-arr)"/>
+  <line x1="74" y1="304" x2="74" y2="108" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-trade1-arr)"/>
+  <text x="382" y="322" text-anchor="end" class="sk-small">포도주</text>
+  <text x="67" y="114" text-anchor="end" class="sk-small">모직물</text>
+  <line x1="74" y1="138" x2="329" y2="304" class="sk-blue" stroke-width="2.6"/>
+  <text x="66" y="142" text-anchor="end" class="sk-small sk-t-blue">17/9</text>
+  <text x="329" y="322" text-anchor="middle" class="sk-small sk-t-blue">17/8</text>
+  <line x1="329" y1="304" x2="146" y2="168" class="sk-coral" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="322" y1="298" x2="217" y2="220" class="sk-coral" stroke-width="2" marker-end="url(#sk-trade1-arr-coral)"/>
+  <circle cx="194" cy="216" r="5" class="sk-fill-ink"/>
+  <circle cx="209" cy="216" r="6" class="sk-fill-coral"/>
+  <circle cx="329" cy="304" r="5" class="sk-fill-teal"/>
+  <text x="184" y="236" text-anchor="end" class="sk-small">자급 (1,1)</text>
+  <rect x="216" y="182" width="154" height="34" rx="7" class="sk-fill-paper"/>
+  <rect x="216" y="182" width="154" height="34" rx="7" class="sk-fill-coral-soft sk-coral" stroke-width="1.1"/>
+  <text x="293" y="198" text-anchor="middle" class="sk-small sk-t-coral">무역 후 (9/8, 1)</text>
+  <text x="293" y="212" text-anchor="middle" class="sk-small">포도주 +1/8 이득!</text>
+  <text x="326" y="290" text-anchor="middle" class="sk-small sk-t-teal">포도주 특화</text>
+  <text x="122" y="132" class="sk-small sk-t-blue">기회비용: 8/9</text>
+  <rect x="418" y="70" width="380" height="278" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="608" y="92" text-anchor="middle" class="sk-label">영국 (L = 22 · 포도주 12, 모직물 10)</text>
+  <line x1="470" y1="304" x2="776" y2="304" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-trade1-arr)"/>
+  <line x1="470" y1="304" x2="470" y2="108" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-trade1-arr)"/>
+  <text x="778" y="322" text-anchor="end" class="sk-small">포도주</text>
+  <text x="463" y="114" text-anchor="end" class="sk-small">모직물</text>
+  <line x1="470" y1="128" x2="690" y2="304" class="sk-blue" stroke-width="2.6"/>
+  <text x="463" y="132" text-anchor="end" class="sk-small sk-t-blue">22/10</text>
+  <text x="690" y="322" text-anchor="middle" class="sk-small sk-t-blue">22/12</text>
+  <line x1="470" y1="128" x2="734" y2="304" class="sk-coral" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="477" y1="133" x2="582" y2="203" class="sk-coral" stroke-width="2" marker-end="url(#sk-trade1-arr-coral)"/>
+  <circle cx="590" cy="224" r="5" class="sk-fill-ink"/>
+  <circle cx="590" cy="208" r="6" class="sk-fill-coral"/>
+  <circle cx="470" cy="128" r="5" class="sk-fill-teal"/>
+  <text x="580" y="244" text-anchor="end" class="sk-small">자급 (1,1)</text>
+  <rect x="602" y="164" width="166" height="34" rx="7" class="sk-fill-paper"/>
+  <rect x="602" y="164" width="166" height="34" rx="7" class="sk-fill-coral-soft sk-coral" stroke-width="1.1"/>
+  <text x="685" y="180" text-anchor="middle" class="sk-small sk-t-coral">무역 후 (1, 12/10)</text>
+  <text x="685" y="194" text-anchor="middle" class="sk-small">모직물 +2/10 이득!</text>
+  <text x="536" y="128" class="sk-small sk-t-teal">모직물 특화</text>
+  <text x="720" y="264" text-anchor="middle" class="sk-small sk-t-blue">기회비용: 12/10</text>
+  <rect x="22" y="358" width="776" height="34" rx="10" class="sk-fill-paper"/>
+  <rect x="22" y="358" width="776" height="34" rx="10" class="sk-fill-teal-soft sk-teal" stroke-width="1.2"/>
+  <text x="410" y="380" text-anchor="middle" class="sk-note sk-t-teal">양국 모두 이득을 얻는 교역조건(포도주 1단위당 모직물 r):  8/9 (0.89) &lt; r &lt; 12/10 (1.20)  →  1:1 교환은 이 범위 안!</text>
+</svg>

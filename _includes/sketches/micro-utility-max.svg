@@ -1,0 +1,80 @@
+<svg class="sketch-svg" viewBox="0 0 820 420" role="img" aria-label="소비자 효용극대화 접점 조건과 3대 효용함수 비교" xmlns="http://www.w3.org/2000/svg">
+  <title>소비자 효용극대화 (MRS = p₁/p₂)와 3대 효용함수</title>
+  <defs>
+    <marker id="sk-micro1-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-micro1-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-teal"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">소비자 효용극대화 (MRS = p₁/p₂)와 3대 효용함수</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">강볼록 선호에서는 무차별곡선과 예산선의 접점 E*가 유일한 극대화점이 된다</text>
+  <rect x="24" y="70" width="406" height="334" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="227" y="92" text-anchor="middle" class="sk-label">내부 접점 해와 불균형 조정</text>
+  <line x1="68" y1="342" x2="404" y2="342" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-micro1-arr)"/>
+  <line x1="68" y1="342" x2="68" y2="104" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-micro1-arr)"/>
+  <text x="408" y="346" class="sk-math">x₁</text>
+  <text x="58" y="102" text-anchor="end" class="sk-math">x₂</text>
+  <polygon points="68,128 364,342 68,342" class="sk-fill-blue-soft" opacity="0.28"/>
+  <line x1="68" y1="128" x2="364" y2="342" class="sk-blue" stroke-width="2.5"/>
+  <text x="61" y="132" text-anchor="end" class="sk-math sk-t-blue">M/p₂</text>
+  <text x="364" y="360" text-anchor="middle" class="sk-math sk-t-blue">M/p₁</text>
+  <path d="M 102 118 Q 112 152 132 174 C 172 232 230 272 292 290 Q 332 300 374 309" fill="none" class="sk-muted" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text x="380" y="312" class="sk-small sk-t-muted">u₁</text>
+  <path d="M 118 106 C 128 176 171 203 216 235 C 261 267 321 286 378 294" fill="none" class="sk-coral" stroke-width="2.7"/>
+  <text x="383" y="295" class="sk-label sk-t-coral">u₂</text>
+  <path d="M 164 104 Q 208 186 382 246" fill="none" class="sk-muted" stroke-width="1.7" stroke-dasharray="4,4"/>
+  <text x="387" y="248" class="sk-small sk-t-muted">u₃</text>
+  <line x1="216" y1="235" x2="216" y2="342" class="sk-coral" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="68" y1="235" x2="216" y2="235" class="sk-coral" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <text x="216" y="360" text-anchor="middle" class="sk-math sk-t-coral">x₁*</text>
+  <text x="61" y="239" text-anchor="end" class="sk-math sk-t-coral">x₂*</text>
+  <line x1="146" y1="184" x2="188" y2="214" class="sk-teal" stroke-width="2" marker-end="url(#sk-micro1-arr-teal)"/>
+  <line x1="278" y1="280" x2="242" y2="254" class="sk-teal" stroke-width="2" marker-end="url(#sk-micro1-arr-teal)"/>
+  <circle cx="132" cy="174" r="5" class="sk-fill-paper sk-ink" stroke-width="2"/>
+  <circle cx="292" cy="290" r="5" class="sk-fill-paper sk-ink" stroke-width="2"/>
+  <circle cx="216" cy="235" r="6" class="sk-fill-coral sk-ink" stroke-width="1.5"/>
+  <rect x="139" y="138" width="128" height="24" rx="5" class="sk-fill-paper"/>
+  <text x="144" y="155" class="sk-small sk-t-teal">A: MRS &gt; p₁/p₂ (x₁↑)</text>
+  <rect x="226" y="205" width="150" height="25" rx="6" class="sk-fill-paper"/>
+  <rect x="226" y="205" width="150" height="25" rx="6" class="sk-fill-coral-soft sk-coral" stroke-width="1.2"/>
+  <text x="301" y="222" text-anchor="middle" class="sk-note sk-t-coral">E*: MRS = p₁/p₂</text>
+  <rect x="234" y="308" width="144" height="24" rx="5" class="sk-fill-paper"/>
+  <text x="240" y="325" class="sk-small sk-t-teal">B: MRS &lt; p₁/p₂ (x₂↑)</text>
+  <text x="227" y="388" text-anchor="middle" class="sk-small sk-t-muted">예산선 기울기 = −p₁/p₂ (시장의 객관적 교환비율)</text>
+  <rect x="444" y="70" width="352" height="104" rx="12" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="458" y="92" class="sk-label sk-t-amber">① 완전대체재  u = ax₁ + bx₂</text>
+  <line x1="462" y1="160" x2="546" y2="160" class="sk-ink" stroke-width="1.4"/>
+  <line x1="462" y1="160" x2="462" y2="102" class="sk-ink" stroke-width="1.4"/>
+  <line x1="462" y1="110" x2="518" y2="160" class="sk-blue" stroke-width="2"/>
+  <line x1="462" y1="110" x2="542" y2="152" class="sk-amber" stroke-width="1.9"/>
+  <line x1="462" y1="128" x2="522" y2="160" class="sk-amber" stroke-width="1.4" stroke-dasharray="3,2"/>
+  <circle cx="462" cy="110" r="4.5" class="sk-fill-coral"/>
+  <text x="470" y="109" class="sk-small sk-t-coral">E</text>
+  <text x="560" y="114" class="sk-note">MRS = a/b (어디서나 불변)</text>
+  <text x="560" y="136" class="sk-small">• a/b &lt; p₁/p₂ → x₁* = 0 (모서리해)</text>
+  <text x="560" y="156" class="sk-small">• a/b &gt; p₁/p₂ → x₁* = M/p₁</text>
+  <rect x="444" y="185" width="352" height="104" rx="12" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="458" y="207" class="sk-label sk-t-teal">② 완전보완재  u = min{ax₁, bx₂}</text>
+  <line x1="462" y1="275" x2="546" y2="275" class="sk-ink" stroke-width="1.4"/>
+  <line x1="462" y1="275" x2="462" y2="217" class="sk-ink" stroke-width="1.4"/>
+  <line x1="462" y1="275" x2="536" y2="220" class="sk-muted" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <polyline points="496,218 496,250 544,250" fill="none" class="sk-teal" stroke-width="2"/>
+  <polyline points="514,218 514,236 544,236" fill="none" class="sk-teal" stroke-width="1.3" opacity="0.6"/>
+  <line x1="462" y1="226" x2="536" y2="275" class="sk-blue" stroke-width="2"/>
+  <circle cx="496" cy="250" r="4.5" class="sk-fill-coral"/>
+  <text x="560" y="229" class="sk-note">예산선과 ax₁ = bx₂의 교점</text>
+  <text x="560" y="251" class="sk-small">• x₁* = bM / (bp₁ + ap₂)</text>
+  <text x="560" y="271" class="sk-small">• 소득·가격소비곡선 모두 ax₁ = bx₂</text>
+  <rect x="444" y="300" width="352" height="104" rx="12" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="458" y="322" class="sk-label sk-t-purple">③ Cobb-Douglas  u = x₁ᵅx₂ᵝ</text>
+  <line x1="462" y1="390" x2="546" y2="390" class="sk-ink" stroke-width="1.4"/>
+  <line x1="462" y1="390" x2="462" y2="332" class="sk-ink" stroke-width="1.4"/>
+  <line x1="462" y1="340" x2="538" y2="390" class="sk-blue" stroke-width="2"/>
+  <path d="M 476 332 Q 486 368 542 380" fill="none" class="sk-purple" stroke-width="2"/>
+  <circle cx="498" cy="364" r="4.5" class="sk-fill-coral"/>
+  <text x="560" y="344" class="sk-note">MRS = (α/β)·(x₂/x₁) (체감)</text>
+  <text x="560" y="366" class="sk-small">• x₁* = [α/(α+β)]·(M/p₁)</text>
+  <text x="560" y="386" class="sk-small">• 지출비중 일정 · 타재화 가격 독립</text>
+</svg>

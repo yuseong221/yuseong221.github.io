@@ -1,0 +1,44 @@
+<svg class="sketch-svg" viewBox="0 0 820 330" role="img" aria-label="신용장 선적기한, 제시기한 21일, 만료일 6월 26일과 은행 5영업일 심사기간 타임라인" xmlns="http://www.w3.org/2000/svg">
+  <title>신용장 기한 계산: 선적일 · 만료일 · 21일 규칙 · 5영업일 심사</title>
+  <defs>
+    <marker id="sk-tpi1-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-tpi1-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-teal"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">신용장 기한 타임라인 (UCP 600 제14조 b · c항)</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">제시 마감은 '선적일+21일(6/29)'과 '신용장 만료일(6/26)' 중 빠른 날이며, 5영업일은 은행 심사기간이다</text>
+  <rect x="22" y="72" width="776" height="242" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <line x1="60" y1="184" x2="764" y2="184" class="sk-ink" stroke-width="2.4" marker-end="url(#sk-tpi1-arr)"/>
+  <rect x="100" y="176" width="388" height="16" rx="4" class="sk-fill-teal-soft" opacity="0.65"/>
+  <rect x="488" y="176" width="176" height="16" rx="4" class="sk-fill-purple-soft" opacity="0.72"/>
+  <line x1="100" y1="164" x2="100" y2="204" class="sk-blue" stroke-width="2.4"/>
+  <line x1="176" y1="168" x2="176" y2="200" class="sk-muted" stroke-width="2"/>
+  <line x1="488" y1="158" x2="488" y2="210" class="sk-coral" stroke-width="3"/>
+  <line x1="564" y1="168" x2="564" y2="200" class="sk-muted" stroke-width="2" stroke-dasharray="3,2"/>
+  <line x1="664" y1="166" x2="664" y2="202" class="sk-purple" stroke-width="2.4"/>
+  <circle cx="100" cy="184" r="6" class="sk-fill-blue"/>
+  <circle cx="176" cy="184" r="5" class="sk-fill-muted"/>
+  <circle cx="488" cy="184" r="7" class="sk-fill-coral"/>
+  <circle cx="564" cy="184" r="5" class="sk-fill-paper sk-muted" stroke-width="2"/>
+  <circle cx="664" cy="184" r="6" class="sk-fill-purple"/>
+  <text x="100" y="148" text-anchor="middle" class="sk-label sk-t-blue">6/8 실제 선적</text>
+  <text x="100" y="128" text-anchor="middle" class="sk-small sk-t-teal">(최종선적일 준수)</text>
+  <text x="176" y="226" text-anchor="middle" class="sk-small">6/10 최종선적일</text>
+  <rect x="378" y="88" width="220" height="48" rx="9" class="sk-fill-paper"/>
+  <rect x="378" y="88" width="220" height="48" rx="9" class="sk-fill-coral-soft sk-coral" stroke-width="1.5"/>
+  <text x="488" y="108" text-anchor="middle" class="sk-label sk-t-coral">6/26 만료일 = 제시 마감!</text>
+  <text x="488" y="127" text-anchor="middle" class="sk-small">6/29보다 빠르므로 이날까지 제시</text>
+  <line x1="488" y1="136" x2="488" y2="156" class="sk-coral" stroke-width="1.8"/>
+  <text x="564" y="226" text-anchor="middle" class="sk-small sk-t-muted">6/29 (선적+21일)</text>
+  <text x="564" y="244" text-anchor="middle" class="sk-small sk-t-muted">만료일 초과 → 불가</text>
+  <rect x="610" y="106" width="166" height="44" rx="8" class="sk-fill-paper"/>
+  <rect x="610" y="106" width="166" height="44" rx="8" class="sk-fill-purple-soft sk-purple" stroke-width="1.3"/>
+  <text x="693" y="125" text-anchor="middle" class="sk-note sk-t-purple">은행 심사기간</text>
+  <text x="693" y="143" text-anchor="middle" class="sk-small">제시 다음날 +5 영업일</text>
+  <line x1="104" y1="264" x2="482" y2="264" class="sk-teal" stroke-width="2.2" marker-end="url(#sk-tpi1-arr-teal)"/>
+  <text x="294" y="284" text-anchor="middle" class="sk-note sk-t-teal">수출자(수익자)의 실제 서류 제시 가능 구간 (6/8 ~ 6/26)</text>
+  <text x="640" y="284" text-anchor="middle" class="sk-small sk-t-purple">만료일이 지나도 은행 5영업일은 단축 안 됨</text>
+</svg>

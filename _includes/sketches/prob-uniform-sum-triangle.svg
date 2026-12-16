@@ -1,0 +1,64 @@
+<svg class="sketch-svg" viewBox="0 0 820 388" role="img" aria-label="두 균등분포 합 Z=X+Y의 단위 정사각형 단면과 삼각분포 밀도함수" xmlns="http://www.w3.org/2000/svg">
+  <title>두 균등분포 합 Z = X + Y가 삼각분포가 되는 이유</title>
+  <defs>
+    <marker id="sk-prob2-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-prob2-arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-blue"/>
+    </marker>
+    <marker id="sk-prob2-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-coral"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">두 독립 Uniform(0,1)의 합 Z = X + Y: 합성곱과 삼각분포</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">적분변수가 dx이므로 정사각형 안 대각선 x + y = z의 '가로 투영 길이'가 곧 밀도 f_Z(z)다</text>
+  <rect x="22" y="70" width="376" height="302" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="210" y="92" text-anchor="middle" class="sk-label">(X, Y) 단위 정사각형 [0,1] × [0,1]</text>
+  <line x1="88" y1="306" x2="342" y2="306" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-prob2-arr)"/>
+  <line x1="88" y1="306" x2="88" y2="104" class="sk-ink" stroke-width="1.8" marker-end="url(#sk-prob2-arr)"/>
+  <text x="348" y="310" class="sk-math">x</text>
+  <text x="80" y="108" text-anchor="end" class="sk-math">y</text>
+  <rect x="88" y="126" width="180" height="180" class="sk-fill-paper sk-ink" stroke-width="1.8"/>
+  <polygon points="196,126 268,126 268,198" class="sk-fill-coral-soft" opacity="0.78"/>
+  <line x1="88" y1="198" x2="196" y2="306" class="sk-blue" stroke-width="2.6"/>
+  <text x="116" y="258" class="sk-small sk-t-blue">x+y = 0.6</text>
+  <line x1="196" y1="126" x2="268" y2="198" class="sk-coral" stroke-width="2.6"/>
+  <text x="276" y="168" class="sk-small sk-t-coral">x+y = 1.6</text>
+  <text x="276" y="186" class="sk-small sk-t-coral">(모서리 0.08)</text>
+  <line x1="196" y1="126" x2="196" y2="306" class="sk-muted" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <text x="88" y="323" text-anchor="middle" class="sk-math">0</text>
+  <text x="196" y="323" text-anchor="middle" class="sk-math">0.6</text>
+  <text x="268" y="323" text-anchor="middle" class="sk-math">1</text>
+  <text x="80" y="130" text-anchor="end" class="sk-math">1</text>
+  <text x="80" y="202" text-anchor="end" class="sk-math">0.6</text>
+  <line x1="92" y1="340" x2="192" y2="340" class="sk-blue" stroke-width="2.4" marker-start="url(#sk-prob2-arr-blue)" marker-end="url(#sk-prob2-arr-blue)"/>
+  <text x="142" y="358" text-anchor="middle" class="sk-small sk-t-blue">길이 0.6 (0~0.6)</text>
+  <line x1="200" y1="340" x2="264" y2="340" class="sk-coral" stroke-width="2.4" marker-start="url(#sk-prob2-arr-coral)" marker-end="url(#sk-prob2-arr-coral)"/>
+  <text x="234" y="358" text-anchor="middle" class="sk-small sk-t-coral">길이 0.4 (0.6~1)</text>
+  <rect x="412" y="70" width="386" height="302" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="605" y="92" text-anchor="middle" class="sk-label">합 Z = X + Y의 확률밀도 f_Z(z)</text>
+  <line x1="454" y1="306" x2="774" y2="306" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-prob2-arr)"/>
+  <line x1="454" y1="306" x2="454" y2="112" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-prob2-arr)"/>
+  <text x="778" y="310" class="sk-math">z</text>
+  <text x="448" y="114" text-anchor="end" class="sk-small">f_Z(z)</text>
+  <polygon points="678,242 678,306 734,306" class="sk-fill-coral-soft" opacity="0.82"/>
+  <polyline points="454,306 594,146 734,306" fill="none" class="sk-teal" stroke-width="3"/>
+  <line x1="594" y1="146" x2="594" y2="306" class="sk-muted" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="454" y1="146" x2="594" y2="146" class="sk-muted" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="538" y1="210" x2="538" y2="306" class="sk-blue" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="678" y1="242" x2="678" y2="306" class="sk-coral" stroke-width="2"/>
+  <circle cx="538" cy="210" r="4.5" class="sk-fill-blue"/>
+  <circle cx="594" cy="146" r="4.5" class="sk-fill-teal"/>
+  <circle cx="678" cy="242" r="4.5" class="sk-fill-coral"/>
+  <text x="446" y="150" text-anchor="end" class="sk-math">1</text>
+  <text x="454" y="324" text-anchor="middle" class="sk-math">0</text>
+  <text x="538" y="324" text-anchor="middle" class="sk-math sk-t-blue">0.6</text>
+  <text x="594" y="324" text-anchor="middle" class="sk-math">1</text>
+  <text x="678" y="324" text-anchor="middle" class="sk-math sk-t-coral">1.6</text>
+  <text x="734" y="324" text-anchor="middle" class="sk-math">2</text>
+  <text x="524" y="196" text-anchor="end" class="sk-small sk-t-blue">f(0.6)=0.6</text>
+  <text x="690" y="218" class="sk-small sk-t-coral">P(Z&gt;1.6)</text>
+  <text x="690" y="236" class="sk-note sk-t-coral">= 0.08</text>
+  <text x="605" y="356" text-anchor="middle" class="sk-small sk-t-muted">0&lt;z≤1에서 f(z)=z, 1&lt;z&lt;2에서 f(z)=2−z (삼각형 넓이 합 = 1)</text>
+</svg>

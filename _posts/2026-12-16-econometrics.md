@@ -14,6 +14,7 @@ description: "1–6장의 학급 규모와 시험점수 예제를 중심으로 �
   <a href="{% post_url 2026-12-16-spring-2026 %}">모아보기</a>
   <span class="current-ep">계량경제학</span>
   <a href="{% post_url 2026-12-16-trade-payments-insurance %}">무역 결제와 보험</a>
+  <a href="{% post_url 2026-12-16-microeconomics %}">미시경제학</a>
 </nav>
 
 <div class="tldr-card">
@@ -64,6 +65,11 @@ $$
 $$
 
 첫 줄의 차이를 처리받은 집단의 평균효과와 원래부터 있던 차이로 나눈 것이다. 무작위로 배정해 $$(Y^1,Y^0)\perp D$$가 성립하고 두 집단이 모두 생길 수 있다면 뒤의 차이가 모집단에서 0이 되고 앞 항은 $$\tau$$와 같아진다. 한 번 뽑은 작은 표본에서 두 집단의 출발점이 정확히 같아진다는 뜻은 아니다.
+
+<div class="hand-note warn">
+  <div class="hand-note-title">단순 평균 차이 = 인과효과 + 선택편의</div>
+  <p>위 표에서 교사 추가 배정의 진짜 효과는 모든 학군에서 $+4$점인데도 단순 평균 차이는 $-16$점이 나온다. 원래 성적이 낮던 학군(A, B)에 교사를 집중 배정했기 때문에 <strong>선택편의($-20$점)</strong>가 인과효과($+4$점)를 덮어 버린 것이다.</p>
+</div>
 
 ### 1.3 자료의 단위
 
@@ -142,7 +148,12 @@ $$
 
 두 마지막 열을 각각 합하면 0이다. 두 미분식을 그대로 검산한 것이다.
 
-_세로로 그은 거리의 제곱합이 4에서 0.8로 줄어든다. 가장 가까운 선을 고를 때 세로 방향으로 재는 것은 Y의 예측오차를 최소화하기 때문이다._
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/econm-ols-residuals.svg %}
+<figcaption>세로로 그은 거리의 제곱합이 4에서 0.8로 줄어든다. 가장 가까운 선을 고를 때 세로 방향으로 재는 것은 Y의 예측오차를 최소화하기 때문이다.</figcaption>
+</figure>
+{:/nomarkdown}
 
 강의의 기호로 설명제곱합은 ESS, 잔차제곱합은 SSR이다. 절편을 넣은 OLS에서 $$Y_i-\bar Y=(\hat Y_i-\bar Y)+\hat U_i$$를 제곱해 더한다. 첫 괄호는 상수와 X의 선형결합이므로 마지막 두 열의 합이 0인 덕분에 교차항이 사라진다.
 
@@ -208,6 +219,11 @@ $$
 $$
 
 오른쪽 마지막 항이 누락변수편의다. 점수와의 조건부 관계가 음수이고 STR이 큰 학군일수록 PctEL이 높은 상황이라면 ‘음수 × 양수’여서 단순회귀의 기울기가 더 음수가 된다. 무턱대고 변수를 늘리기 전에 **점수와의 관계**와 **STR과의 관계**를 따로 확인한다.
+
+<div class="hand-note formula">
+  <div class="hand-note-title">누락변수편의 부호 빠르게 판별하기</div>
+  <p>편의의 부호는 <strong>$(\text{빠진 변수가 } Y\text{에 주는 효과 } \beta_2) \times (\text{빠진 변수와 } X_1\text{의 상관})$</strong>으로 결정된다. 둘 중 하나라도 $0$이면 편의가 사라지지만, 학군 예제에서는 $\beta_2 &lt; 0$이고 $\operatorname{Cov}(STR, PctEL) &gt; 0$이므로 음의 편의가 얹혀 단순회귀 기울기($-2.28$)가 실제보다 과장된다.</p>
+</div>
 
 ### 4.2–4.3 같은 PctEL끼리 비교한다는 뜻
 
@@ -306,7 +322,12 @@ x가 10이면 약 2.962점, 30이면 약 1.270점이다. 그 점에서의 순간
 
 삼차항까지 넣은 강의 식은 $$600.1+5.02Inc-0.096Inc^2+0.00069Inc^3$$이다. 이차식으로 충분한지 묻는다면 삼차항 하나만 검정하고, 직선으로 충분한지 묻는다면 이차항과 삼차항을 함께 검정한다.
 
-_강의 추정식으로 그린 예측선이다. 왼쪽에서는 가로축의 단위가 천 달러이고 오른쪽에서는 교사 한 명당 학생 수다._
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/econm-nonlinear-interaction.svg %}
+<figcaption>강의 추정식으로 그린 예측선이다. 왼쪽에서는 가로축의 단위가 천 달러이고 오른쪽에서는 교사 한 명당 학생 수다.</figcaption>
+</figure>
+{:/nomarkdown}
 
 ### 로그가 붙은 위치부터 확인하기
 
@@ -356,6 +377,11 @@ $$
 $$
 
 분자에는 관련 없는 잡음이 남지 않지만 분모에는 그 분산이 더해진다. 두 분산이 각각 4와 1이면 기울기는 원래의 0.8배가 된다. 오류가 성적에 따라 달라지는 경우나 여러 설명변수가 있는 경우까지 무조건 0 쪽으로 간다고 말할 수 없다.
+
+<div class="hand-note tip">
+  <div class="hand-note-title">고전적 측정오차 = 감쇠편의(Attenuation Bias)</div>
+  <p>설명변수 $X$에 무작위 잡음 $w$가 끼면 분모에 $\operatorname{Var}(w)$가 더해져 신호 대비 잡음 비율 $\frac{\operatorname{Var}(X)}{\operatorname{Var}(X)+\operatorname{Var}(w)} &lt; 1$만큼 기울기가 $0$ 쪽으로 쪼그라든다. 반대로 종속변수 $Y$의 무작위 측정오차는 오차항 $U$에 흡수되어 불편성은 유지되고 표준오차만 커진다.</p>
+</div>
 
 ### 6.3–6.4 예측과 외부타당성
 

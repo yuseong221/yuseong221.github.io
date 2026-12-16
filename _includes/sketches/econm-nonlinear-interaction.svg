@@ -1,0 +1,62 @@
+<svg class="sketch-svg" viewBox="0 0 820 396" role="img" aria-label="이차회귀 곡선과 상호작용항 두 직선 비교 그래프" xmlns="http://www.w3.org/2000/svg">
+  <title>비선형 모형: 이차회귀와 상호작용항 두 직선</title>
+  <defs>
+    <marker id="sk-econm2-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-econm2-arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-amber"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">비선형 회귀: 이차곡선(소득)과 상호작용항(HiEL × STR)</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">출발점(소득 수준)이나 집단(HiEL)에 따라 설명변수 한 단위의 예측 변화량이 달라진다</text>
+  <rect x="22" y="70" width="384" height="310" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="214" y="92" text-anchor="middle" class="sk-label">이차회귀: 607.3 + 3.85 Inc − 0.0423 Inc²</text>
+  <line x1="68" y1="330" x2="386" y2="330" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-econm2-arr)"/>
+  <line x1="68" y1="330" x2="68" y2="108" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-econm2-arr)"/>
+  <text x="386" y="348" text-anchor="end" class="sk-small">Inc (천 달러)</text>
+  <text x="61" y="114" text-anchor="end" class="sk-small">점수</text>
+  <path d="M 76 312 Q 196 146 319 139 Q 350 137 376 148" fill="none" class="sk-blue" stroke-width="3"/>
+  <line x1="319" y1="139" x2="319" y2="330" class="sk-coral" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <circle cx="106" cy="272" r="5" class="sk-fill-teal"/>
+  <circle cx="226" cy="164" r="5" class="sk-fill-purple"/>
+  <circle cx="319" cy="139" r="5.5" class="sk-fill-coral"/>
+  <text x="106" y="348" text-anchor="middle" class="sk-math">10</text>
+  <text x="226" y="348" text-anchor="middle" class="sk-math">30</text>
+  <text x="319" y="348" text-anchor="middle" class="sk-math sk-t-coral">45.5</text>
+  <text x="61" y="276" text-anchor="end" class="sk-small">642</text>
+  <text x="61" y="168" text-anchor="end" class="sk-small">685</text>
+  <text x="61" y="142" text-anchor="end" class="sk-small">695</text>
+  <rect x="116" y="264" width="138" height="24" rx="5" class="sk-fill-paper"/>
+  <text x="122" y="281" class="sk-small sk-t-teal">Inc=10→11: +2.96점</text>
+  <rect x="164" y="182" width="136" height="24" rx="5" class="sk-fill-paper"/>
+  <text x="170" y="199" class="sk-small sk-t-purple">Inc=30→31: +1.27점</text>
+  <rect x="256" y="106" width="138" height="24" rx="6" class="sk-fill-paper"/>
+  <rect x="256" y="106" width="138" height="24" rx="6" class="sk-fill-coral-soft sk-coral" stroke-width="1.1"/>
+  <text x="325" y="123" text-anchor="middle" class="sk-small sk-t-coral">꼭짓점 ≈ 45.51</text>
+  <text x="214" y="369" text-anchor="middle" class="sk-small sk-t-muted">기울기가 점점 완만해져 출발점에 따라 효과가 다름</text>
+  <rect x="418" y="70" width="380" height="310" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="608" y="92" text-anchor="middle" class="sk-label">상호작용항: HiEL=0 vs HiEL=1</text>
+  <line x1="464" y1="330" x2="778" y2="330" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-econm2-arr)"/>
+  <line x1="464" y1="330" x2="464" y2="108" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-econm2-arr)"/>
+  <text x="778" y="348" text-anchor="end" class="sk-small">STR (학생/교사)</text>
+  <text x="458" y="114" text-anchor="end" class="sk-small">점수</text>
+  <line x1="482" y1="160" x2="762" y2="199" class="sk-blue" stroke-width="2.8"/>
+  <text x="760" y="189" text-anchor="end" class="sk-small sk-t-blue">HiEL=0 (기울기 −0.97)</text>
+  <line x1="482" y1="202" x2="762" y2="293" class="sk-coral" stroke-width="2.8"/>
+  <text x="760" y="310" text-anchor="end" class="sk-small sk-t-coral">HiEL=1 (기울기 −2.25)</text>
+  <line x1="622" y1="180" x2="622" y2="330" class="sk-muted" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="622" y1="184" x2="622" y2="244" class="sk-amber" stroke-width="2.4" marker-start="url(#sk-econm2-arr-amber)" marker-end="url(#sk-econm2-arr-amber)"/>
+  <circle cx="622" cy="180" r="5" class="sk-fill-blue"/>
+  <circle cx="622" cy="248" r="5" class="sk-fill-coral"/>
+  <text x="482" y="348" text-anchor="middle" class="sk-math">14</text>
+  <text x="622" y="348" text-anchor="middle" class="sk-math">20</text>
+  <text x="762" y="348" text-anchor="middle" class="sk-math">26</text>
+  <text x="615" y="172" text-anchor="end" class="sk-small sk-t-blue">662.8</text>
+  <text x="615" y="264" text-anchor="end" class="sk-small sk-t-coral">642.8</text>
+  <rect x="632" y="203" width="136" height="36" rx="7" class="sk-fill-paper"/>
+  <rect x="632" y="203" width="136" height="36" rx="7" class="sk-fill-amber-soft sk-amber" stroke-width="1.1"/>
+  <text x="700" y="219" text-anchor="middle" class="sk-small sk-t-amber">STR=20 격차</text>
+  <text x="700" y="234" text-anchor="middle" class="sk-math sk-t-amber">−20.0점</text>
+  <text x="608" y="369" text-anchor="middle" class="sk-small sk-t-muted">STR 2 감소 시: HiEL=0은 +1.94점, HiEL=1은 +4.50점</text>
+</svg>

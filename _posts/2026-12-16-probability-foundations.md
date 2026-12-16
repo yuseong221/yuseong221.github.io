@@ -58,6 +58,11 @@ $$
 
 일곱 자리에서 칸막이 둘을 고르는 $$\binom72=21$$가지가 나온다. 세 지수가 모두 양수이면 각 칸에 하나씩 먼저 주고 별 두 개만 나눠 $$\binom42=6$$가지다. 한 항의 계수 30, 서로 다른 항 21개, 계수의 총합 $$3^5=243$$은 이렇게 서로 다른 대상을 센다.
 
+<div class="hand-note tip">
+  <div class="hand-note-title">별과 칸막이(중복조합) 헷갈리지 않는 법</div>
+  <p>$x_1 + \dots + x_r = n$에서 <strong>음이 아닌 정수해($\ge 0$)</strong>는 별 $n$개와 칸막이 $r-1$개를 한 줄로 세워 $\binom{n+r-1}{r-1}$이고, <strong>양의 정수해($\ge 1$)</strong>는 각 변수에 별을 1개씩 미리 배정해 남은 $n-r$개만 나누므로 $\binom{n-1}{r-1}$이다.</p>
+</div>
+
 ## 2장. Axioms of Probability
 
 ### 표본공간과 사건을 먼저 쓰기
@@ -195,7 +200,12 @@ P(X=20)\simeq
 -\Phi\left(\frac{19.5-20}{\sqrt{10}}\right)\simeq0.12563.
 $$
 
-_20 이상이면 왼쪽 경계가 19.5, 20 초과이면 20.5다. 같은 20이 적혀 있어도 포함할 막대가 다르다._
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/prob-continuity-corr.svg %}
+<figcaption>20 이상이면 왼쪽 경계가 19.5, 20 초과이면 20.5다. 같은 20이 적혀 있어도 포함할 막대가 다르다.</figcaption>
+</figure>
+{:/nomarkdown}
 
 ## 6장. Jointly Distributed Random Variables
 
@@ -236,7 +246,12 @@ z & 0<z\le1,\\
 \end{cases}
 $$
 
-_왼쪽에서 대각선의 가로 투영 길이를 읽는다. 0.6일 때는 0부터 0.6, 1.6일 때는 0.6부터 1이다._
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/prob-uniform-sum-triangle.svg %}
+<figcaption>왼쪽에서 대각선의 가로 투영 길이를 읽는다. 0.6일 때는 0부터 0.6, 1.6일 때는 0.6부터 1이다.</figcaption>
+</figure>
+{:/nomarkdown}
 
 합이 1.6을 넘을 확률은 오른쪽 그림에서 밑변과 높이가 각각 0.4인 삼각형의 넓이 0.08이다. 왼쪽 단위 정사각형의 오른쪽 위 모서리 넓이로도 같다. 대각선의 실제 길이를 적분하면 $$\sqrt2$$가 잘못 끼어든다. 적분변수가 $$dx$$라는 점을 확인한다.
 
@@ -261,6 +276,11 @@ $$
 
 앞은 감마밀도, 뒤는 베타밀도다. 가능한 범위도 따로 정해지므로 U와 V가 독립이다. $$\alpha=\beta=1$$이면 합을 알려 줘도 첫 번째가 차지하는 비율은 균등하다. [수리통계학 3장]({% post_url 2026-12-16-probability-to-inference %})의 대기시간 예제에서 척도 $$\tau$$는 여기의 $$1/\lambda$$에 해당한다.
 
+<div class="hand-note formula">
+  <div class="hand-note-title">야코비안 |J| = u를 왜 곱할까?</div>
+  <p>$(u, v)$ 평면의 작은 직사각형 $du\,dv$는 원래 $(x, y)$ 평면으로 옮기면 넓이가 $u$배 늘어난 조각($dx\,dy = u\,du\,dv$)에 대응한다. 확률(= 밀도 × 넓이)을 보존하려면 새 좌표의 밀도에 이 면적 확대 비율 $u$를 반드시 곱해야 하며, 덕분에 결합밀도가 깔끔하게 $u$의 함수와 $v$의 함수 곱으로 쪼개진다.</p>
+</div>
+
 ## 7장. Properties of Expectation
 
 ### 합의 평균은 지시변수부터, 분산은 공분산까지
@@ -277,6 +297,11 @@ E[X^2]&=\sum_i E[I_i]+\sum_{i\ne j}E[I_iI_j]\\
 $$
 
 그래서 분산은 $$2-1^2=1$$이다. 서로 독립이라고 가정하고 각 분산만 더하면 $$1-1/n$$이 나온다. 빠진 $$1/n$$이 공분산들의 합이다.
+
+<div class="hand-note purple">
+  <div class="hand-note-title">모자 문제 핵심: 기댓값은 독립 불필요, 분산은 공분산 필수!</div>
+  <p>지시변수 $I_i$들이 서로 강하게 얽혀 있어도 $E[\sum I_i] = \sum E[I_i]$는 언제나 성립해 평균은 인원수 $n$과 무관하게 항상 $1$이다. 반면 분산에서는 서로 다른 두 사람의 교차항 $\sum_{i \ne j} \operatorname{Cov}(I_i, I_j)$를 빠뜨리면 답이 어긋난다.</p>
+</div>
 
 ### 예제 5q · 더하는 항의 개수도 확률변수일 때
 

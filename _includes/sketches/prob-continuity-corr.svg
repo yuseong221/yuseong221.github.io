@@ -1,0 +1,50 @@
+<svg class="sketch-svg" viewBox="0 0 800 374" role="img" aria-label="이항분포 B(40, 0.5)의 정규근사와 연속성 수정 19.5, 20.5 경계" xmlns="http://www.w3.org/2000/svg">
+  <title>이항분포 정규근사와 연속성 수정 (19.5 vs 20.5)</title>
+  <defs>
+    <marker id="sk-prob1-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-prob1-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-teal"/>
+    </marker>
+    <marker id="sk-prob1-arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-purple"/>
+    </marker>
+  </defs>
+  <text x="400" y="32" text-anchor="middle" class="sk-title">정규근사의 연속성 수정: B(40, 0.5) ≈ N(20, 10)</text>
+  <text x="400" y="54" text-anchor="middle" class="sk-sub">정수 막대 k = 20은 구간 [19.5, 20.5]를 차지하므로 20 이상과 20 초과의 시작점이 반 칸 다르다</text>
+  <rect x="24" y="70" width="752" height="288" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <line x1="64" y1="258" x2="744" y2="258" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-prob1-arr)"/>
+  <rect x="122" y="191" width="60" height="67" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="182" y="162" width="60" height="96" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="242" y="136" width="60" height="122" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="302" y="117" width="60" height="141" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="362" y="109" width="60" height="149" class="sk-fill-coral-soft sk-coral" stroke-width="2.2"/>
+  <rect x="422" y="117" width="60" height="141" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="482" y="136" width="60" height="122" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="542" y="162" width="60" height="96" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <rect x="602" y="191" width="60" height="67" class="sk-fill-blue-soft sk-blue" stroke-width="1.3" opacity="0.55"/>
+  <path d="M 74 238 C 142 212 222 142 302 117 C 344 104 440 104 482 117 C 562 142 642 212 710 238" fill="none" class="sk-ink" stroke-width="2.6"/>
+  <text x="640" y="128" class="sk-note">N(20, 10) 밀도곡선</text>
+  <line x1="362" y1="90" x2="362" y2="296" class="sk-teal" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="422" y1="90" x2="422" y2="332" class="sk-purple" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="152" y="275" text-anchor="middle" class="sk-math">16</text>
+  <text x="212" y="275" text-anchor="middle" class="sk-math">17</text>
+  <text x="272" y="275" text-anchor="middle" class="sk-math">18</text>
+  <text x="332" y="275" text-anchor="middle" class="sk-math">19</text>
+  <text x="392" y="275" text-anchor="middle" class="sk-label sk-t-coral">20</text>
+  <text x="452" y="275" text-anchor="middle" class="sk-math">21</text>
+  <text x="512" y="275" text-anchor="middle" class="sk-math">22</text>
+  <text x="572" y="275" text-anchor="middle" class="sk-math">23</text>
+  <text x="632" y="275" text-anchor="middle" class="sk-math">24</text>
+  <text x="355" y="88" text-anchor="end" class="sk-math sk-t-teal">19.5</text>
+  <text x="429" y="88" class="sk-math sk-t-purple">20.5</text>
+  <rect x="116" y="84" width="194" height="44" rx="8" class="sk-fill-paper"/>
+  <rect x="116" y="84" width="194" height="44" rx="8" class="sk-fill-coral-soft sk-coral" stroke-width="1.2"/>
+  <text x="213" y="103" text-anchor="middle" class="sk-note sk-t-coral">P(X = 20) ≈ 0.1256</text>
+  <text x="213" y="121" text-anchor="middle" class="sk-small">[19.5, 20.5] 적분 넓이</text>
+  <line x1="364" y1="296" x2="720" y2="296" class="sk-teal" stroke-width="2.4" marker-end="url(#sk-prob1-arr-teal)"/>
+  <text x="542" y="290" text-anchor="middle" class="sk-small sk-t-teal">P(X ≥ 20): 20 막대 포함 → 19.5부터 적분</text>
+  <line x1="424" y1="332" x2="720" y2="332" class="sk-purple" stroke-width="2.4" marker-end="url(#sk-prob1-arr-purple)"/>
+  <text x="572" y="326" text-anchor="middle" class="sk-small sk-t-purple">P(X &gt; 20): 20 막대 제외 → 20.5부터 적분</text>
+</svg>
