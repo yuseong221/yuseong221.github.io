@@ -9,7 +9,26 @@ toc: true
 description: "하나의 충격이 얼마나 오래 남는지에서 출발해 모형 식별과 추정, 잔차 진단, 계절성과 개입, GARCH를 정리한다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · 시계열분석
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <a href="{% post_url 2026-12-16-growth-models %}">경제성장</a>
+  <a href="{% post_url 2026-12-16-probability-to-inference %}">수리통계</a>
+  <a href="{% post_url 2026-12-16-linear-algebra-for-statistics %}">통계수학2</a>
+  <a href="{% post_url 2026-12-16-r-programming-lab %}">R실습</a>
+  <span class="current-ep">시계열</span>
+  <a href="{% post_url 2026-12-16-portfolio-risk-and-pricing %}">투자론</a>
+  <a href="{% post_url 2026-12-16-gis-spatial-uncertainty %}">GIS</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 시계열분석 총정리, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>정상성 vs 단위근</strong>: 정상 AR(1)은 먼 미래 예측이 평균으로 돌아가고 오차분산이 유한하게 수렴하지만, 무작위보행은 충격이 영원히 남아 예측구간이 계속 넓어진다.</li>
+    <li><strong>계절 ARIMA (AirPassengers)</strong>: 로그 변환 + 1차·12차 차분 + 곱셈형 MA(1)×SMA(1)으로 1960년 예측 MAE를 47.83 → <strong>13.26</strong>으로 줄였다.</li>
+    <li><strong>평균 vs 변동성</strong>: ARIMA가 내일의 <em>예측 중심</em>을 다룬다면, GARCH는 제곱잔차의 군집을 이용해 내일의 <em>예측 폭($\sigma_t^2$)</em>을 다룬다.</li>
+  </ul>
+</div>
 
 마지막 관측값이 평소보다 5만큼 높았다. 다음 달에는 4 정도 높을 거라고 예측하는 모형과 계속 5만큼 높을 거라고 예측하는 모형이 있다. 한 달 뒤의 차이는 작아 보이지만 1년 뒤에는 예측의 중심도, 구간의 폭도 꽤 달라진다.
 
@@ -92,6 +111,11 @@ $$\phi=0.8$$이면 5기 뒤 중심은 약 1.64, 오차분산은 약 2.48이다. 
 _정규 혁신을 가정한 시점별 95% 예측구간이다. 두 그래프의 세로축은 같다._
 
 AR(1)의 오차분산은 $$1/(1-0.8^2)\approx2.78$$에 수렴한다. 무작위보행의 오차분산은 예측할 기간만큼 늘어난다. 정상성 판단이 긴 예측구간의 폭을 결정하는 장면이다.
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 손글씨 주의 메모 — R <code>arima()</code>의 MA 부호 규약!</div>
+  <p>교재에서 $X_t = e_t - \theta e_{t-1}$ (마이너스 부호)로 배워도, R의 <code>stats::arima()</code>는 <strong>플러스 부호</strong>($+ \text{ma1} \cdot e_{t-1}$)를 씁니다! 따라서 교재의 $\theta = +0.6$은 R 출력에서 <code>ma1 = -0.6</code>으로 보입니다.</p>
+</div>
 
 ## 5. 계절성을 넣고 마지막 1년을 예측하기
 

@@ -9,7 +9,26 @@ toc: true
 description: "두 위험자산의 접점 포트폴리오를 구하고, 베타와 알파의 의미를 옵션 복제, 금리 위험, 신용위험과 연결한다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · 투자론
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <a href="{% post_url 2026-12-16-growth-models %}">경제성장</a>
+  <a href="{% post_url 2026-12-16-probability-to-inference %}">수리통계</a>
+  <a href="{% post_url 2026-12-16-linear-algebra-for-statistics %}">통계수학2</a>
+  <a href="{% post_url 2026-12-16-r-programming-lab %}">R실습</a>
+  <a href="{% post_url 2026-12-16-time-series-models %}">시계열</a>
+  <span class="current-ep">투자론</span>
+  <a href="{% post_url 2026-12-16-gis-spatial-uncertainty %}">GIS</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 투자론 총정리, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>포트폴리오</strong>: 변동성이 2배인 자산 B라도 무상관이면 20% 섞을 때 전체 표준편차가 A 혼자(10%)보다 낮은 8.94%로 내려간다.</li>
+    <li><strong>옵션 복제</strong>: 실제 상승확률을 몰라도 주식 0.5주 + 차입으로 만기 지급액을 똑같이 복제해 무차익 가격($11.54$)과 위험중립확률($q=0.6$)을 얻는다.</li>
+    <li><strong>채권·선물·신용</strong>: 듀레이션은 금리 1차 민감도, 최적 헤지비율 $h^*=\operatorname{Cov}(\Delta S,\Delta F)/\operatorname{Var}(\Delta F)$는 분산 최소화 해다.</li>
+  </ul>
+</div>
 
 기대수익률이 6%인 자산과 10%인 자산이 있다. 6%짜리를 일부 팔고 변동성이 두 배인 10%짜리를 섞으면 포트폴리오가 더 안전해질 수도 있을까?
 
@@ -101,6 +120,18 @@ C_0=\frac{0.6(20)+0.4(0)}{1.04}.
 $$
 
 두 번째 계산의 $$q$$는 할인한 주가의 기댓값이 현재 주가와 같아지게 하는 **위험중립확률**이다. 실제 주가가 오를 확률을 60%로 추정한 적은 없다. 같은 만기와 행사가격의 풋은 풋–콜 패리티 $$C_0-P_0=S_0-K/1.04$$에서 약 7.69다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/fall26-binomial-option-tree.svg %}
+<figcaption>그림. 1기간 이항 모형에서 주식 0.5주와 차입으로 콜옵션을 복제하는 구조와 위험중립확률 q=0.6의 의미</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 왜 실제 상승 확률은 필요 없을까?</div>
+  <p>옵션 가격이 12원이라면? 옵션 1개를 팔고 주식 0.5주+차입(11.54원)으로 똑같은 현금흐름을 만들면, <strong>주가가 오르든 내리든 0.46원 공짜 이득(차익거래)</strong>이 생깁니다. 그래서 실제 상승확률이 10%든 90%든 가격은 무조건 11.54원에 고정됩니다!</p>
+</div>
 
 연속시간의 블랙–숄즈 모형에서는 기초자산의 확산과 연속적인 재조정 등 더 강한 가정을 둔다. 관측 가격을 공식에 넣고 역으로 푼 변동성이 행사가격에 따라 달라지면 하나의 상수 변동성으로 모든 옵션을 설명하기 어렵다. [변동성지수 관련 문헌]({% post_url 2026-10-11-vkospi-literature-review %})을 읽을 때도 내재변동성과 사후 실현변동성을 구별해야 한다.
 

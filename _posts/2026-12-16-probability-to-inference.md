@@ -9,7 +9,26 @@ toc: true
 description: "두 번의 대기시간을 더하거나 나눠 보면서 결합분포, 변수변환, 순서통계량, 추정과 검정을 연결한다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · 수리통계학
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <a href="{% post_url 2026-12-16-growth-models %}">경제성장</a>
+  <span class="current-ep">수리통계</span>
+  <a href="{% post_url 2026-12-16-linear-algebra-for-statistics %}">통계수학2</a>
+  <a href="{% post_url 2026-12-16-r-programming-lab %}">R실습</a>
+  <a href="{% post_url 2026-12-16-time-series-models %}">시계열</a>
+  <a href="{% post_url 2026-12-16-portfolio-risk-and-pricing %}">투자론</a>
+  <a href="{% post_url 2026-12-16-gis-spatial-uncertainty %}">GIS</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 수리통계학, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>포아송 ↔ 지수 ↔ 감마</strong>: 사건 횟수는 포아송, 첫 도착 시간은 무기억 지수분포, 두 번째 도착 시각 $S=X+Y$는 감마분포다.</li>
+    <li><strong>변수변환 &amp; 야코비안</strong>: 합 $S$와 비율 $U=X/S$로 바꾸면 결합밀도가 분리되어 둘은 독립이고, $X\mid S=10 \sim \mathrm{Uniform}(0,10)$!</li>
+    <li><strong>추론 &amp; 꼬리 방향</strong>: $2\lambda T \sim \chi^2_{2n}$로 신뢰구간을 구하며, 도착률 $\lambda$가 클수록 대기시간 $T$는 <em>짧아지므로</em> 오른쪽 대립가설이어도 왼쪽 꼬리를 읽는다.</li>
+  </ul>
+</div>
 
 택배 접수 창구에서 두 번째 손님이 올 때까지 10분이 걸렸다. 첫 손님은 언제 도착했을까? 첫 손님이 8분이나 지나서야 나타났을 가능성은 얼마나 될까?
 
@@ -86,6 +105,11 @@ $$
 $$
 
 첫 항은 **합이 같아도 생기는 차이**, 둘째 항은 **합 자체가 달라서 생기는 차이**다. 둘 중 하나를 빼면 처음의 지수분포에서 구한 분산과 맞지 않는다.
+
+<div class="hand-note formula">
+  <div class="hand-note-title">✏️ 전체분산의 법칙(Eve's Law) 한 줄 암기!</div>
+  <p>$\operatorname{Var}(X) = \underbrace{E[\operatorname{Var}(X\mid S)]}_{\text{그룹 안(내부) 변동 평균}} + \underbrace{\operatorname{Var}(E[X\mid S])}_{\text{그룹 평균들 사이 변동}}$! 반별 점수의 전체 퍼짐은 "각 반 안의 실력 차" + "반 평균끼리의 차"를 더한 것과 똑같아요.</p>
+</div>
 
 분포를 모를 때는 부등식이 쓸모 있다. 분당 0.2명이라는 예에서 비음수 대기시간의 평균이 5분이라는 사실만 알면 마르코프 부등식으로 $$P(X\ge20)\le5/20=0.25$$다. 지수분포까지 가정하면 약 0.0183이다. 상한과 모형이 주는 확률은 의미가 다르다.
 

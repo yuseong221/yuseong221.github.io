@@ -9,7 +9,26 @@ toc: true
 description: "열이 겹치는 행렬 하나로 사영, 대각화, 특이값 분해, 일반화역행렬, 행렬미분과 잔차의 자유도를 계산한다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · 통계수학2
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <a href="{% post_url 2026-12-16-growth-models %}">경제성장</a>
+  <a href="{% post_url 2026-12-16-probability-to-inference %}">수리통계</a>
+  <span class="current-ep">통계수학2</span>
+  <a href="{% post_url 2026-12-16-r-programming-lab %}">R실습</a>
+  <a href="{% post_url 2026-12-16-time-series-models %}">시계열</a>
+  <a href="{% post_url 2026-12-16-portfolio-risk-and-pricing %}">투자론</a>
+  <a href="{% post_url 2026-12-16-gis-spatial-uncertainty %}">GIS</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 통계수학2, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>계수는 무수히 많아도 적합값은 하나</strong>: 열이 겹쳐 역행렬이 없어도, $y$를 열공간 위로 내린 직교사영 $\hat y = Hy$는 유일하다.</li>
+    <li><strong>무어–펜로즈 역행렬($X^+$) &amp; SVD</strong>: 수많은 최소제곱해 직선 위에서 원점에 가장 가까운(노름 $\lVert\beta\rVert$ 최소) 해를 고른다.</li>
+    <li><strong>자유도의 기하학</strong>: 멱등행렬 $M=I-H$의 랭크(고유값 1의 개수)가 정확히 $n-\operatorname{rank}(X)$여서 잔차제곱합이 $\chi^2_{n-r}$을 따른다.</li>
+  </ul>
+</div>
 
 회귀분석에서 $$\hat\beta=(X^\top X)^{-1}X^\top y$$를 처음 보면 역행렬을 구하는 게 가장 중요한 일처럼 느껴진다. 그런데 설명변수 한 열을 복사해서 옆에 붙이기만 해도 역행렬이 사라진다. 데이터에 있던 정보가 줄어든 것도 아닌데 갑자기 예측을 못 하게 될까?
 
@@ -87,6 +106,11 @@ $$
 $$
 
 따라서 $$t=0$$일 때 길이가 가장 짧다. 이 선택으로 두 변수의 효과가 실제로 같다는 사실을 알아낸 것은 아니다. 데이터가 식별하는 것은 여전히 합뿐이다.
+
+<div class="hand-note tip">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 자유도가 왜 $n - r$ 일까?</div>
+  <p>잔차 행렬 $M = I - H$는 대칭·멱등($M^2=M$)이라 고유값이 오직 <strong>1 또는 0</strong>뿐입니다. 즉 $n$차원 오차 벡터 $\varepsilon$을 회전시켜 보면 <strong>$r$개 방향은 0으로 납작하게 눌리고, 살아남은 $n-r$개 독립 방향의 제곱합</strong>만 남아 정확히 $\chi^2_{n-r}$ 분포가 됩니다!</p>
+</div>
 
 ### 새 관측치에서도 예측이 하나일까?
 

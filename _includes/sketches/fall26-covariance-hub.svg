@@ -1,0 +1,32 @@
+<svg class="sketch-svg" viewBox="0 0 840 370" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="2026년 2학기 일곱 과목이 공분산과 의존성이라는 한 질문에서 만나는 개념 지도">
+  <title>일곱 과목이 공분산과 의존성에서 만나는 지도</title>
+  <text x="28" y="34" class="sk-title">2026년 2학기 한 장 요약: "관측 두 개를 얻으면 정보도 두 배일까?"</text>
+  <text x="28" y="56" class="sk-sub">일곱 과목이 서로 다른 이름으로 부르지만, 결국 "서로 얽혀 있음(공분산·의존성)"을 다루는 한 이야기입니다</text>
+  <line x1="420" y1="205" x2="150" y2="124" class="sk-blue" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="420" y1="205" x2="420" y2="108" class="sk-teal" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="420" y1="205" x2="690" y2="124" class="sk-purple" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="420" y1="205" x2="148" y2="292" class="sk-coral" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="420" y1="205" x2="420" y2="306" class="sk-amber" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <line x1="420" y1="205" x2="692" y2="292" class="sk-teal" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <ellipse cx="420" cy="205" rx="126" ry="52" class="sk-fill-amber-soft sk-amber" stroke-width="2.8"/>
+  <text x="420" y="198" text-anchor="middle" class="sk-label sk-t-amber">핵심 공통 질문</text>
+  <text x="420" y="220" text-anchor="middle" class="sk-note">공분산 · 의존성 · 구조</text>
+  <rect x="30" y="84" width="236" height="68" rx="12" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="148" y="110" text-anchor="middle" class="sk-label sk-t-blue">R 실습 · 대응표본 t검정</text>
+  <text x="148" y="134" text-anchor="middle" class="sk-small">Var(B-A)에서 -2Cov로 노이즈 제거!</text>
+  <rect x="302" y="72" width="236" height="66" rx="12" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="420" y="98" text-anchor="middle" class="sk-label sk-t-teal">투자론 · 분산투자 &amp; 베타</text>
+  <text x="420" y="122" text-anchor="middle" class="sk-small">두 자산 공분산↓ → 위험↓, 샤프↑</text>
+  <rect x="574" y="84" width="236" height="68" rx="12" class="sk-fill-purple-soft sk-purple" stroke-width="2"/>
+  <text x="692" y="110" text-anchor="middle" class="sk-label sk-t-purple">GIS · 회귀크리깅</text>
+  <text x="692" y="134" text-anchor="middle" class="sk-small">가까운 관측소끼리의 중복 정보(C) 반영</text>
+  <rect x="30" y="264" width="236" height="68" rx="12" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="148" y="290" text-anchor="middle" class="sk-label sk-t-coral">시계열 · ARIMA &amp; GARCH</text>
+  <text x="148" y="314" text-anchor="middle" class="sk-small">시간 축 자기공분산 γ(k) &amp; 충격 지속</text>
+  <rect x="302" y="274" width="236" height="68" rx="12" class="sk-fill-alt sk-ink" stroke-width="2"/>
+  <text x="420" y="300" text-anchor="middle" class="sk-label">수리통계 &amp; 통계수학2</text>
+  <text x="420" y="324" text-anchor="middle" class="sk-small">변수변환 Cov(X,S) · 직교사영 자유도</text>
+  <rect x="574" y="264" width="236" height="68" rx="12" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="692" y="290" text-anchor="middle" class="sk-label sk-t-teal">경제성장 · 솔로 &amp; 내생</text>
+  <text x="692" y="314" text-anchor="middle" class="sk-small">자본·수요·생산성 피드백과 균제상태</text>
+</svg>

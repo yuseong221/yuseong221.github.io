@@ -1,0 +1,36 @@
+<svg class="sketch-svg" viewBox="0 0 840 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="1기간 이항 모형 복제 포트폴리오와 위험중립확률 q=0.6으로 콜옵션 가격 계산">
+  <title>1기간 이항 옵션 복제 트리와 위험중립확률</title>
+  <defs>
+    <marker id="sk-f26o-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" class="sk-ink" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text x="28" y="34" class="sk-title">상승 확률을 몰라도 옵션 가격(11.54)을 구하는 마법: 복제 포트폴리오</text>
+  <text x="28" y="56" class="sk-sub">현재가 S₀=100, 행사가 K=100, 무위험금리 4%  —  주식 0.5주 + 차입 40/1.04 로 콜을 똑같이 베낀다!</text>
+  <rect x="24" y="76" width="440" height="242" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <rect x="44" y="164" width="128" height="64" rx="12" class="sk-fill-blue-soft sk-blue" stroke-width="2.2"/>
+  <text x="108" y="191" text-anchor="middle" class="sk-label sk-t-blue">현재 (t = 0)</text>
+  <text x="108" y="214" text-anchor="middle" class="sk-math">S₀=100, C₀=?</text>
+  <path d="M174,180 L282,126" fill="none" class="sk-ink" stroke-width="2.2" marker-end="url(#sk-f26o-arr)"/>
+  <path d="M174,212 L282,262" fill="none" class="sk-ink" stroke-width="2.2" marker-end="url(#sk-f26o-arr)"/>
+  <text x="218" y="142" text-anchor="middle" class="sk-small sk-t-teal">q = 0.6</text>
+  <text x="218" y="256" text-anchor="middle" class="sk-small sk-t-coral">1-q = 0.4</text>
+  <rect x="288" y="92" width="158" height="72" rx="12" class="sk-fill-teal-soft sk-teal" stroke-width="2"/>
+  <text x="367" y="116" text-anchor="middle" class="sk-label sk-t-teal">상승: S₁ = 120</text>
+  <text x="367" y="138" text-anchor="middle" class="sk-note">콜 지급액 = 20</text>
+  <text x="367" y="156" text-anchor="middle" class="sk-small">0.5×120 − 40 = 20 ✓</text>
+  <rect x="288" y="226" width="158" height="72" rx="12" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="367" y="250" text-anchor="middle" class="sk-label sk-t-coral">하락: S₁ = 80</text>
+  <text x="367" y="272" text-anchor="middle" class="sk-note">콜 지급액 = 0</text>
+  <text x="367" y="290" text-anchor="middle" class="sk-small">0.5×80 − 40 = 0 ✓</text>
+  <rect x="484" y="76" width="332" height="242" rx="14" class="sk-fill-amber-soft sk-amber" stroke-width="2"/>
+  <text x="504" y="106" class="sk-label sk-t-amber">무차익 가격결정 2가지 같은 길</text>
+  <rect x="502" y="122" width="296" height="78" rx="10" class="sk-fill-paper sk-border" stroke-width="1.4"/>
+  <text x="518" y="146" class="sk-label sk-t-blue">길 ① 복제 비용 그대로</text>
+  <text x="518" y="170" class="sk-math">C₀ = 0.5(100) - 40/1.04 ≈ 11.54</text>
+  <text x="518" y="190" class="sk-small">미래 현금흐름이 같으면 오늘 가격도 같다!</text>
+  <rect x="502" y="214" width="296" height="86" rx="10" class="sk-fill-paper sk-border" stroke-width="1.4"/>
+  <text x="518" y="238" class="sk-label sk-t-teal">길 ② 위험중립확률 q = 0.6</text>
+  <text x="518" y="262" class="sk-math">C₀ = [0.6(20) + 0.4(0)] / 1.04 ≈ 11.54</text>
+  <text x="518" y="286" class="sk-small sk-t-coral">주의: q=0.6은 실제 상승확률이 아니다!</text>
+</svg>

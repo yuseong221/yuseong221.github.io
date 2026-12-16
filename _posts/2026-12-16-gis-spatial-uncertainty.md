@@ -9,7 +9,26 @@ toc: true
 description: "공간자료의 세 가지 유형과 크리깅 원리를 정리하고, AWS 결측 프로젝트에서 전국 평균과 고산 지점의 검증 결과를 비교한다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · GIS
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <a href="{% post_url 2026-12-16-growth-models %}">경제성장</a>
+  <a href="{% post_url 2026-12-16-probability-to-inference %}">수리통계</a>
+  <a href="{% post_url 2026-12-16-linear-algebra-for-statistics %}">통계수학2</a>
+  <a href="{% post_url 2026-12-16-r-programming-lab %}">R실습</a>
+  <a href="{% post_url 2026-12-16-time-series-models %}">시계열</a>
+  <a href="{% post_url 2026-12-16-portfolio-risk-and-pricing %}">투자론</a>
+  <span class="current-ep">GIS</span>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 GIS 공간통계, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>반분산도(Semivariogram)</strong>: 거리 $h$가 멀어질수록 잔차 차이가 커지는 구조를 <em>너깃·문턱값·상관거리</em> 3가지로 요약한다.</li>
+    <li><strong>회귀크리깅(RK)</strong>: 고도·좌표 추세를 먼저 맞춘 뒤 잔차만 크리깅해, 고산 RMSE를 보통 크리깅(4.50°C)에서 <strong>1.25°C</strong>까지 낮췄다.</li>
+    <li><strong>결측 불확실성</strong>: 전국 평균 포함률(96.1%)은 높아도 해발 800m 이상 고산은 <strong>85.2%</strong>로 낮았고, 이웃과 먼 23곳이 전체 분산 증가의 절반을 차지했다.</li>
+  </ul>
+</div>
 
 산 정상의 관측소가 하루 쉬었다. 가장 가까운 관측소는 골짜기에 있다. 두 지점이 가깝다는 이유로 골짜기의 기온을 그대로 가져오면 얼마나 틀릴까? 같은 날 도심에서 촘촘히 모여 있는 관측소 가운데 하나가 빠졌을 때도 영향이 같을까?
 
@@ -61,6 +80,13 @@ $$
 - **상관거리**는 공간상관이 사라지거나 충분히 작아지는 거리다. 구형 모형은 유한한 거리에서 문턱에 닿고 지수 모형은 점근적으로 접근한다.
 
 같은 거리여도 산줄기를 따라갈 때와 넘을 때 패턴이 다르면 방향별 반분산을 그려 이방성을 확인한다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/fall26-semivariogram-kriging.svg %}
+<figcaption>그림. 반분산도(Semivariogram)의 너깃·문턱값·상관거리 구조(왼쪽)와 회귀크리깅 2단계 보정(오른쪽)</figcaption>
+</figure>
+{:/nomarkdown}
 
 ## 3. 크리깅 가중치는 관측소끼리의 관계도 본다
 
@@ -133,6 +159,11 @@ $$
 - 결측 빈도와 영향의 순위상관은 전체에서 −0.26이었고 같은 시도 안에서는 −0.04로 약해졌다. 경기도에는 전체 결측일의 71%가 집중됐으나 누적 분산 증가에서 차지한 몫은 39%였다.
 
 즉, 전체 자료의 음의 상관만 보고 결측이 잦은 관측소일수록 덜 중요하다고 단정하면 지역 구성의 영향을 놓친다. 이웃이 가까워도 그 관측소만의 국지적 기온 차이가 클 수 있다.
+
+<div class="hand-note warn">
+  <div class="hand-note-title">✏️ 손글씨 주의 메모 — "전체 평균 96.1%"에 속지 말기!</div>
+  <p>전국 평균만 보면 회귀크리깅의 95% 예측구간이 완벽해 보이지만, <strong>해발 800m 이상 고산 22곳만 떼어내면 포함률이 85.2%</strong>로 뚝 떨어집니다. 공간 분석에서는 항상 고도대·지역별 부분 검증이 필수예요!</p>
+</div>
 
 ## 7. 지도를 다시 만든다면 살펴볼 것
 

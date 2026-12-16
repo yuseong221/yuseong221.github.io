@@ -9,7 +9,26 @@ toc: true
 description: "확률함수와 표본평균의 분포를 확인하고, 직접 계산한 검정통계량을 R의 내장 함수와 대조한다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · R프로그래밍 및 실험
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <a href="{% post_url 2026-12-16-growth-models %}">경제성장</a>
+  <a href="{% post_url 2026-12-16-probability-to-inference %}">수리통계</a>
+  <a href="{% post_url 2026-12-16-linear-algebra-for-statistics %}">통계수학2</a>
+  <span class="current-ep">R실습</span>
+  <a href="{% post_url 2026-12-16-time-series-models %}">시계열</a>
+  <a href="{% post_url 2026-12-16-portfolio-risk-and-pricing %}">투자론</a>
+  <a href="{% post_url 2026-12-16-gis-spatial-uncertainty %}">GIS</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 R 프로그래밍 및 실험, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>d / p / q / r 4종 세트</strong>: 밀도(<code>d</code>), 누적확률(<code>p</code>), 분위수(<code>q</code>), 난수(<code>r</code>)를 분포 이름 앞에 붙여 일관되게 호출한다.</li>
+    <li><strong>모의실험과 중심극한정리</strong>: 한 번에 뽑는 표본 수 $n$이 커지면 평균의 표준오차가 $\sigma/\sqrt{n}$로 줄어들고 모양이 정규에 가까워진다(반복 횟수 $B$와 구분!).</li>
+    <li><strong>대응표본 vs 독립표본</strong>: 같은 8명 데이터라도 짝을 살리면 공분산 $-2\operatorname{Cov}(A,B)$만큼 개인차 노이즈가 빠져 p값이 0.391 → <strong>0.007</strong>로 바뀐다.</li>
+  </ul>
+</div>
 
 같은 여덟 명이 두 번 시험을 봤다. 두 번째 평균은 첫 번째보다 3점 높다. R에서 두 점수 벡터를 t검정에 넣으면 p값이 0.391 정도 나온다. 그런데 인수를 하나 추가하면 0.007까지 내려간다. 어느 쪽이 이 자료에 맞을까?
 
@@ -142,6 +161,21 @@ $$
 $$
 
 처음에 높은 점수를 받은 사람이 두 번째에도 대체로 높은 점수를 받았다. 양의 공분산을 반영하면 변화량의 표준오차가 작아진다. 어떤 검정을 쓸지는 점수를 수집한 시점에 이미 정해져 있었다. Shapiro–Wilk 검정의 p값 하나로 소표본의 정규성이 보장되는 것도 아니다.
+
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/fall26-paired-vs-welch.svg %}
+<figcaption>그림. 같은 8명의 시험 점수에서 독립 Welch 검정(p=0.391)과 대응표본 t검정(p=0.007)이 극명하게 갈리는 이유</figcaption>
+</figure>
+{:/nomarkdown}
+
+<div class="hand-note warn">
+  <div class="hand-note-title">⚠️ R 코딩 실수 TOP 2 체크!</div>
+  <ol>
+    <li><strong>이산분포 오른쪽 꼬리</strong>: 7번 이상 나올 확률은 <code>pbinom(7, ..., lower.tail=FALSE)</code>가 아니라 <strong>6</strong>을 넣어야 합니다(<code>lower.tail=FALSE</code>는 $P(X &gt; 6) = P(X \ge 7)$)!</li>
+    <li><strong>검정 선택 시점</strong>: <code>paired = TRUE</code>는 p값이 작게 나오는 쪽을 골라 넣는 옵션이 아니라, <strong>같은 사람에게서 두 번 쟀다는 자료 수집 구조</strong>가 정해 주는 것입니다!</li>
+  </ol>
+</div>
 
 ## 5. 자료가 달라졌을 때
 

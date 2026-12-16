@@ -9,7 +9,26 @@ toc: true
 description: "해로드와 솔로의 자본축적식을 비교하고, 성장회계와 학습효과, 기술혁신, 소득분배가 성장률에 들어오는 경로를 살펴본다."
 ---
 
-[2026년 2학기 공부 노트 모아보기]({% post_url 2026-12-16-fall-2026 %}) · 경제성장
+<nav class="series-nav" aria-label="2026년 2학기 노트">
+  <strong>2026-2학기</strong>
+  <a href="{% post_url 2026-12-16-fall-2026 %}">모아보기</a>
+  <span class="current-ep">경제성장</span>
+  <a href="{% post_url 2026-12-16-probability-to-inference %}">수리통계</a>
+  <a href="{% post_url 2026-12-16-linear-algebra-for-statistics %}">통계수학2</a>
+  <a href="{% post_url 2026-12-16-r-programming-lab %}">R실습</a>
+  <a href="{% post_url 2026-12-16-time-series-models %}">시계열</a>
+  <a href="{% post_url 2026-12-16-portfolio-risk-and-pricing %}">투자론</a>
+  <a href="{% post_url 2026-12-16-gis-spatial-uncertainty %}">GIS</a>
+</nav>
+
+<div class="tldr-card">
+  <div class="tldr-title">📌 경제성장론, 30초 핵심 요약</div>
+  <ul>
+    <li><strong>솔로 모형</strong>: 자본의 한계생산 체감 때문에 저축률을 높여도 장기 1인당 성장률은 다시 0으로 돌아오고, <em>소득 수준</em>만 올라간다.</li>
+    <li><strong>황금률 저축률</strong>: 무조건 많이 저축한다고 좋은 게 아니다! $f'(k_{\rm gold}) = n+\delta$를 넘으면 생산은 늘어도 <strong>소비는 오히려 줄어든다</strong>.</li>
+    <li><strong>내생 성장·분배</strong>: 장기 성장률을 바꾸려면 학습효과(체감 상쇄)·창조적 파괴(기술혁신)·수요-생산성 피드백이 모형 안에 들어와야 한다.</li>
+  </ul>
+</div>
 
 국민소득의 20%를 저축하던 경제가 어느 날부터 30%를 저축한다고 하자. 공장과 설비가 더 빨리 늘어날 것 같기는 하다. 그런데 30년 뒤에도 이 경제의 1인당 소득이 예전보다 더 빠르게 늘고 있을까?
 
@@ -68,6 +87,11 @@ _0기에 저축률을 바꾼 경우다. 새 균제상태에서 생산과 소비�
 균제상태 소비는 $$c^*=f(k^*)-(n+\delta)k^*$$이다. 내부에서 최댓값을 가지려면 $$f'(k_{\rm gold})=n+\delta$$여야 한다. 위 예에서는 $$1/(2\sqrt{k})=0.1$$이므로 자본 25, 저축률 50%가 황금률이다. 표에서 70%를 저축하는 경제가 생산은 더 많이 하고 소비는 더 적게 하는 이유다.
 
 이 기준은 균제상태의 소비만 비교한다. 지금 소비를 얼마나 포기해야 하는지까지 포함한 후생 비교에는 시점별 소비를 평가하는 기준이 더 필요하다.
+
+<div class="hand-note">
+  <div class="hand-note-title">✏️ 손글씨 직관 노트 — 왜 저축률 70%가 50%보다 소비가 적을까?</div>
+  <p>공장을 너무 많이 지어 놓으면(자본 $k=49$), 매년 낡은 기계를 갈아치우는 감가상각·유지비($(n+\delta)k$)로 버는 돈의 대부분이 빠져나가 버립니다. 그래서 <strong>"기계 유지하느라 정작 먹을 빵이 줄어드는"</strong> 과잉저축 구간이 생겨요!</p>
+</div>
 
 ## 3. 기술진보를 넣으면 무엇이 일정해질까?
 

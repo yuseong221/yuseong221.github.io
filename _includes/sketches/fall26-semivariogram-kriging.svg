@@ -1,0 +1,38 @@
+<svg class="sketch-svg" viewBox="0 0 840 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="공간통계 반분산도 너깃 문턱값 상관거리 해부와 회귀크리깅 2단계 구조">
+  <title>반분산도(Semivariogram) 해부와 회귀크리깅 2단계</title>
+  <text x="28" y="34" class="sk-title">GIS 공간통계 핵심 그림: 반분산도(Semivariogram) &amp; 회귀크리깅</text>
+  <text x="28" y="56" class="sk-sub">거리가 멀어질수록 잔차 차이의 제곱(반분산)이 커지다 문턱값에 수렴합니다</text>
+  <rect x="24" y="74" width="436" height="258" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="44" y="100" class="sk-label sk-t-blue">① 반분산도 γ(h) 3대 모수 읽기</text>
+  <line x1="78" y1="292" x2="432" y2="292" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <line x1="78" y1="292" x2="78" y2="116" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
+  <text x="428" y="314" text-anchor="end" class="sk-small">거리 h →</text>
+  <text x="66" y="128" text-anchor="end" class="sk-small">γ(h)</text>
+  <line x1="78" y1="154" x2="424" y2="154" class="sk-teal" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="424" y="146" text-anchor="end" class="sk-small sk-t-teal">문턱값 (Sill)</text>
+  <line x1="306" y1="154" x2="306" y2="292" class="sk-purple" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text x="306" y="312" text-anchor="middle" class="sk-small sk-t-purple">상관거리 (Range)</text>
+  <path d="M78,246 C142,202 222,158 306,154 L424,154" fill="none" class="sk-blue" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="78" cy="246" r="6" class="sk-fill-coral"/>
+  <line x1="94" y1="290" x2="94" y2="248" class="sk-coral" stroke-width="2.4"/>
+  <text x="104" y="274" class="sk-small sk-t-coral">너깃 (Nugget): 미시 오차</text>
+  <circle cx="118" cy="224" r="4" class="sk-fill-ink"/>
+  <circle cx="158" cy="196" r="4" class="sk-fill-ink"/>
+  <circle cx="206" cy="176" r="4" class="sk-fill-ink"/>
+  <circle cx="256" cy="160" r="4" class="sk-fill-ink"/>
+  <circle cx="342" cy="158" r="4" class="sk-fill-ink"/>
+  <circle cx="388" cy="151" r="4" class="sk-fill-ink"/>
+  <text x="234" y="220" class="sk-small sk-t-blue">공간구조 설명 몫</text>
+  <text x="234" y="238" class="sk-small sk-t-blue">(= 문턱값 − 너깃)</text>
+  <rect x="478" y="74" width="338" height="258" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <text x="498" y="100" class="sk-label sk-t-teal">② 왜 고산에서 회귀크리깅(RK)이 압승할까?</text>
+  <rect x="498" y="118" width="298" height="62" rx="10" class="sk-fill-blue-soft sk-blue" stroke-width="1.8"/>
+  <text x="514" y="142" class="sk-label sk-t-blue">Step 1. 지형 회귀: x(s₀)ᵀ β̂</text>
+  <text x="514" y="165" class="sk-small">고도·좌표·해안거리로 큰 추세 먼저 맞춤!</text>
+  <text x="647" y="198" text-anchor="middle" class="sk-label">+</text>
+  <rect x="498" y="206" width="298" height="62" rx="10" class="sk-fill-teal-soft sk-teal" stroke-width="1.8"/>
+  <text x="514" y="230" class="sk-label sk-t-teal">Step 2. 잔차 크리깅: ∑ wᵢ e(sᵢ)</text>
+  <text x="514" y="253" class="sk-small">주변 관측소 잔차의 공간상관으로 미세 보정!</text>
+  <rect x="498" y="280" width="298" height="38" rx="8" class="sk-fill-coral-soft sk-coral" stroke-width="1.5"/>
+  <text x="647" y="304" text-anchor="middle" class="sk-small sk-t-coral">고산 RMSE: 보통 크리깅 4.50°C → RK 1.25°C!</text>
+</svg>
