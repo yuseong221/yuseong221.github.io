@@ -44,11 +44,11 @@
   <path d="M 464 256 Q 534 322 604 276 Q 668 236 716 130" fill="none" class="sk-teal" stroke-width="2.2" stroke-dasharray="6,3"/>
   <text x="722" y="132" class="sk-label sk-t-teal">LMC</text>
   <path d="M 476 212 Q 540 303 604 213" fill="none" class="sk-coral" stroke-width="2"/>
-  <text x="478" y="198" class="sk-small sk-t-coral">SAC(K')</text>
+  <text x="470" y="194" class="sk-small sk-t-coral">SAC(K')</text>
   <path d="M 544 236 Q 604 316 664 236" fill="none" class="sk-purple" stroke-width="2"/>
-  <text x="604" y="220" text-anchor="middle" class="sk-small sk-t-purple">SAC(K'')</text>
+  <text x="604" y="194" text-anchor="middle" class="sk-small sk-t-purple">SAC(K'')</text>
   <path d="M 604 213 Q 668 303 732 212" fill="none" class="sk-amber" stroke-width="2"/>
-  <text x="730" y="198" text-anchor="end" class="sk-small sk-t-amber">SAC(K''')</text>
+  <text x="738" y="194" text-anchor="end" class="sk-small sk-t-amber">SAC(K''')</text>
   <line x1="514" y1="250" x2="514" y2="338" class="sk-coral" stroke-width="1.2" stroke-dasharray="3,3"/>
   <line x1="604" y1="276" x2="604" y2="338" class="sk-purple" stroke-width="1.2" stroke-dasharray="3,3"/>
   <line x1="694" y1="250" x2="694" y2="338" class="sk-amber" stroke-width="1.2" stroke-dasharray="3,3"/>

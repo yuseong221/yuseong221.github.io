@@ -30,9 +30,9 @@
   <circle cx="408" cy="153" r="6" class="sk-fill-paper sk-ink" stroke-width="2.4"/>
   <circle cx="273" cy="208" r="5" class="sk-fill-teal"/>
   <text x="273" y="196" text-anchor="middle" class="sk-small sk-t-teal">(2.5, 3)</text>
-  <text x="150" y="262" class="sk-math sk-t-coral">+0.2</text>
-  <text x="236" y="253" class="sk-math sk-t-coral">−0.6</text>
-  <text x="326" y="174" class="sk-math sk-t-coral">+0.6</text>
+  <text x="128" y="274" text-anchor="end" class="sk-math sk-t-coral">+0.2</text>
+  <text x="236" y="254" class="sk-math sk-t-coral">−0.6</text>
+  <text x="308" y="174" text-anchor="end" class="sk-math sk-t-coral">+0.6</text>
   <text x="416" y="156" class="sk-math sk-t-coral">−0.2</text>
   <text x="138" y="340" text-anchor="middle" class="sk-math">1</text>
   <text x="228" y="340" text-anchor="middle" class="sk-math">2</text>
