@@ -33,9 +33,9 @@
   <text x="80" y="130" text-anchor="end" class="sk-math">1</text>
   <text x="80" y="202" text-anchor="end" class="sk-math">0.6</text>
   <line x1="92" y1="340" x2="192" y2="340" class="sk-blue" stroke-width="2.4" marker-start="url(#sk-prob2-arr-blue)" marker-end="url(#sk-prob2-arr-blue)"/>
-  <text x="142" y="358" text-anchor="middle" class="sk-small sk-t-blue">길이 0.6 (0~0.6)</text>
+  <text x="142" y="358" text-anchor="middle" class="sk-small sk-t-blue">길이 0.6</text>
   <line x1="200" y1="340" x2="264" y2="340" class="sk-coral" stroke-width="2.4" marker-start="url(#sk-prob2-arr-coral)" marker-end="url(#sk-prob2-arr-coral)"/>
-  <text x="234" y="358" text-anchor="middle" class="sk-small sk-t-coral">길이 0.4 (0.6~1)</text>
+  <text x="232" y="358" text-anchor="middle" class="sk-small sk-t-coral">길이 0.4</text>
   <rect x="412" y="70" width="386" height="302" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
   <text x="605" y="92" text-anchor="middle" class="sk-label">합 Z = X + Y의 확률밀도 f_Z(z)</text>
   <line x1="454" y1="306" x2="774" y2="306" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-prob2-arr)"/>
@@ -58,7 +58,7 @@
   <text x="678" y="324" text-anchor="middle" class="sk-math sk-t-coral">1.6</text>
   <text x="734" y="324" text-anchor="middle" class="sk-math">2</text>
   <text x="524" y="196" text-anchor="end" class="sk-small sk-t-blue">f(0.6)=0.6</text>
-  <text x="690" y="218" class="sk-small sk-t-coral">P(Z&gt;1.6)</text>
-  <text x="690" y="236" class="sk-note sk-t-coral">= 0.08</text>
+  <text x="688" y="218" class="sk-math sk-t-coral">P(Z &gt; 1.6)</text>
+  <text x="692" y="238" class="sk-note sk-t-coral">= 0.08</text>
   <text x="605" y="356" text-anchor="middle" class="sk-small sk-t-muted">0&lt;z≤1에서 f(z)=z, 1&lt;z&lt;2에서 f(z)=2−z (삼각형 넓이 합 = 1)</text>
 </svg>

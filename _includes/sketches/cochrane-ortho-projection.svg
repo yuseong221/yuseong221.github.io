@@ -16,17 +16,18 @@
   <path d="M402,126 C220,152 146,192 146,222 C146,252 220,292 402,314" fill="none" class="sk-blue" stroke-width="3.2" stroke-linecap="round"/>
   <path d="M78,214 L388,120" fill="none" class="sk-teal" stroke-width="2" stroke-dasharray="5,4"/>
   <circle cx="78" cy="214" r="5.5" class="sk-fill-teal"/>
-  <text x="90" y="210" class="sk-small sk-t-teal">Rᶠ (무위험)</text>
+  <text x="70" y="213" text-anchor="end" class="sk-small sk-t-teal">Rᶠ</text>
+  <text x="70" y="229" text-anchor="end" class="sk-small sk-t-teal">(무위험)</text>
   <circle cx="146" cy="222" r="6" class="sk-fill-amber"/>
   <text x="158" y="226" class="sk-small sk-t-amber">R^(min var)</text>
   <circle cx="212" cy="268" r="7" class="sk-fill-coral"/>
-  <text x="226" y="274" class="sk-label sk-t-coral">R* (하단 비효율 구간!)</text>
-  <text x="226" y="294" class="sk-small">원점에 가장 가까운(최소 E[R²]) 점</text>
+  <text x="228" y="255" class="sk-label sk-t-coral">R* (하단 비효율 구간!)</text>
+  <text x="228" y="274" class="sk-small">원점에 가장 가까운 최소 E[R²] 점</text>
   <circle cx="222" cy="170" r="6" class="sk-fill-blue"/>
   <circle cx="336" cy="170" r="6" class="sk-fill-purple"/>
   <line x1="230" y1="170" x2="326" y2="170" class="sk-coral" stroke-width="2.4" marker-end="url(#sk-coh2-arr)"/>
-  <text x="278" y="160" text-anchor="middle" class="sk-small sk-t-coral">+ nⁱ (분산만 추가!)</text>
-  <text x="222" y="152" text-anchor="middle" class="sk-small sk-t-blue">R^(mv)</text>
+  <text x="284" y="191" text-anchor="middle" class="sk-small sk-t-coral">+ nⁱ (분산만 추가!)</text>
+  <text x="210" y="154" text-anchor="end" class="sk-small sk-t-blue">R^(mv)</text>
   <text x="348" y="175" class="sk-label sk-t-purple">Rⁱ</text>
   <rect x="486" y="74" width="330" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
   <text x="506" y="100" class="sk-label">② 세 직교 성분의 역할 분담</text>

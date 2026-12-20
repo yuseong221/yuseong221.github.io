@@ -1,7 +1,7 @@
 ---
 title: "그래프 라플라시안 행렬(Laplacian Matrix) 정리"
 date: 2026-07-11 22:00:00 +0900
-categories: [Mathematics, GraphTheory]
+categories: [Mathematics, Graph Theory]
 tags: [laplacian-matrix, spectral-graph-theory, linear-algebra, eigenvalues, graph-theory]
 description: "Spielman의 Spectral and Algebraic Graph Theory를 바탕으로 그래프 라플라시안의 이차형식, 연결성, Courant-Fischer 정리, Hall의 그래프 그리기를 직관 도식과 함께 정리합니다."
 math: true

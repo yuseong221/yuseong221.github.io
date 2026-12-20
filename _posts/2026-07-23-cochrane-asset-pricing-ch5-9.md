@@ -1,7 +1,7 @@
 ---
 title: "[Asset Pricing 정리] Cochrane(2005) Ch.5~9 — 평균-분산 프론티어에서 팩터모델까지"
 date: 2026-07-23
-categories: [finance, asset-pricing]
+categories: [Finance, Asset Pricing]
 tags: [asset-pricing, mean-variance, SDF, CAPM, ICAPM, APT, Hansen-Jagannathan]
 description: "Cochrane Asset Pricing 5~9장의 핵심인 할인인자(SDF)·평균-분산 프론티어·베타표현의 동치성, Hansen-Jagannathan Bound, 조건부 정보, CAPM·ICAPM·APT를 직관 도식과 함께 정리합니다."
 math: true
@@ -407,7 +407,7 @@ $$
 **조건부 가격결정식을 평균 내는 일과 모형의 형태를 유지하는 일은 다릅니다.** 반복기댓값의 법칙으로 $E(p_t)=E(m_{t+1}x_{t+1})$는 성립합니다. 그러나 시변 계수를 상수로 바꾼 같은 형태의 팩터모형이 따라오지는 않습니다.
 
 - $$m_{t+1}=a_t+b_t'f_{t+1}$$, $p_t=E_t(m_{t+1}x_{t+1})$ $\nRightarrow$ 상수 $a,b$가 존재해서 $$m_{t+1}=a+b'f_{t+1}$$, $E(p_t)=E(m_{t+1}x_{t+1})$
-- $$E_t(R_{t+1})=\beta_t'\lambda_t$$ $\nRightarrow$ $$E(R_{t+1})=\beta'\lambda$$
+- 조건부 기대수익률 식 $$E_t(R_{t+1})=\beta_t'\lambda_t$$ $\nRightarrow$ 무조건부 $$E(R_{t+1})=\beta'\lambda$$
 - **조건부** 평균-분산 효율성 $\nRightarrow$ **무조건부** 평균-분산 효율성
 
 아래의 프론티어 비교에서는 투자자가 관측할 수 있는 정보로 비중을 조절하는 전략도 허용합니다.

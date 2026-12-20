@@ -2,7 +2,7 @@
 layout: post
 title: "[경제수학] Chapter 1. 경제수학이란"
 date: 2026-08-05
-categories: [경제수학]
+categories: [Economics, 경제수학]
 tags: [경제수학, 김완진, 정학, 비교정학, 동학, 이윤극대화]
 description: "경제모형의 세 분석 방법(정학·비교정학·동학), 내생·외생변수 구분, 선형 수요공급 비교정학, 이윤극대화(MR=MC)를 그래프와 손글씨 노트로 정리합니다."
 math: true

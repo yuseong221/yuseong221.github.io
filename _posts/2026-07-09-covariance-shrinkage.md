@@ -1,7 +1,7 @@
 ---
 title: "공분산 행렬 Shrinkage 추정 정리"
 date: 2026-07-16 20:00:00 +0900
-categories: [Statistics, Finance]
+categories: [Finance, Quant]
 tags: [shrinkage, covariance-matrix, random-matrix-theory, portfolio-optimization, ledoit-wolf]
 description: "표본공분산행렬의 고차원 추정오차 문제를 해결하는 Ledoit & Wolf의 Linear Shrinkage(2004)와 Nonlinear Shrinkage(2012) 원리를 직관 그래프와 함께 정리합니다."
 math: true

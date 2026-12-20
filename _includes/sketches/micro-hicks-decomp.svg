@@ -20,7 +20,7 @@
   <text x="462" y="334" class="sk-math">x₁</text>
   <text x="55" y="106" text-anchor="end" class="sk-math">x₂</text>
   <line x1="64" y1="124" x2="224" y2="330" class="sk-ink" stroke-width="2"/>
-  <text x="224" y="348" text-anchor="middle" class="sk-small">①</text>
+  <text x="192" y="316" text-anchor="end" class="sk-small">①</text>
   <line x1="64" y1="124" x2="424" y2="330" class="sk-blue" stroke-width="2.4"/>
   <text x="424" y="348" text-anchor="middle" class="sk-small sk-t-blue">② (p₁↓)</text>
   <line x1="64" y1="187" x2="314" y2="330" class="sk-coral" stroke-width="2" stroke-dasharray="6,4"/>

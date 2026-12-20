@@ -2,7 +2,7 @@
 layout: post
 title: "[스펙트럴 그래프 이론 #2] 고유값은 어떻게 최적화 문제의 답이 되는가 — Courant-Fischer 정리"
 date: 2026-07-21
-categories: [math, graph-theory]
+categories: [Mathematics, Graph Theory]
 tags: [spectral-graph-theory, linear-algebra, courant-fischer]
 description: "레일리 몫과 Courant-Fischer 정리를 통해 대칭행렬의 고유값이 최적화 문제의 해가 되는 원리와 Test Vector 기법을 도식으로 정리합니다."
 math: true
@@ -44,7 +44,12 @@ $$\frac{\psi^T M \psi}{\psi^T \psi} = \frac{\psi^T \mu \psi}{\psi^T \psi} = \mu$
 
 아래 그림은 $2\times 2$ 대칭행렬에 대해, 단위원 위의 점 $x=(\cos\theta,\sin\theta)$마다 $x^TMx$ 값이 어떻게 변하는지 보여줍니다. 값이 최대가 되는 방향과 최소가 되는 방향이 정확히 두 고유벡터의 방향과 일치하는 것을 볼 수 있습니다.
 
-![레일리 몫의 기하학적 의미](/assets/img/posts/라플라시안-행렬-ch2-courant-fischer/ch2_rayleigh_quotient.png)
+{::nomarkdown}
+<figure class="sketch-figure">
+{% include sketches/laplacian-ch2-rayleigh.svg %}
+<figcaption>그림. 단위원 위의 레일리 몫 x<sup>T</sup>Mx의 기하학적 의미 — 최대·최소 방향이 정확히 직교 고유벡터(ψ₂, ψ₁)와 일치한다.</figcaption>
+</figure>
+{:/nomarkdown}
 
 ## Courant-Fischer 정리
 

@@ -1,8 +1,8 @@
 ---
 title: "Black-Litterman 모델에 관하여"
 date: 2026-07-10 09:00:00 +0900
-categories: [Quant Finance]
-tags: [Black-Litterman, Bayesian Statistics, Portfolio Optimization, Asset Allocation, CAPM]
+categories: [Finance, Quant]
+tags: [Black-Litterman, Bayesian Statistics, portfolio-optimization, Asset Allocation, CAPM]
 description: "He & Litterman(1999) 논문을 바탕으로 Black-Litterman 모델의 베이지안 구조, 균형+뷰 가중합 분해 공식, 그리고 7개국 수치 예제를 직관 도식과 함께 정리합니다."
 math: true
 ---

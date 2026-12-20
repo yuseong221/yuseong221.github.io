@@ -2,7 +2,7 @@
 layout: post
 title: "ARMA(1,1) 분산 유도: 강의노트 방식 vs 공분산 전개 방식"
 date: 2026-10-10 12:00:00 +0900
-categories: [time-series]
+categories: [Statistics, Time Series]
 tags: [ARMA, variance, stationarity, autocovariance]
 description: "ARMA(1,1) 모형의 분산을 강의노트 연립방정식 방식과 공분산 직접 전개 방식 두 가지로 유도하고, 교차항과 검산 포인트를 그래프로 정리합니다."
 math: true

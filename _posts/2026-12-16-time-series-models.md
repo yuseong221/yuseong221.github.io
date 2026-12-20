@@ -6,7 +6,7 @@ categories: [2026년 2학기, 시계열분석]
 tags: [시계열분석, ARIMA, GARCH]
 math: true
 toc: true
-description: "1·2장, 4–12장 필기 순서대로 정리했다. 6-1의 SACF·SPACF와 6-2의 단위근 검정을 구분하고 color 모형을 예측까지 이어서 계산한다."
+description: "1·2장, 4–12장 필기 순서대로 정리했다. 6-1의 SACF·SPACF와 6-2의 단위근 검정을 구분하고 TSA::color 자료의 모형을 예측까지 이어서 계산한다."
 ---
 
 <nav class="series-nav" aria-label="2026년 2학기 노트">
@@ -25,7 +25,7 @@ description: "1·2장, 4–12장 필기 순서대로 정리했다. 6-1의 SACF·
   <div class="tldr-title">예측까지 가는 순서</div>
   <ul>
     <li>4·5장은 정상모형과 차분, 6-1·6-2는 잠정모형을 고르는 과정이다.</li>
-    <li>7장에서 모수를 추정한 뒤 8장에서 잔차를 확인한다. color 자료의 추정값은 9장 예측식에 대입한다.</li>
+    <li>7장에서 모수를 추정한 뒤 8장에서 잔차를 확인한다. <code>color</code> 자료의 추정값은 9장 예측식에 대입한다.</li>
     <li>10장은 계절성, 11장은 개입 효과, 12장은 조건부분산을 다룬다.</li>
   </ul>
 </div>

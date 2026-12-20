@@ -2,7 +2,7 @@
 title: "마코위츠, 「포트폴리오 선택」(1952) — 현대 포트폴리오 이론의 출발점"
 date: 2026-07-22
 categories: [Finance, Quant]
-tags: [Markowitz, Portfolio-Theory, MPT, Mean-Variance, Finance-Math]
+tags: [Markowitz, portfolio-optimization, MPT, mean-variance, Finance-Math]
 description: "Harry Markowitz의 1952년 고전 논문 Portfolio Selection의 논리 전개와 E-V 규칙, 등평균선·등분산선·임계선 기하학, 분산투자의 공분산 원리를 손글씨 도식과 함께 정리합니다."
 math: true
 ---

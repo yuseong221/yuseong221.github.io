@@ -9,59 +9,59 @@
   <text x="410" y="54" text-anchor="middle" class="sk-sub">시차 p를 늘리면 표본 내 오차(SSR/n)는 계속 줄지만, 벌점 때문에 BIC는 p = 2에서 최소가 된다</text>
   <rect x="22" y="70" width="374" height="302" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
   <text x="209" y="94" text-anchor="middle" class="sk-label">표본 내 오차: SSR(p) / n</text>
-  <line x1="74" y1="316" x2="372" y2="316" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-estat2-arr)"/>
+  <line x1="74" y1="316" x2="366" y2="316" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-estat2-arr)"/>
   <line x1="74" y1="316" x2="74" y2="112" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-estat2-arr)"/>
-  <text x="374" y="334" text-anchor="end" class="sk-small">시차 p</text>
+  <text x="372" y="320" class="sk-math">p</text>
   <text x="66" y="138" text-anchor="end" class="sk-small">9.5</text>
   <text x="66" y="218" text-anchor="end" class="sk-small">9.0</text>
   <text x="66" y="298" text-anchor="end" class="sk-small">8.5</text>
-  <line x1="74" y1="214" x2="362" y2="214" class="sk-border" stroke-width="1" stroke-dasharray="3,3"/>
-  <polyline points="104,137 154,221 204,221 254,233 304,244 354,249" fill="none" class="sk-blue" stroke-width="2.8"/>
-  <circle cx="104" cy="137" r="4.5" class="sk-fill-blue"/>
-  <circle cx="154" cy="221" r="5" class="sk-fill-teal"/>
-  <circle cx="204" cy="221" r="4.5" class="sk-fill-blue"/>
-  <circle cx="254" cy="233" r="4.5" class="sk-fill-blue"/>
-  <circle cx="304" cy="244" r="4.5" class="sk-fill-blue"/>
-  <circle cx="354" cy="249" r="4.5" class="sk-fill-blue"/>
-  <text x="104" y="334" text-anchor="middle" class="sk-math">1</text>
-  <text x="154" y="334" text-anchor="middle" class="sk-math sk-t-teal">2</text>
-  <text x="204" y="334" text-anchor="middle" class="sk-math">3</text>
-  <text x="254" y="334" text-anchor="middle" class="sk-math">4</text>
-  <text x="304" y="334" text-anchor="middle" class="sk-math">5</text>
-  <text x="354" y="334" text-anchor="middle" class="sk-math">6</text>
-  <text x="154" y="206" text-anchor="middle" class="sk-small sk-t-teal">8.954</text>
-  <text x="204" y="206" text-anchor="middle" class="sk-small sk-t-muted">동일</text>
-  <text x="350" y="270" text-anchor="middle" class="sk-small sk-t-blue">8.78</text>
+  <line x1="74" y1="214" x2="352" y2="214" class="sk-border" stroke-width="1" stroke-dasharray="3,3"/>
+  <polyline points="100,137 148,221 196,221 244,233 292,244 340,249" fill="none" class="sk-blue" stroke-width="2.8"/>
+  <circle cx="100" cy="137" r="4.5" class="sk-fill-blue"/>
+  <circle cx="148" cy="221" r="5" class="sk-fill-teal"/>
+  <circle cx="196" cy="221" r="4.5" class="sk-fill-blue"/>
+  <circle cx="244" cy="233" r="4.5" class="sk-fill-blue"/>
+  <circle cx="292" cy="244" r="4.5" class="sk-fill-blue"/>
+  <circle cx="340" cy="249" r="4.5" class="sk-fill-blue"/>
+  <text x="100" y="334" text-anchor="middle" class="sk-math">1</text>
+  <text x="148" y="334" text-anchor="middle" class="sk-math sk-t-teal">2</text>
+  <text x="196" y="334" text-anchor="middle" class="sk-math">3</text>
+  <text x="244" y="334" text-anchor="middle" class="sk-math">4</text>
+  <text x="292" y="334" text-anchor="middle" class="sk-math">5</text>
+  <text x="340" y="334" text-anchor="middle" class="sk-math">6</text>
+  <text x="134" y="246" text-anchor="middle" class="sk-small sk-t-teal">8.954</text>
+  <text x="196" y="204" text-anchor="middle" class="sk-small sk-t-muted">동일</text>
+  <text x="338" y="272" text-anchor="middle" class="sk-small sk-t-blue">8.78</text>
   <text x="209" y="358" text-anchor="middle" class="sk-small sk-t-muted">변수를 추가하면 SSR/n은 결코 증가하지 않는다</text>
   <rect x="410" y="70" width="388" height="302" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
   <text x="604" y="94" text-anchor="middle" class="sk-label">정보기준: BIC(p)와 AIC(p) 최솟값 찾기</text>
-  <line x1="464" y1="316" x2="774" y2="316" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-estat2-arr)"/>
+  <line x1="464" y1="316" x2="766" y2="316" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-estat2-arr)"/>
   <line x1="464" y1="316" x2="464" y2="112" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-estat2-arr)"/>
-  <text x="776" y="334" text-anchor="end" class="sk-small">시차 p</text>
+  <text x="772" y="320" class="sk-math">p</text>
   <text x="457" y="138" text-anchor="end" class="sk-small">2.35</text>
   <text x="457" y="218" text-anchor="end" class="sk-small">2.28</text>
   <text x="457" y="298" text-anchor="end" class="sk-small">2.21</text>
-  <line x1="548" y1="118" x2="548" y2="316" class="sk-teal" stroke-width="1.4" stroke-dasharray="4,3"/>
-  <polyline points="496,197 548,235 600,208 652,189 704,171 756,147" fill="none" class="sk-coral" stroke-width="2.8"/>
-  <text x="756" y="136" text-anchor="end" class="sk-label sk-t-coral">BIC(p)</text>
-  <polyline points="496,233 548,288 600,277 652,276 704,275 756,269" fill="none" class="sk-purple" stroke-width="2.4" stroke-dasharray="6,3"/>
-  <text x="756" y="260" text-anchor="end" class="sk-note sk-t-purple">AIC(p)</text>
-  <circle cx="496" cy="197" r="4.5" class="sk-fill-coral"/>
-  <circle cx="548" cy="235" r="6" class="sk-fill-teal sk-ink" stroke-width="1.4"/>
-  <circle cx="600" cy="208" r="4.5" class="sk-fill-coral"/>
-  <circle cx="652" cy="189" r="4.5" class="sk-fill-coral"/>
-  <circle cx="704" cy="171" r="4.5" class="sk-fill-coral"/>
-  <circle cx="756" cy="147" r="4.5" class="sk-fill-coral"/>
-  <circle cx="548" cy="288" r="5" class="sk-fill-purple"/>
-  <text x="496" y="334" text-anchor="middle" class="sk-math">1</text>
-  <text x="548" y="334" text-anchor="middle" class="sk-math sk-t-teal">2★</text>
-  <text x="600" y="334" text-anchor="middle" class="sk-math">3</text>
-  <text x="652" y="334" text-anchor="middle" class="sk-math">4</text>
-  <text x="704" y="334" text-anchor="middle" class="sk-math">5</text>
-  <text x="756" y="334" text-anchor="middle" class="sk-math">6</text>
-  <rect x="558" y="224" width="128" height="24" rx="6" class="sk-fill-paper"/>
-  <rect x="558" y="224" width="128" height="24" rx="6" class="sk-fill-teal-soft sk-teal" stroke-width="1.1"/>
-  <text x="622" y="241" text-anchor="middle" class="sk-small sk-t-teal">최소 BIC(2)=2.265</text>
-  <text x="748" y="168" text-anchor="end" class="sk-small sk-t-coral">2.342</text>
+  <line x1="540" y1="118" x2="540" y2="316" class="sk-teal" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <polyline points="492,197 540,235 588,208 636,189 684,171 732,147" fill="none" class="sk-coral" stroke-width="2.8"/>
+  <text x="668" y="148" text-anchor="end" class="sk-label sk-t-coral">BIC(p)</text>
+  <polyline points="492,233 540,288 588,277 636,276 684,275 732,269" fill="none" class="sk-purple" stroke-width="2.4" stroke-dasharray="6,3"/>
+  <text x="748" y="256" text-anchor="end" class="sk-note sk-t-purple">AIC(p)</text>
+  <circle cx="492" cy="197" r="4.5" class="sk-fill-coral"/>
+  <circle cx="540" cy="235" r="6" class="sk-fill-teal sk-ink" stroke-width="1.4"/>
+  <circle cx="588" cy="208" r="4.5" class="sk-fill-coral"/>
+  <circle cx="636" cy="189" r="4.5" class="sk-fill-coral"/>
+  <circle cx="684" cy="171" r="4.5" class="sk-fill-coral"/>
+  <circle cx="732" cy="147" r="4.5" class="sk-fill-coral"/>
+  <circle cx="540" cy="288" r="5" class="sk-fill-purple"/>
+  <text x="492" y="334" text-anchor="middle" class="sk-math">1</text>
+  <text x="540" y="334" text-anchor="middle" class="sk-math sk-t-teal">2★</text>
+  <text x="588" y="334" text-anchor="middle" class="sk-math">3</text>
+  <text x="636" y="334" text-anchor="middle" class="sk-math">4</text>
+  <text x="684" y="334" text-anchor="middle" class="sk-math">5</text>
+  <text x="732" y="334" text-anchor="middle" class="sk-math">6</text>
+  <rect x="554" y="224" width="128" height="24" rx="6" class="sk-fill-paper"/>
+  <rect x="554" y="224" width="128" height="24" rx="6" class="sk-fill-teal-soft sk-teal" stroke-width="1.1"/>
+  <text x="618" y="241" text-anchor="middle" class="sk-small sk-t-teal">최소 BIC(2)=2.265</text>
+  <text x="734" y="133" text-anchor="middle" class="sk-small sk-t-coral">2.342</text>
   <text x="604" y="358" text-anchor="middle" class="sk-small sk-t-muted">BIC 벌점(ln n/n ≈ 0.024)이 AIC(2/n ≈ 0.009)보다 강함</text>
 </svg>

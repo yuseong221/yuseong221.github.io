@@ -1,22 +1,23 @@
-<svg class="sketch-svg" viewBox="0 0 840 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courant-Fischer 정리의 부분공간 교차 트릭과 Test Vector 상한 직관">
+<svg class="sketch-svg" viewBox="0 0 840 374" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Courant-Fischer 정리의 부분공간 교차 트릭과 Test Vector 상한 직관">
   <title>Courant-Fischer 정리와 Test Vector 기법 직관</title>
   <text x="28" y="34" class="sk-title">Courant–Fischer 정리의 비밀: "차원 교차 트릭" &amp; Test Vector</text>
   <text x="28" y="56" class="sk-sub">복잡해 보이는 max-min 공식은 "두 부분공간이 반드시 1차원 이상 만난다"는 단 한 줄에서 끝납니다</text>
-  <rect x="24" y="76" width="404" height="256" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <rect x="24" y="76" width="404" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
   <text x="44" y="102" class="sk-label sk-t-purple">① 증명의 핵심: S와 T의 필연적 교차!</text>
-  <rect x="44" y="120" width="364" height="44" rx="8" class="sk-fill-paper sk-border" stroke-width="1.4"/>
-  <text x="226" y="147" text-anchor="middle" class="sk-math">μ₁ ≥ μ₂ ≥ ··· ≥ μₖ ≥ ··· ≥ μₙ  (총 n차원)</text>
-  <rect x="44" y="180" width="212" height="58" rx="12" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
-  <text x="150" y="204" text-anchor="middle" class="sk-label sk-t-blue">임의의 부분공간 S</text>
-  <text x="150" y="226" text-anchor="middle" class="sk-small">dim(S) = k</text>
-  <rect x="196" y="218" width="212" height="58" rx="12" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
-  <text x="302" y="242" text-anchor="middle" class="sk-label sk-t-coral">꼬리 고유공간 T = span(ψₖ..ψₙ)</text>
-  <text x="302" y="264" text-anchor="middle" class="sk-small">dim(T) = n - k + 1  (값 ≤ μₖ)</text>
-  <ellipse cx="226" cy="228" rx="34" ry="18" class="sk-fill-amber-soft sk-amber" stroke-width="2.2"/>
-  <text x="226" y="233" text-anchor="middle" class="sk-small sk-t-amber">S ∩ T ≠ {0}</text>
-  <text x="226" y="302" text-anchor="middle" class="sk-note">k + (n - k + 1) = n + 1 &gt; n  ⇒  교집합에 벡터 x 존재!</text>
-  <text x="226" y="322" text-anchor="middle" class="sk-small sk-t-purple">그 x의 레일리 몫 ≤ μₖ 이므로 어떤 S도 최솟값이 μₖ를 못 넘음!</text>
-  <rect x="446" y="76" width="370" height="256" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
+  <rect x="44" y="118" width="364" height="40" rx="8" class="sk-fill-paper sk-border" stroke-width="1.4"/>
+  <text x="226" y="143" text-anchor="middle" class="sk-math">μ₁ ≥ μ₂ ≥ ··· ≥ μₖ ≥ ··· ≥ μₙ  (총 n차원)</text>
+  <rect x="44" y="168" width="224" height="50" rx="12" class="sk-fill-blue-soft sk-blue" stroke-width="2"/>
+  <text x="156" y="190" text-anchor="middle" class="sk-label sk-t-blue">임의의 부분공간 S</text>
+  <text x="156" y="209" text-anchor="middle" class="sk-small">dim(S) = k</text>
+  <rect x="184" y="246" width="224" height="54" rx="12" class="sk-fill-coral-soft sk-coral" stroke-width="2"/>
+  <text x="296" y="269" text-anchor="middle" class="sk-label sk-t-coral">꼬리 고유공간 T = span(ψₖ..ψₙ)</text>
+  <text x="296" y="289" text-anchor="middle" class="sk-small">dim(T) = n − k + 1  (값 ≤ μₖ)</text>
+  <rect x="166" y="218" width="120" height="26" rx="13" class="sk-fill-paper"/>
+  <rect x="166" y="218" width="120" height="26" rx="13" class="sk-fill-amber-soft sk-amber" stroke-width="2"/>
+  <text x="226" y="236" text-anchor="middle" class="sk-small sk-t-amber">S ∩ T ≠ {0}</text>
+  <text x="226" y="324" text-anchor="middle" class="sk-note">k + (n − k + 1) = n + 1 &gt; n  ⇒  교집합에 벡터 x 존재!</text>
+  <text x="226" y="344" text-anchor="middle" class="sk-small sk-t-purple">그 x의 레일리 몫 ≤ μₖ 이므로 어떤 S도 최솟값이 μₖ를 못 넘음!</text>
+  <rect x="446" y="76" width="370" height="280" rx="14" class="sk-fill-alt sk-border" stroke-width="1.5"/>
   <text x="466" y="102" class="sk-label sk-t-teal">② 실전 무기: Test Vector로 λ₂ 상한 잡기</text>
   <line x1="486" y1="248" x2="788" y2="248" class="sk-ink" stroke-width="2" stroke-linecap="round"/>
   <line x1="486" y1="248" x2="486" y2="122" class="sk-ink" stroke-width="2" stroke-linecap="round"/>

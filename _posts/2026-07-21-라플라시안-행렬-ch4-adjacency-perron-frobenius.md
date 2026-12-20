@@ -2,7 +2,7 @@
 layout: post
 title: "[스펙트럴 그래프 이론 #4] 인접행렬의 고유값, 코시 인터레이싱, 그리고 Perron-Frobenius 정리"
 date: 2026-07-21
-categories: [math, graph-theory]
+categories: [Mathematics, Graph Theory]
 tags: [spectral-graph-theory, adjacency-matrix, perron-frobenius, interlacing]
 description: "인접행렬의 최대 고유값 샌드위치 부등식, 코시 인터레이싱 정리, Wilf 색칠수 상한, Perron-Frobenius 정리와 이분그래프 대칭성을 도식으로 정리합니다."
 math: true

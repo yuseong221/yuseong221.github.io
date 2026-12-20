@@ -2,7 +2,7 @@
 layout: post
 title: "[스펙트럴 그래프 이론 #5] 기본 그래프들의 고유값을 직접 계산해보기"
 date: 2026-07-21
-categories: [math, graph-theory]
+categories: [Mathematics, Graph Theory]
 tags: [spectral-graph-theory, laplacian, eigenvalues]
 description: "완전그래프, 별그래프, 하이퍼큐브, 링그래프, 경로그래프의 라플라시안 고유값과 등주비율, 그리고 링을 접어 경로를 구하는 몫 트릭을 손그림과 함께 정리합니다."
 math: true

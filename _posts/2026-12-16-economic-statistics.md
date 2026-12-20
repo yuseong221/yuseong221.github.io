@@ -346,8 +346,10 @@ $$
 강의의 분기 GDP 성장률 예제에서 $$n=223$$이다. 동일한 관측 구간에 모형들을 맞춘 뒤 잔차제곱합 $$SSR(p)$$과 계수 개수 $$p+1$$을 함께 쓴다.
 
 $$
-BIC(p)=\ln[SSR(p)/n]+(p+1)\frac{\ln n}{n},\qquad
-AIC(p)=\ln[SSR(p)/n]+(p+1)\frac2n.
+\begin{aligned}
+BIC(p) &= \ln[SSR(p)/n]+(p+1)\frac{\ln n}{n},\\
+AIC(p) &= \ln[SSR(p)/n]+(p+1)\frac{2}{n}.
+\end{aligned}
 $$
 
 {::nomarkdown}

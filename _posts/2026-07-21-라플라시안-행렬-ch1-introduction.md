@@ -2,7 +2,7 @@
 layout: post
 title: "[스펙트럴 그래프 이론 #1] 그래프를 행렬로, 행렬을 다시 그래프의 성질로"
 date: 2026-07-21
-categories: [math, graph-theory]
+categories: [Mathematics, Graph Theory]
 tags: [spectral-graph-theory, linear-algebra, laplacian]
 description: "인접행렬, 확산행렬, 라플라시안 행렬의 차이와 스펙트럴 정리, Fiedler 값 λ₂의 직관을 그림과 함께 정리합니다."
 math: true

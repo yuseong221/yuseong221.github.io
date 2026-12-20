@@ -1,0 +1,64 @@
+<svg class="sketch-svg" viewBox="0 0 820 392" role="img" aria-label="단위원 위 레일리 몫의 기하학적 의미와 각도에 따른 이차형식 값의 변화" xmlns="http://www.w3.org/2000/svg">
+  <title>단위원 위의 레일리 몫과 고유벡터 방향</title>
+  <defs>
+    <marker id="sk-lap2r-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-ink"/>
+    </marker>
+    <marker id="sk-lap2r-arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-coral"/>
+    </marker>
+    <marker id="sk-lap2r-arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9 z" class="sk-fill-teal"/>
+    </marker>
+  </defs>
+  <text x="410" y="32" text-anchor="middle" class="sk-title">단위원 위의 레일리 몫 (x<tspan baseline-shift="super" font-size="14">T</tspan>Mx): 최댓값·최솟값 = 고유벡터 방향</text>
+  <text x="410" y="54" text-anchor="middle" class="sk-sub">대칭행렬 M = [[3,1],[1,1]]에 대해 x = (cos θ, sin θ)를 돌리면 정확히 직교 고유벡터에서 극값을 얻는다</text>
+  <rect x="22" y="70" width="356" height="306" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="200" y="94" text-anchor="middle" class="sk-label">단위원 위 극값 방향 (ψ₁ ⊥ ψ₂)</text>
+  <line x1="76" y1="226" x2="326" y2="226" class="sk-muted" stroke-width="1.3" marker-end="url(#sk-lap2r-arr)"/>
+  <line x1="200" y1="342" x2="200" y2="110" class="sk-muted" stroke-width="1.3" marker-end="url(#sk-lap2r-arr)"/>
+  <text x="332" y="230" class="sk-math">x₁</text>
+  <text x="192" y="114" text-anchor="end" class="sk-math">x₂</text>
+  <circle cx="200" cy="226" r="94" fill="none" class="sk-blue" stroke-width="2.6" stroke-dasharray="6,3"/>
+  <path d="M 281 178 A 94 94 0 0 1 292 208" fill="none" class="sk-coral" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 119 274 A 94 94 0 0 1 108 244" fill="none" class="sk-coral" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 148 148 A 94 94 0 0 1 180 134" fill="none" class="sk-teal" stroke-width="6" stroke-linecap="round"/>
+  <path d="M 252 304 A 94 94 0 0 1 220 318" fill="none" class="sk-teal" stroke-width="6" stroke-linecap="round"/>
+  <line x1="200" y1="226" x2="284" y2="191" class="sk-coral" stroke-width="2.8" marker-end="url(#sk-lap2r-arr-coral)"/>
+  <line x1="200" y1="226" x2="165" y2="142" class="sk-teal" stroke-width="2.8" marker-end="url(#sk-lap2r-arr-teal)"/>
+  <polyline points="212,221 207,209 195,214" fill="none" class="sk-ink" stroke-width="1.4"/>
+  <circle cx="200" cy="226" r="4" class="sk-fill-ink"/>
+  <rect x="266" y="152" width="102" height="32" rx="7" class="sk-fill-paper"/>
+  <rect x="266" y="152" width="102" height="32" rx="7" class="sk-fill-coral-soft sk-coral" stroke-width="1.1"/>
+  <text x="317" y="172" text-anchor="middle" class="sk-small sk-t-coral">ψ₂ (최대 3.41)</text>
+  <rect x="44" y="114" width="104" height="32" rx="7" class="sk-fill-paper"/>
+  <rect x="44" y="114" width="104" height="32" rx="7" class="sk-fill-teal-soft sk-teal" stroke-width="1.1"/>
+  <text x="96" y="134" text-anchor="middle" class="sk-small sk-t-teal">ψ₁ (최소 0.59)</text>
+  <text x="200" y="362" text-anchor="middle" class="sk-small sk-t-muted">대칭행렬이므로 최대·최소 방향이 정확히 90° 직교</text>
+  <rect x="394" y="70" width="404" height="306" rx="14" class="sk-fill-alt sk-border" stroke-width="1.3"/>
+  <text x="596" y="94" text-anchor="middle" class="sk-label">각도 θ에 따른 x<tspan baseline-shift="super" font-size="11">T</tspan>Mx = 2 + √2·cos(2θ − π/4)</text>
+  <line x1="446" y1="326" x2="778" y2="326" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-lap2r-arr)"/>
+  <line x1="446" y1="326" x2="446" y2="112" class="sk-ink" stroke-width="1.9" marker-end="url(#sk-lap2r-arr)"/>
+  <text x="782" y="330" class="sk-math">θ</text>
+  <text x="438" y="114" text-anchor="end" class="sk-small">x<tspan baseline-shift="super" font-size="10">T</tspan>Mx</text>
+  <line x1="446" y1="132" x2="768" y2="132" class="sk-coral" stroke-width="1.7" stroke-dasharray="5,4"/>
+  <line x1="446" y1="308" x2="768" y2="308" class="sk-teal" stroke-width="1.7" stroke-dasharray="5,4"/>
+  <text x="439" y="136" text-anchor="end" class="sk-math sk-t-coral">3.41</text>
+  <text x="439" y="224" text-anchor="end" class="sk-math">2.0</text>
+  <text x="439" y="312" text-anchor="end" class="sk-math sk-t-teal">0.59</text>
+  <path d="M 446 158 Q 456 132 466 132 Q 476 132 486 158 L 506 220 L 526 282 Q 536 308 546 308 Q 556 308 566 282 L 586 220 L 606 158 Q 616 132 626 132 Q 636 132 646 158 L 666 220 L 686 282 Q 696 308 706 308 Q 716 308 726 282 L 746 220 L 766 158" fill="none" class="sk-blue" stroke-width="2.8" stroke-linejoin="round"/>
+  <circle cx="466" cy="132" r="4.8" class="sk-fill-coral"/>
+  <circle cx="626" cy="132" r="4.8" class="sk-fill-coral"/>
+  <circle cx="546" cy="308" r="4.8" class="sk-fill-teal"/>
+  <circle cx="706" cy="308" r="4.8" class="sk-fill-teal"/>
+  <text x="446" y="344" text-anchor="middle" class="sk-math">0</text>
+  <text x="526" y="344" text-anchor="middle" class="sk-math">π/2</text>
+  <text x="606" y="344" text-anchor="middle" class="sk-math">π</text>
+  <text x="686" y="344" text-anchor="middle" class="sk-math">3π/2</text>
+  <text x="766" y="344" text-anchor="middle" class="sk-math">2π</text>
+  <rect x="646" y="104" width="136" height="22" rx="5" class="sk-fill-paper"/>
+  <text x="714" y="120" text-anchor="middle" class="sk-small sk-t-coral">λ_max = 3.41 (상한)</text>
+  <rect x="572" y="280" width="128" height="22" rx="5" class="sk-fill-paper"/>
+  <text x="636" y="296" text-anchor="middle" class="sk-small sk-t-teal">λ_min = 0.59 (하한)</text>
+  <text x="596" y="366" text-anchor="middle" class="sk-small sk-t-muted">모든 단위벡터의 레일리 몫은 항상 [λ_min, λ_max] 안에 갇힌다</text>
+</svg>

@@ -2,7 +2,7 @@
 layout: post
 title: "[스펙트럴 그래프 이론 #3] 라플라시안의 구조와, 고유벡터로 그래프를 그리는 법"
 date: 2026-07-21
-categories: [math, graph-theory]
+categories: [Mathematics, Graph Theory]
 tags: [spectral-graph-theory, laplacian, graph-drawing]
 description: "간선 하나짜리 라플라시안의 합으로 L = D − M을 재구성하고, 제약조건을 통해 Hall의 스펙트럴 그래프 그리기 알고리즘이 최적인 이유를 도식으로 설명합니다."
 math: true

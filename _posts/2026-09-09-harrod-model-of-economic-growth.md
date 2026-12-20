@@ -1,7 +1,7 @@
 ---
 title: "해로드(Harrod)의 경제성장모형"
 date: 2026-09-09
-categories: [economics]
+categories: [Economics, 거시경제학]
 tags: [경제성장론, 해로드모형, 케인지언경제학, macroeconomics]
 description: "해로드(1939) 경제성장모형의 세 성장률(실제·적정·자연), 황금시대 균형, 그리고 두 가지 나이프 엣지 불안정성을 그래프와 직관 노트로 정리합니다."
 math: true
